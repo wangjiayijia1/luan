@@ -1,95 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-08-15",
-      "prices": {
-        "己内酰胺": 12132.74,
-        "己二酸": 8339.27,
-        "尼龙6切片": 12654.24,
-        "合成氨": 2266.82,
-        "硝酸": 1298.94,
-        "双氧水": 593.67,
-        "硫酸": 1833.79,
-        "液氨": 2265.9,
-        "硫铵": 1108.18,
-        "纯苯": 7897.6,
-        "硫磺": 9409.62,
-        "环己酮": 8878.99,
-        "环己烷": 6292.37
-      },
-      "profitLines": [
-        {
-          "name": "己内酰胺",
-          "productPrice": 12401.67,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 7897.6
-            }
-          ]
-        },
-        {
-          "name": "己二酸",
-          "productPrice": 8375.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 7897.6
-            },
-            {
-              "label": "硝酸",
-              "price": 1298.94
-            }
-          ]
-        },
-        {
-          "name": "尼龙6切片",
-          "productPrice": 12866.67,
-          "rawMaterials": [
-            {
-              "label": "己内酰胺",
-              "price": 12132.74
-            }
-          ]
-        },
-        {
-          "name": "环己酮(外售)",
-          "productPrice": 9200.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 7897.6
-            }
-          ]
-        },
-        {
-          "name": "合成氨",
-          "productPrice": 2313.33,
-          "rawMaterials": [
-            {
-              "label": "原料煤",
-              "price": 920
-            }
-          ]
-        },
-        {
-          "name": "双氧水",
-          "productPrice": 576.67,
-          "rawMaterials": []
-        },
-        {
-          "name": "硝酸",
-          "productPrice": 1300.0,
-          "rawMaterials": [
-            {
-              "label": "液氨",
-              "price": 2265.9
-            }
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-08-16",
       "prices": {
         "己内酰胺": 12237.14,
@@ -7923,6 +7834,95 @@
     },
     {
       "date": "2026-11-28",
+      "prices": {
+        "己内酰胺": 11868.67,
+        "己二酸": 9333.33,
+        "尼龙6切片": 13100.0,
+        "合成氨": 2810.0,
+        "硝酸": 1486.67,
+        "双氧水": 690.0,
+        "硫酸": 1362.5,
+        "液氨": 2810.0,
+        "硫铵": 1180.0,
+        "纯苯": 7383.33,
+        "硫磺": 5114.25,
+        "环己酮": 9000.0,
+        "环己烷": 7833.33
+      },
+      "profitLines": [
+        {
+          "name": "己内酰胺",
+          "productPrice": 11868.67,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7383.33
+            }
+          ]
+        },
+        {
+          "name": "己二酸",
+          "productPrice": 9333.33,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7383.33
+            },
+            {
+              "label": "硝酸",
+              "price": 1486.67
+            }
+          ]
+        },
+        {
+          "name": "尼龙6切片",
+          "productPrice": 13100.0,
+          "rawMaterials": [
+            {
+              "label": "己内酰胺",
+              "price": 11868.67
+            }
+          ]
+        },
+        {
+          "name": "环己酮(外售)",
+          "productPrice": 9000.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7383.33
+            }
+          ]
+        },
+        {
+          "name": "合成氨",
+          "productPrice": 2810.0,
+          "rawMaterials": [
+            {
+              "label": "原料煤",
+              "price": 920
+            }
+          ]
+        },
+        {
+          "name": "双氧水",
+          "productPrice": 690.0,
+          "rawMaterials": []
+        },
+        {
+          "name": "硝酸",
+          "productPrice": 1486.67,
+          "rawMaterials": [
+            {
+              "label": "液氨",
+              "price": 2810.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
       "prices": {
         "己内酰胺": 11868.67,
         "己二酸": 9333.33,
