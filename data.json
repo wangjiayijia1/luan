@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-29 05:58:12",
+  "lastUpdate": "2026-11-30 06:38:04",
   "products": [
     {
       "name": "己内酰胺",
@@ -8,18 +8,18 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.0,
-      "trend": "flat",
+      "weekPct": -0.56,
+      "trend": "down",
       "tag": "product"
     },
     {
       "name": "己二酸",
       "formula": "C6H10O4",
-      "price": 9333.33,
+      "price": 9300.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -1.35,
+      "weekPct": -2.79,
       "trend": "down",
       "tag": "product"
     },
@@ -30,18 +30,18 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -1.74,
+      "weekPct": -0.76,
       "trend": "down",
       "tag": "product"
     },
     {
       "name": "合成氨",
       "formula": "NH3",
-      "price": 2810.0,
+      "price": 2830.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 6.88,
+      "weekPct": 1.55,
       "trend": "up",
       "tag": "product"
     },
@@ -50,21 +50,21 @@
       "formula": "HNO3",
       "price": 1486.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -1.53,
+      "change": -10.03,
+      "changePct": -0.67,
+      "weekPct": -0.89,
       "trend": "down",
       "tag": "product"
     },
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 690.0,
+      "price": 706.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -2.93,
-      "trend": "down",
+      "change": 16.29,
+      "changePct": 2.36,
+      "weekPct": 3.92,
+      "trend": "up",
       "tag": "product"
     },
     {
@@ -74,18 +74,18 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -0.86,
+      "weekPct": -5.22,
       "trend": "down",
       "tag": "product"
     },
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2810.0,
+      "price": 2830.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 6.88,
+      "weekPct": 1.55,
       "trend": "up",
       "tag": "product"
     },
@@ -96,8 +96,8 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -2.75,
-      "trend": "down",
+      "weekPct": 0.28,
+      "trend": "up",
       "tag": "product"
     }
   ],
@@ -105,23 +105,23 @@
     {
       "name": "纯苯",
       "formula": "C6H6",
-      "price": 7383.33,
+      "price": 7410.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -6.22,
+      "weekPct": -1.55,
       "trend": "down",
       "tag": "raw"
     },
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 5114.25,
+      "price": 5106.75,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": 1.08,
-      "trend": "up",
+      "change": 12.23,
+      "changePct": 0.24,
+      "weekPct": -1.35,
+      "trend": "down",
       "tag": "raw"
     }
   ],
@@ -133,7 +133,7 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -1.03,
+      "weekPct": -5.26,
       "trend": "down",
       "tag": "mid"
     },
@@ -164,7 +164,7 @@
           "label": "纯苯",
           "qty": 1.0,
           "unit": "吨",
-          "price": 7383.33
+          "price": 7410.0
         }
       ],
       "h2Qty": 250,
@@ -183,14 +183,14 @@
     },
     {
       "name": "己二酸",
-      "productPrice": 9333.33,
+      "productPrice": 9300.0,
       "threshold": 500,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 0.7,
           "unit": "吨",
-          "price": 7383.33
+          "price": 7410.0
         },
         {
           "label": "硝酸",
@@ -246,7 +246,7 @@
           "label": "纯苯",
           "qty": 0.95,
           "unit": "吨",
-          "price": 7383.33
+          "price": 7410.0
         }
       ],
       "h2Qty": 350,
@@ -264,7 +264,7 @@
     },
     {
       "name": "合成氨",
-      "productPrice": 2810.0,
+      "productPrice": 2830.0,
       "threshold": 400,
       "rawMaterials": [
         {
@@ -290,7 +290,7 @@
     },
     {
       "name": "双氧水",
-      "productPrice": 690.0,
+      "productPrice": 706.67,
       "threshold": 100,
       "rawMaterials": [],
       "h2Qty": 70,
@@ -315,7 +315,7 @@
           "label": "液氨",
           "qty": 0.29,
           "unit": "吨",
-          "price": 2810.0
+          "price": 2830.0
         }
       ],
       "h2Qty": 0,
@@ -531,6 +531,78 @@
       "source": "中国化工报"
     },
     {
+      "date": "2026-11-30",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：四川天华BDO装置12月起检修一个月",
+      "url": "https://www.100ppi.com/news/detail-20261130-6565350.html",
+      "commodity": "1,4-丁二醇",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：11月30日国内BDO装置降负存检修预期",
+      "url": "https://www.100ppi.com/news/detail-20261130-6565340.html",
+      "commodity": "1,4-丁二醇",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "装置检修",
+      "title": "生意社：11月30日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261130-6565334.html",
+      "commodity": "1,4-丁二醇",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "行业快讯",
+      "title": "生意社：11月30日国内BDO市场重心僵持",
+      "url": "https://www.100ppi.com/news/detail-20261130-6565330.html",
+      "commodity": "1,4-丁二醇",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：新疆蓝山屯河公布BDO12月挂牌及11月结算价",
+      "url": "https://www.100ppi.com/news/detail-20261130-6560462.html",
+      "commodity": "1,4-丁二醇",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "行业快讯",
+      "title": "生意社：11月30日新疆蓝山屯河BDO公布12月挂牌价格",
+      "url": "https://www.100ppi.com/news/detail-20261130-6560458.html",
+      "commodity": "1,4-丁二醇",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：10月纯碱出口量环比大幅增长",
+      "url": "https://www.100ppi.com/news/detail-20261130-6560479.html",
+      "commodity": "纯碱",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：国内丁二烯行情偏弱 中石化报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261130-6560441.html",
+      "commodity": "丁二烯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：本周期国内PE产量环比小幅下降",
+      "url": "https://www.100ppi.com/news/detail-20261130-6560439.html",
+      "commodity": "LLDPE",
+      "autoFetched": true
+    },
+    {
       "date": "2026-11-27",
       "category": "行业快讯",
       "title": "PriceSeek提醒：11月27日东营华泰二氯甲烷出厂价上调",
@@ -616,78 +688,6 @@
       "title": "PriceSeek提醒：利华益维远丙酮出厂价下调300元/吨",
       "url": "https://www.100ppi.com/news/detail-20261126-6544805.html",
       "commodity": "纯苯",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "行业快讯",
-      "title": "生意社：11月26日利华益维远丙酮价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261126-6544804.html",
-      "commodity": "纯苯",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：11月26日东营华泰二氯甲烷出厂价上调",
-      "url": "https://www.100ppi.com/news/detail-20261126-6544824.html",
-      "commodity": "二氯甲烷",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：山东东岳二氯甲烷出厂价上调",
-      "url": "https://www.100ppi.com/news/detail-20261126-6544822.html",
-      "commodity": "二氯甲烷",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：山东金岭上调二氯甲烷散水出厂价",
-      "url": "https://www.100ppi.com/news/detail-20261126-6544806.html",
-      "commodity": "二氯甲烷",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "装置检修",
-      "title": "PriceSeek提醒：11月26日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261126-6548299.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "装置检修",
-      "title": "生意社：11月26日国内BDO部分装置临时停车",
-      "url": "https://www.100ppi.com/news/detail-20261126-6548273.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "市场动态",
-      "title": "生意社：11月26日国内BDO市场窄幅震荡",
-      "url": "https://www.100ppi.com/news/detail-20261126-6548268.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "行业快讯",
-      "title": "生意社：11月26日新疆蓝山屯河BDO公布11月结算价格",
-      "url": "https://www.100ppi.com/news/detail-20261126-6548248.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-26",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：盛虹炼化苯酚挂牌价下调 装置正常运行",
-      "url": "https://www.100ppi.com/news/detail-20261126-6549103.html",
-      "commodity": "苯酚",
       "autoFetched": true
     }
   ],
