@@ -1,95 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-08-19",
-      "prices": {
-        "己内酰胺": 12392.39,
-        "己二酸": 8402.47,
-        "尼龙6切片": 12853.62,
-        "合成氨": 2313.59,
-        "硝酸": 1296.86,
-        "双氧水": 582.45,
-        "硫酸": 1830.63,
-        "液氨": 2298.64,
-        "硫铵": 1091.18,
-        "纯苯": 7946.36,
-        "硫磺": 9462.41,
-        "环己酮": 9173.82,
-        "环己烷": 6431.73
-      },
-      "profitLines": [
-        {
-          "name": "己内酰胺",
-          "productPrice": 12401.67,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 7946.36
-            }
-          ]
-        },
-        {
-          "name": "己二酸",
-          "productPrice": 8375.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 7946.36
-            },
-            {
-              "label": "硝酸",
-              "price": 1296.86
-            }
-          ]
-        },
-        {
-          "name": "尼龙6切片",
-          "productPrice": 12866.67,
-          "rawMaterials": [
-            {
-              "label": "己内酰胺",
-              "price": 12392.39
-            }
-          ]
-        },
-        {
-          "name": "环己酮(外售)",
-          "productPrice": 9200.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 7946.36
-            }
-          ]
-        },
-        {
-          "name": "合成氨",
-          "productPrice": 2313.33,
-          "rawMaterials": [
-            {
-              "label": "原料煤",
-              "price": 920
-            }
-          ]
-        },
-        {
-          "name": "双氧水",
-          "productPrice": 576.67,
-          "rawMaterials": []
-        },
-        {
-          "name": "硝酸",
-          "productPrice": 1300.0,
-          "rawMaterials": [
-            {
-              "label": "液氨",
-              "price": 2298.64
-            }
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-08-20",
       "prices": {
         "己内酰胺": 12401.67,
@@ -8005,6 +7916,95 @@
             {
               "label": "液氨",
               "price": 2913.33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "己内酰胺": 11968.67,
+        "己二酸": 9200.0,
+        "尼龙6切片": 13266.67,
+        "合成氨": 2896.67,
+        "硝酸": 1476.67,
+        "双氧水": 723.33,
+        "硫酸": 1232.5,
+        "液氨": 2896.67,
+        "硫铵": 1186.67,
+        "纯苯": 7660.0,
+        "硫磺": 5126.75,
+        "环己酮": 9200.0,
+        "环己烷": 7833.33
+      },
+      "profitLines": [
+        {
+          "name": "己内酰胺",
+          "productPrice": 11968.67,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7660.0
+            }
+          ]
+        },
+        {
+          "name": "己二酸",
+          "productPrice": 9200.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7660.0
+            },
+            {
+              "label": "硝酸",
+              "price": 1476.67
+            }
+          ]
+        },
+        {
+          "name": "尼龙6切片",
+          "productPrice": 13266.67,
+          "rawMaterials": [
+            {
+              "label": "己内酰胺",
+              "price": 11968.67
+            }
+          ]
+        },
+        {
+          "name": "环己酮(外售)",
+          "productPrice": 9200.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7660.0
+            }
+          ]
+        },
+        {
+          "name": "合成氨",
+          "productPrice": 2896.67,
+          "rawMaterials": [
+            {
+              "label": "原料煤",
+              "price": 920
+            }
+          ]
+        },
+        {
+          "name": "双氧水",
+          "productPrice": 723.33,
+          "rawMaterials": []
+        },
+        {
+          "name": "硝酸",
+          "productPrice": 1476.67,
+          "rawMaterials": [
+            {
+              "label": "液氨",
+              "price": 2896.67
             }
           ]
         }
