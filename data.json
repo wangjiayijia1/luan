@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-04 00:01:15",
+  "lastUpdate": "2026-12-04 13:28:21",
   "products": [
     {
       "name": "己内酰胺",
       "formula": "C6H11NO",
-      "price": 11968.67,
+      "price": 12202.0,
       "unit": "元/吨",
-      "change": 66.67,
-      "changePct": 0.56,
+      "change": 233.33,
+      "changePct": 1.95,
       "weekPct": -0.56,
       "trend": "down",
       "tag": "product"
@@ -37,10 +37,10 @@
     {
       "name": "合成氨",
       "formula": "NH3",
-      "price": 2896.67,
+      "price": 2856.67,
       "unit": "元/吨",
-      "change": -40.53,
-      "changePct": -1.38,
+      "change": -75.35,
+      "changePct": -2.57,
       "weekPct": 1.55,
       "trend": "up",
       "tag": "product"
@@ -81,10 +81,10 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2896.67,
+      "price": 2856.67,
       "unit": "元/吨",
-      "change": -40.53,
-      "changePct": -1.38,
+      "change": -75.35,
+      "changePct": -2.57,
       "weekPct": 1.55,
       "trend": "up",
       "tag": "product"
@@ -92,10 +92,10 @@
     {
       "name": "硫铵",
       "formula": "(NH4)2SO4",
-      "price": 1186.67,
+      "price": 1190.0,
       "unit": "元/吨",
-      "change": 3.31,
-      "changePct": 0.28,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.28,
       "trend": "up",
       "tag": "product"
@@ -105,10 +105,10 @@
     {
       "name": "纯苯",
       "formula": "C6H6",
-      "price": 7660.0,
+      "price": 7843.33,
       "unit": "元/吨",
-      "change": 178.8,
-      "changePct": 2.39,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.55,
       "trend": "down",
       "tag": "raw"
@@ -116,10 +116,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 5126.75,
+      "price": 5121.75,
       "unit": "元/吨",
-      "change": -5.13,
-      "changePct": -0.1,
+      "change": -20.05,
+      "changePct": -0.39,
       "weekPct": -1.35,
       "trend": "down",
       "tag": "raw"
@@ -129,10 +129,10 @@
     {
       "name": "环己酮",
       "formula": "C6H10O",
-      "price": 9200.0,
+      "price": 9600.0,
       "unit": "元/吨",
-      "change": 383.52,
-      "changePct": 4.35,
+      "change": 98.81,
+      "changePct": 1.04,
       "weekPct": -5.26,
       "trend": "down",
       "tag": "mid"
@@ -157,14 +157,14 @@
   "profitLines": [
     {
       "name": "己内酰胺",
-      "productPrice": 11968.67,
+      "productPrice": 12202.0,
       "threshold": 2000,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 1.0,
           "unit": "吨",
-          "price": 7660.0
+          "price": 7843.33
         }
       ],
       "h2Qty": 250,
@@ -190,7 +190,7 @@
           "label": "纯苯",
           "qty": 0.7,
           "unit": "吨",
-          "price": 7660.0
+          "price": 7843.33
         },
         {
           "label": "硝酸",
@@ -221,7 +221,7 @@
           "label": "己内酰胺",
           "qty": 1.01,
           "unit": "吨",
-          "price": 11968.67
+          "price": 12202.0
         }
       ],
       "h2Qty": 0,
@@ -239,14 +239,14 @@
     },
     {
       "name": "环己酮(外售)",
-      "productPrice": 9200.0,
+      "productPrice": 9600.0,
       "threshold": 500,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 0.95,
           "unit": "吨",
-          "price": 7660.0
+          "price": 7843.33
         }
       ],
       "h2Qty": 350,
@@ -264,7 +264,7 @@
     },
     {
       "name": "合成氨",
-      "productPrice": 2896.67,
+      "productPrice": 2856.67,
       "threshold": 400,
       "rawMaterials": [
         {
@@ -315,7 +315,7 @@
           "label": "液氨",
           "qty": 0.29,
           "unit": "吨",
-          "price": 2896.67
+          "price": 2856.67
         }
       ],
       "h2Qty": 0,
@@ -531,163 +531,163 @@
       "source": "中国化工报"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "生意社：12月3日利华益维远丙酮价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583884.html",
-      "commodity": "纯苯",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月3日东营华泰二氯甲烷出厂价上调",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578554.html",
+      "title": "PriceSeek提醒：12月4日鲁西化工上调二氯甲烷出厂价",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590536.html",
       "commodity": "二氯甲烷",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：12月3日山东金岭上调二氯甲烷出厂价",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578552.html",
+      "title": "PriceSeek提醒：12月4日东营华泰二氯甲烷出厂价上调",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590532.html",
       "commodity": "二氯甲烷",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：12月3日山东东岳二氯甲烷出厂价上调",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578551.html",
+      "title": "PriceSeek提醒：12月4日山东金岭二氯甲烷出厂价上调",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590531.html",
       "commodity": "二氯甲烷",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：鲁西化工上调二氯甲烷出厂报价",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578550.html",
+      "title": "PriceSeek提醒：12月4日山东东岳二氯甲烷出厂价上调",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590530.html",
       "commodity": "二氯甲烷",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
-      "category": "行业快讯",
-      "title": "生意社：12月3日国内BDO市场观望运行",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583904.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "行业快讯",
-      "title": "生意社：12月3日新疆蓝山屯河BDO公布12月挂牌价格",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583902.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "装置检修",
-      "title": "生意社：12月3日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583901.html",
+      "title": "生意社：12月4日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261204-6585010.html",
       "commodity": "1,4-丁二醇",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：利华益维远苯酚出厂结算价上调100元/吨",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578481.html",
-      "commodity": "苯酚",
+      "title": "生意社：12月4日国内BDO市场区间波动",
+      "url": "https://www.100ppi.com/news/detail-20261204-6585009.html",
+      "commodity": "1,4-丁二醇",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "生意社：12月3日利华益维远苯酚价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578477.html",
-      "commodity": "苯酚",
+      "title": "生意社：12月4日新疆蓝山屯河BDO公布12月挂牌价格",
+      "url": "https://www.100ppi.com/news/detail-20261204-6585008.html",
+      "commodity": "1,4-丁二醇",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：纯碱周度开工率与产量环比双降",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584954.html",
+      "commodity": "纯碱",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "装置检修",
+      "title": "生意社：12月3日当周纯碱开工率减少",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584946.html",
+      "commodity": "纯碱",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "生意社：12月3日国内部分丁二烯企业竞拍及销售情况",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578534.html",
+      "title": "生意社：12月3日当周纯碱库存变化",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584941.html",
+      "commodity": "纯碱",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "生意社：12月4日国内部分丁二烯企业竞拍及销售情况",
+      "url": "https://www.100ppi.com/news/detail-20261204-6585003.html",
       "commodity": "丁二烯",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
-      "category": "装置检修",
-      "title": "PriceSeek提醒：宁波50万吨乙二醇/二甘醇装置点火重启",
-      "url": "https://www.100ppi.com/news/detail-20261203-6584110.html",
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月4日江苏PET现货报价尾盘走低",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590673.html",
       "commodity": "乙二醇",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：中科炼化下调二甘醇报价 装置满负荷运行",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583907.html",
+      "title": "生意社：2026年12月4日卫星化学乙二醇报价6500元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590555.html",
       "commodity": "乙二醇",
       "autoFetched": true
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "市场环境生变，Brightmark取消佐治亚州热解项目",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584967.html",
+      "commodity": "PP",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "政策法规",
+      "title": "美百余环保团体致信国会民主党高层 呼吁阻挠行业支持的回收法案",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584962.html",
+      "commodity": "PP",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "Miter Brands调整Milgard乙烯基门窗产能布局",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584960.html",
+      "commodity": "PP",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "RES启用意大利最大塑料热解工厂，壳牌包销全部产出",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584959.html",
+      "commodity": "PP",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "赫斯基新东家加码研发投入，呼吁加快变革步伐",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584958.html",
+      "commodity": "PP",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "category": "行业快讯",
+      "title": "Newell借AI与本土制造突围，陶氏与塑料管道商各寻增长路径",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584956.html",
+      "commodity": "PP",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
       "category": "装置检修",
-      "title": "PriceSeek提醒：Epoch Biodesign重启西班牙尼龙66工厂",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578508.html",
-      "commodity": "PP",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：美国两党法案利好塑料原料价格",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578497.html",
-      "commodity": "PP",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：JBB Packaging扩建聚乙烯包装工厂",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578496.html",
-      "commodity": "PP",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：陶氏称聚乙烯年底前仍有提价空间",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578495.html",
-      "commodity": "PP",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "政策法规",
-      "title": "PriceSeek提醒：欧盟PPWR及EPR政策利好可回收塑料",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578492.html",
-      "commodity": "PP",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "政策法规",
-      "title": "Amcor首席财务官：PPWR与EPR法规为可回收包装投资创造新机遇",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578491.html",
-      "commodity": "PP",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "category": "市场动态",
-      "title": "陶氏CEO看好年底前聚乙烯再涨价 预计十年末迎市场全面复苏",
-      "url": "https://www.100ppi.com/news/detail-20261203-6578490.html",
-      "commodity": "PP",
+      "title": "PriceSeek提醒：上海石化PE装置检修及重启最新动态",
+      "url": "https://www.100ppi.com/news/detail-20261204-6590592.html",
+      "commodity": "LLDPE",
       "autoFetched": true
     }
   ],
