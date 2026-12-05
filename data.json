@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-04 13:28:21",
+  "lastUpdate": "2026-12-05 06:24:55",
   "products": [
     {
       "name": "己内酰胺",
@@ -39,8 +39,8 @@
       "formula": "NH3",
       "price": 2856.67,
       "unit": "元/吨",
-      "change": -75.35,
-      "changePct": -2.57,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 1.55,
       "trend": "up",
       "tag": "product"
@@ -83,8 +83,8 @@
       "formula": "NH3(l)",
       "price": 2856.67,
       "unit": "元/吨",
-      "change": -75.35,
-      "changePct": -2.57,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 1.55,
       "trend": "up",
       "tag": "product"
@@ -118,8 +118,8 @@
       "formula": "S",
       "price": 5121.75,
       "unit": "元/吨",
-      "change": -20.05,
-      "changePct": -0.39,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.35,
       "trend": "down",
       "tag": "raw"
@@ -131,8 +131,8 @@
       "formula": "C6H10O",
       "price": 9600.0,
       "unit": "元/吨",
-      "change": 98.81,
-      "changePct": 1.04,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.26,
       "trend": "down",
       "tag": "mid"
