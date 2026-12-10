@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-09 10:01:24",
+  "lastUpdate": "2026-12-10 13:22:06",
   "products": [
     {
       "name": "己内酰胺",
       "formula": "C6H11NO",
-      "price": 12318.33,
+      "price": 12385.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 66.67,
+      "changePct": 0.54,
       "weekPct": 3.09,
       "trend": "up",
       "tag": "product"
@@ -39,8 +39,8 @@
       "formula": "NH3",
       "price": 2643.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 13.15,
+      "changePct": 0.5,
       "weekPct": -4.24,
       "trend": "down",
       "tag": "product"
@@ -83,8 +83,8 @@
       "formula": "NH3(l)",
       "price": 2643.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 13.15,
+      "changePct": 0.5,
       "weekPct": -4.24,
       "trend": "down",
       "tag": "product"
@@ -94,8 +94,8 @@
       "formula": "(NH4)2SO4",
       "price": 1190.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -13.48,
+      "changePct": -1.12,
       "weekPct": 0.28,
       "trend": "up",
       "tag": "product"
@@ -105,10 +105,10 @@
     {
       "name": "纯苯",
       "formula": "C6H6",
-      "price": 7663.33,
+      "price": 7702.5,
       "unit": "元/吨",
-      "change": 38.88,
-      "changePct": 0.51,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 5.85,
       "trend": "up",
       "tag": "raw"
@@ -116,10 +116,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 4914.25,
+      "price": 4826.75,
       "unit": "元/吨",
-      "change": -89.06,
-      "changePct": -1.78,
+      "change": -75.99,
+      "changePct": -1.55,
       "weekPct": -0.34,
       "trend": "down",
       "tag": "raw"
@@ -129,10 +129,10 @@
     {
       "name": "环己酮",
       "formula": "C6H10O",
-      "price": 9700.0,
+      "price": 9800.0,
       "unit": "元/吨",
-      "change": 98.89,
-      "changePct": 1.03,
+      "change": 195.92,
+      "changePct": 2.04,
       "weekPct": 5.43,
       "trend": "up",
       "tag": "mid"
@@ -157,14 +157,14 @@
   "profitLines": [
     {
       "name": "己内酰胺",
-      "productPrice": 12318.33,
+      "productPrice": 12385.0,
       "threshold": 2000,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 1.0,
           "unit": "吨",
-          "price": 7663.33
+          "price": 7702.5
         }
       ],
       "h2Qty": 250,
@@ -190,7 +190,7 @@
           "label": "纯苯",
           "qty": 0.7,
           "unit": "吨",
-          "price": 7663.33
+          "price": 7702.5
         },
         {
           "label": "硝酸",
@@ -221,7 +221,7 @@
           "label": "己内酰胺",
           "qty": 1.01,
           "unit": "吨",
-          "price": 12318.33
+          "price": 12385.0
         }
       ],
       "h2Qty": 0,
@@ -239,14 +239,14 @@
     },
     {
       "name": "环己酮(外售)",
-      "productPrice": 9700.0,
+      "productPrice": 9800.0,
       "threshold": 500,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 0.95,
           "unit": "吨",
-          "price": 7663.33
+          "price": 7702.5
         }
       ],
       "h2Qty": 350,
@@ -531,163 +531,163 @@
       "source": "中国化工报"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：12月9日国内BDO市场重心趋低运行",
-      "url": "https://www.100ppi.com/news/detail-20261209-6607613.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "装置检修",
-      "title": "PriceSeek提醒：四川天华8.5万吨BDO装置检修一月",
-      "url": "https://www.100ppi.com/news/detail-20261209-6607611.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "装置检修",
-      "title": "PriceSeek提醒：宁夏惟远12万吨BDO装置降负检修20天",
-      "url": "https://www.100ppi.com/news/detail-20261209-6607609.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "装置检修",
-      "title": "生意社：12月9日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261209-6607606.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "行业快讯",
-      "title": "生意社：12月9日新疆蓝山屯河BDO公布12月挂牌价格",
-      "url": "https://www.100ppi.com/news/detail-20261209-6607600.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "行业快讯",
-      "title": "生意社：12月9日国内BDO市场重心趋低运行",
-      "url": "https://www.100ppi.com/news/detail-20261209-6607599.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "行业快讯",
-      "title": "生意社：12月9日江苏喜勒化工品最新价格",
-      "url": "https://www.100ppi.com/news/detail-20261209-6612976.html",
-      "commodity": "苯酚",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：国内PE社会库存环比同比双降",
-      "url": "https://www.100ppi.com/news/detail-20261209-6612934.html",
-      "commodity": "LLDPE",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：江苏瑞恒酚酮装置运行 丙酮价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606961.html",
+      "title": "PriceSeek提醒：中沙天津石化丙酮价格下调200元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619560.html",
       "commodity": "纯苯",
       "autoFetched": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "category": "行业快讯",
-      "title": "生意社：12月8日江苏瑞恒新材料丙酮价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606746.html",
+      "title": "PriceSeek提醒：中石化华北丙酮挂牌价下调影响分析",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619528.html",
       "commodity": "纯苯",
       "autoFetched": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "category": "行业快讯",
-      "title": "生意社：12月8日山东兴鹏永发化工化工品最新价格",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601316.html",
+      "title": "PriceSeek提醒：高化材料丙酮报价下调200元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619527.html",
       "commodity": "纯苯",
       "autoFetched": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "category": "行业快讯",
-      "title": "生意社：12月8日济南泽盛化工化工品最新价格",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601314.html",
+      "title": "PriceSeek提醒：蓝星哈尔滨下调丙酮报价 酚酮装置正常运行",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619526.html",
       "commodity": "纯苯",
       "autoFetched": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：龙江化工丙酮价格下调200元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619525.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：中石化华东丙酮挂牌价下调200元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619524.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日扬州实友丙酮最新价格稳定",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619523.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日浙江石化丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619520.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日中石化华东丙酮挂牌价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619519.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日龙江化工丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619518.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日蓝星哈尔滨丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619517.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日高化材料丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619516.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日扬州实友丙酮最新最新价格",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619515.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日中石化华北丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619514.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日中沙天津石化丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619513.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日利华益维远丙酮价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619510.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日江苏瑞恒新材料丙酮最新价格",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619508.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "category": "行业快讯",
+      "title": "生意社：12月10日山东满堂红新材料化工品最新价格",
+      "url": "https://www.100ppi.com/news/detail-20261210-6613763.html",
+      "commodity": "纯苯",
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
       "category": "装置检修",
-      "title": "生意社：12月8日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606721.html",
+      "title": "生意社：12月10日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619104.html",
       "commodity": "1,4-丁二醇",
       "autoFetched": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "category": "行业快讯",
-      "title": "生意社：12月8日国内BDO市场窄幅整理",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606708.html",
+      "title": "生意社：12月10日国内BDO市场观望运行",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619102.html",
       "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "生意社：12月8日新疆蓝山屯河BDO公布12月挂牌价格",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601402.html",
-      "commodity": "1,4-丁二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "生意社：12月7日国内纯碱库存变化",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601321.html",
-      "commodity": "纯碱",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "生意社：12月8日国内部分丁二烯企业竞拍及销售情况",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601373.html",
-      "commodity": "丁二烯",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：卫星化学乙二醇出厂价下调170元/吨",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606984.html",
-      "commodity": "乙二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "生意社：2026年12月8日卫星化学乙二醇报价6250元/吨",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601437.html",
-      "commodity": "乙二醇",
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "category": "行业快讯",
-      "title": "机器学习赋能聚烯烃数据建模：POLY-ML项目实现聚乙烯与聚丙烯性能预测突破",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601342.html",
-      "commodity": "PP",
       "autoFetched": true
     }
   ],

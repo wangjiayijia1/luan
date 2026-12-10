@@ -1,95 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-09-10",
-      "prices": {
-        "己内酰胺": 13820.0,
-        "己二酸": 8900.0,
-        "尼龙6切片": 14500.0,
-        "合成氨": 2726.67,
-        "硝酸": 1310.0,
-        "双氧水": 653.33,
-        "硫酸": 1820.0,
-        "液氨": 2726.67,
-        "硫铵": 1166.67,
-        "纯苯": 9134.33,
-        "硫磺": 8264.25,
-        "环己酮": 10200.0,
-        "环己烷": 6666.67
-      },
-      "profitLines": [
-        {
-          "name": "己内酰胺",
-          "productPrice": 13820.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 9134.33
-            }
-          ]
-        },
-        {
-          "name": "己二酸",
-          "productPrice": 8900.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 9134.33
-            },
-            {
-              "label": "硝酸",
-              "price": 1310.0
-            }
-          ]
-        },
-        {
-          "name": "尼龙6切片",
-          "productPrice": 14500.0,
-          "rawMaterials": [
-            {
-              "label": "己内酰胺",
-              "price": 13820.0
-            }
-          ]
-        },
-        {
-          "name": "环己酮(外售)",
-          "productPrice": 10200.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 9134.33
-            }
-          ]
-        },
-        {
-          "name": "合成氨",
-          "productPrice": 2726.67,
-          "rawMaterials": [
-            {
-              "label": "原料煤",
-              "price": 920
-            }
-          ]
-        },
-        {
-          "name": "双氧水",
-          "productPrice": 653.33,
-          "rawMaterials": []
-        },
-        {
-          "name": "硝酸",
-          "productPrice": 1310.0,
-          "rawMaterials": [
-            {
-              "label": "液氨",
-              "price": 2726.67
-            }
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-09-11",
       "prices": {
         "己内酰胺": 14036.67,
@@ -7980,6 +7891,95 @@
             {
               "label": "纯苯",
               "price": 7663.33
+            }
+          ]
+        },
+        {
+          "name": "合成氨",
+          "productPrice": 2643.33,
+          "rawMaterials": [
+            {
+              "label": "原料煤",
+              "price": 920
+            }
+          ]
+        },
+        {
+          "name": "双氧水",
+          "productPrice": 716.67,
+          "rawMaterials": []
+        },
+        {
+          "name": "硝酸",
+          "productPrice": 1476.67,
+          "rawMaterials": [
+            {
+              "label": "液氨",
+              "price": 2643.33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "prices": {
+        "己内酰胺": 12385.0,
+        "己二酸": 9200.0,
+        "尼龙6切片": 13500.0,
+        "合成氨": 2643.33,
+        "硝酸": 1476.67,
+        "双氧水": 716.67,
+        "硫酸": 1220.0,
+        "液氨": 2643.33,
+        "硫铵": 1190.0,
+        "纯苯": 7702.5,
+        "硫磺": 4826.75,
+        "环己酮": 9800.0,
+        "环己烷": 7833.33
+      },
+      "profitLines": [
+        {
+          "name": "己内酰胺",
+          "productPrice": 12385.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7702.5
+            }
+          ]
+        },
+        {
+          "name": "己二酸",
+          "productPrice": 9200.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7702.5
+            },
+            {
+              "label": "硝酸",
+              "price": 1476.67
+            }
+          ]
+        },
+        {
+          "name": "尼龙6切片",
+          "productPrice": 13500.0,
+          "rawMaterials": [
+            {
+              "label": "己内酰胺",
+              "price": 12385.0
+            }
+          ]
+        },
+        {
+          "name": "环己酮(外售)",
+          "productPrice": 9800.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7702.5
             }
           ]
         },
