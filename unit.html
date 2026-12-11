@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <title>价格看板</title>
-<script src="assets/units.js"></script>
+<script src="assets/units.js?v=3"></script>
 <script>
 (function(){
   var u=(window.UNITS&&window.UNITS[new URLSearchParams(location.search).get('u')])||window.UNITS.thxcl;
@@ -460,7 +460,8 @@ a.news-item-title:hover{color:var(--c-primary)}
   .topbar-left{gap:10px;width:100%;justify-content:flex-start}
   .topbar-right{width:100%;justify-content:center;flex-wrap:wrap;gap:8px 12px}
   .market-summary{gap:8px 12px;font-size:12px;flex-wrap:wrap;justify-content:center}
-  .topbar-title-wrap{display:none}
+.topbar-title-wrap{display:flex}
+  .topbar-title{font-size:15px}
   .topbar-date{display:block;font-size:13px;color:rgba(255,255,255,.85);margin-left:0}
   .update-btn{padding:6px 14px;font-size:12px}
   .container{padding:12px}
@@ -523,7 +524,6 @@ a.news-item-title:hover{color:var(--c-primary)}
       </a>
       <a class="topbar-title-wrap topbar-home" href="index.html" title="返回首页">
 <div class="topbar-title" id="topbarTitle">潞安化工集团 · 太化新材料</div>
-        <div class="topbar-subtitle" id="topbarSubtitle">化工产品价格看板</div>
       </a>
       <div class="topbar-date" id="topDate"></div>
     </div>
@@ -1997,6 +1997,20 @@ async function init(){
   }
 }
 init();
+</script>
+<script>
+/* 兜底：不管哪家单位，点 logo / 单位名称都回首页 */
+(function () {
+  ['topbar-logo-img', 'topbar-title-wrap'].forEach(function (cls) {
+    var el = document.querySelector('.' + cls);
+    if (!el) return;
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', function (e) {
+      if (e.target.closest('a')) return;
+      location.href = 'index.html';
+    });
+  });
+})();
 </script>
 </body>
 </html>

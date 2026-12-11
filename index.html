@@ -29,7 +29,7 @@ body{
   position:absolute;top:-4%;left:-4%;width:108%;height:108%;
   background-size:cover;background-position:center;background-repeat:no-repeat;
   opacity:0;will-change:opacity,transform;
-  animation:bgFade 40s ease-in-out infinite, bgZoom 40s linear infinite;
+  animation:bgFade 24s ease-in-out infinite, bgZoom 24s linear infinite;
 }
 @keyframes bgFade{
   0%{opacity:0}
@@ -59,8 +59,8 @@ header{padding:48px 0 24px}
 .brand{display:flex;flex-direction:column;gap:18px}
 .logo-box{
   display:inline-flex;align-items:center;justify-content:center;
-  background:#fff;border-radius:12px;padding:12px 18px;width:max-content;
-  box-shadow:0 10px 34px rgba(0,0,0,.34);
+  background:transparent;padding:0;width:max-content;
+  filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));
 }
 .logo-box img{height:40px;width:auto;display:block}
 .brand-title{font-size:26px;font-weight:800;letter-spacing:3px;color:#fff}
@@ -105,7 +105,21 @@ header{padding:48px 0 24px}
 }
 .unit-enter{color:#1a3c6e;font-weight:700}
 
-footer{margin:34px 0 40px;text-align:center;font-size:11.5px;color:rgba(255,255,255,.42);line-height:1.9}
+/* 底部固定条：装置剪影循环 + 数据来源声明 */
+.bottom-fixed{position:fixed;left:0;right:0;bottom:0;z-index:5;pointer-events:none}
+.skyline{
+  position:relative;height:126px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 100%);
+}
+.skyline-track{display:flex;width:max-content;height:100%;animation:skylineScroll 40s linear infinite}
+.skyline-track img{width:534px;height:auto;flex:0 0 auto;display:block;opacity:.26}
+@keyframes skylineScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.bottom-fixed footer{
+  background:rgba(4,10,20,.74);border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;font-size:11.5px;color:rgba(255,255,255,.52);line-height:1.8;padding:10px 16px;
+}
+body{padding-bottom:198px}
 
 @media(max-width:640px){
   header{padding:32px 0 18px}
@@ -118,15 +132,16 @@ footer{margin:34px 0 40px;text-align:center;font-size:11.5px;color:rgba(255,255,
   .bg-layer{animation:none;opacity:0}
   .bg-layer:first-child{opacity:1}
   .unit-card{transition:none}
+  .skyline-track{animation:none}
 }
 </style>
 </head>
 <body>
 <div class="bg" aria-hidden="true">
   <div class="bg-layer" style="background-image:url('assets/bg/tasukaran-industrial-plant-7527754.webp');animation-delay:0s"></div>
-  <div class="bg-layer" style="background-image:url('assets/bg/vilkasss-pipeline-8838498.webp');animation-delay:10s"></div>
-  <div class="bg-layer" style="background-image:url('assets/bg/tylijura-ai-generated-9043431.webp');animation-delay:20s"></div>
-  <div class="bg-layer" style="background-image:url('assets/bg/u_h8lmcr5owy-ai-generated-8533746.webp');animation-delay:30s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/vilkasss-pipeline-8838498.webp');animation-delay:6s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/tylijura-ai-generated-9043431.webp');animation-delay:12s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/u_h8lmcr5owy-ai-generated-8533746.webp');animation-delay:18s"></div>
 </div>
 <div class="veil" aria-hidden="true"></div>
 
@@ -148,13 +163,24 @@ footer{margin:34px 0 40px;text-align:center;font-size:11.5px;color:rgba(255,255,
   </div>
   <div class="unit-grid" id="unitGrid"></div>
 
+  </div>
+
+<div class="bottom-fixed">
+  <div class="skyline" aria-hidden="true">
+    <div class="skyline-track">
+      <img src="assets/bg/skyline.webp" alt=""><img src="assets/bg/skyline.webp" alt="">
+      <img src="assets/bg/skyline.webp" alt=""><img src="assets/bg/skyline.webp" alt="">
+      <img src="assets/bg/skyline.webp" alt=""><img src="assets/bg/skyline.webp" alt="">
+      <img src="assets/bg/skyline.webp" alt=""><img src="assets/bg/skyline.webp" alt="">
+    </div>
+  </div>
   <footer>
     数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
     价格仅供参考，不构成交易依据 · 每日自动更新
   </footer>
 </div>
 
-<script src="assets/units.js"></script>
+<script src="assets/units.js?v=3"></script>
 <script>
 (function () {
   var grid = document.getElementById('unitGrid');
