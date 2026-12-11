@@ -9,7 +9,7 @@ on:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
     permissions:
       contents: write
 
@@ -22,16 +22,86 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run price fetcher
+      - name: Fetch prices (thxcl)
+        continue-on-error: true
         env:
           QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
-        run: python fetch_prices.py
+        run: python fetch_prices.py --unit thxcl
 
-      - name: Commit data.json and price_history.json
+      - name: Fetch prices (syhg)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit syhg
+
+      - name: Fetch prices (mjqj 煤基清洁能源)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit mjqj
+
+      - name: Fetch prices (tcrj 特种溶剂)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit tcrj
+
+      - name: Fetch prices (lajh 潞安焦化)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit lajh
+
+      - name: Fetch prices (tj 天脊集团)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit tj
+
+      - name: Fetch prices (fxqj 丰喜泉稷)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit fxqj
+
+      - name: Fetch prices (fxpl 丰喜平陆)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit fxpl
+
+      - name: Fetch prices (fxly 丰喜临猗)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit fxly
+
+      - name: Fetch prices (zyqn 正元氢能)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit zyqn
+
+      - name: Fetch prices (hthg 恒通化工)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit hthg
+
+      - name: Fetch prices (qlyh 齐鲁一化)
+        continue-on-error: true
+        env:
+          QIANFAN_API_KEY: ${{ secrets.QIANFAN_API_KEY }}
+        run: python fetch_prices.py --unit qlyh
+
+      - name: Commit data files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json price_history.json
+          git add data.json data-syhg.json data-mjqj.json data-tcrj.json data-lajh.json data-tj.json 2>/dev/null || true
+          git add data-fxqj.json data-fxpl.json data-fxly.json data-zyqn.json data-hthg.json data-qlyh.json 2>/dev/null || true
+          git add price_history.json price_history_syhg.json price_history_mjqj.json price_history_tcrj.json price_history_lajh.json price_history_tj.json 2>/dev/null || true
+          git add price_history_fxqj.json price_history_fxpl.json price_history_fxly.json price_history_zyqn.json price_history_hthg.json price_history_qlyh.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
