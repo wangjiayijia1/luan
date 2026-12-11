@@ -1005,19 +1005,60 @@ def append_history(data, history_data):
 
 # ==================== News Fetcher ====================
 
-# Commodity news pages on 100ppi.com (same products as our price board)
+# Commodity news pages on 100ppi.com (Taihua's own product line first)
 NEWS_COMMODITY_PAGES = {
-    "\u7eaf\u82ef": "https://www.100ppi.com/news/list-14--364-1.html",
-    "\u4e8c\u6c2f\u7532\u70f7": "https://www.100ppi.com/news/list-14--1323-1.html",
-    "\u7532\u9187": "https://www.100ppi.com/news/list-11--397-1.html",
-    "1,4-\u4e01\u4e8c\u9187": "https://www.100ppi.com/news/list-14--1287-1.html",
-    "\u7eaf\u78b1": "https://www.100ppi.com/news/list-14--533-1.html",
-    "\u82ef\u915a": "https://www.100ppi.com/news/list-14--375-1.html",
-    "\u4e01\u4e8c\u70ef": "https://www.100ppi.com/news/list-14--369-1.html",
-    "\u4e59\u4e8c\u9187": "https://www.100ppi.com/news/list-14--448-1.html",
-    "PP": "https://www.100ppi.com/news/list-15--414-1.html",
-    "LLDPE": "https://www.100ppi.com/news/list-15--409-1.html",
+    "\u5df1\u5185\u9170\u80fa": "https://www.100ppi.com/news/list-14--594-1.html",
+    "\u5df1\u4e8c\u9178": "https://www.100ppi.com/news/list-14--922-1.html",
+    "\u786b\u9178": "https://www.100ppi.com/news/list-14--515-1.html",
+    "\u6db2\u6c28": "https://www.100ppi.com/news/list-14--524-1.html",
+    "\u785d\u9178": "https://www.100ppi.com/news/list-14--928-1.html",
+    "\u53cc\u6c27\u6c34": "https://www.100ppi.com/news/list-14--1239-1.html",
+    "\u7eaf\u82ef": "https://www.100ppi.com/news/list-14--48-1.html",
+    "\u786b\u78fa": "https://www.100ppi.com/news/list-14--404-1.html",
+    "\u73af\u5df1\u916e": "https://www.100ppi.com/news/list-14--929-1.html",
+    "\u73af\u5df1\u70f7": "https://www.100ppi.com/news/list-14--376-1.html",
+    "\u786b\u94f5": "https://www.100ppi.com/news/list-14--567-1.html",
 }
+
+# 化工频道全量动态（按时间倒序，覆盖全部品类，含装置检修/安全事故类快讯）
+NEWS_CHANNEL_PAGES = [
+    "https://www.100ppi.com/news/list-14---1.html",
+    "https://www.100ppi.com/news/list-14---2.html",
+]
+
+# 优先保留的新闻关键词：装置检修、安全事故、开工投产、环保政策
+NEWS_PRIORITY_KEYWORDS = [
+    "\u68c0\u4fee",
+    "\u505c\u8f66",
+    "\u505c\u5de5",
+    "\u505c\u4ea7",
+    "\u77ed\u505c",
+    "\u91cd\u542f",
+    "\u590d\u4ea7",
+    "\u5f00\u5de5",
+    "\u6295\u4ea7",
+    "\u7206\u70b8",
+    "\u4e8b\u6545",
+    "\u6cc4\u6f0f",
+    "\u706b\u707e",
+    "\u4e2d\u6bd2",
+    "\u8d77\u706b",
+    "\u9650\u4ea7",
+    "\u73af\u4fdd",
+    "\u7763\u5bdf",
+    "\u5b89\u5168\u68c0\u67e5",
+    "\u5b89\u5168\u9690\u60a3",
+    "\u6269\u4ea7",
+    "\u65b0\u589e\u4ea7\u80fd",
+    "\u88c5\u7f6e",
+]
+
+# 新闻保留天数（超过则丢弃，避免旧闻堆积刷屏）
+NEWS_MAX_AGE_DAYS = 120
+# 自动抓取新闻总条数上限
+NEWS_MAX_ITEMS = 60
+# 优先类新闻保留上限
+NEWS_MAX_PRIORITY = 30
 
 # Keywords for news classification
 NEWS_SKIP_KEYWORDS = [
@@ -1112,89 +1153,147 @@ def _classify_news(title):
     return "\u884c\u4e1a\u5feb\u8baf"
 
 
-def fetch_news(existing_news, max_items=20):
-    """
-    Fetch chemical industry news from 100ppi.com commodity news pages.
+def _match_commodity(title):
+    """Match a news title to one of Taihua's tracked commodities."""
+    for name in PRODUCT_META.keys():
+        if name in title:
+            return name
+    return ""
 
+
+def _parse_news_items(html, commodity_hint, today_str):
+    """Parse news <li> blocks from a 100ppi list page.
+
+    Each item looks like:
+      <li>[<a ...>分类</a>] <a href=".../news/detail-20261211-6626271.html" ...>标题</a>
+          ↑ <span>2026-12-11 17:12</span></li>
+    """
+    items = []
+    # Split by <li> to keep title / tag / time together
+    for block in re.split(r"<li[^>]*>", html):
+        m = re.search(
+            r'href="((?:https?://www\.100ppi\.com)?/news/detail-\d{8}-\d+\.html)"[^>]*>(.*?)</a>',
+            block,
+            re.S,
+        )
+        if not m:
+            continue
+        link, title_raw = m.group(1), m.group(2)
+        title = re.sub(r"<[^>]+>", "", title_raw)
+        title = title.replace("&nbsp;", " ").replace("&amp;", "&").strip()
+        if len(title) < 8:
+            continue
+
+        date_match = re.search(r"detail-(\d{8})-", link)
+        if not date_match:
+            continue
+        ds = date_match.group(1)
+        date_formatted = f"{ds[:4]}-{ds[4:6]}-{ds[6:8]}"
+
+        # 丢弃过旧新闻
+        if date_formatted < today_str:
+            days_old = (
+                datetime.strptime(today_str, "%Y-%m-%d")
+                - datetime.strptime(date_formatted, "%Y-%m-%d")
+            ).days
+            if days_old > NEWS_MAX_AGE_DAYS:
+                continue
+
+        if any(kw in title for kw in NEWS_SKIP_KEYWORDS):
+            continue
+
+        tm = re.search(r"<span[^>]*>\s*(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2})\s*</span>", block)
+        time_str = tm.group(1)[11:16] if tm else ""
+
+        tag_m = re.search(r">([\u4e00-\u9fa5]{2,6})</a>\]", block)
+        source_tag = tag_m.group(1) if tag_m else ""
+
+        full_url = link if link.startswith("http") else "https://www.100ppi.com" + link
+        commodity = commodity_hint or _match_commodity(title)
+        priority = any(kw in title for kw in NEWS_PRIORITY_KEYWORDS)
+
+        items.append(
+            {
+                "date": date_formatted,
+                "time": time_str,
+                "category": _classify_news(title),
+                "title": title,
+                "url": full_url,
+                "commodity": commodity,
+                "sourceTag": source_tag,
+                "priority": priority,
+                "autoFetched": True,
+            }
+        )
+    return items
+
+
+def fetch_news(existing_news, max_items=NEWS_MAX_ITEMS):
+    """
+    Fetch chemical industry news from 100ppi.com.
+
+    Sources:
+      1) 化工频道全量动态（多页，时间倒序，含装置检修/安全事故快讯）
+      2) 太化产品专属新闻页
+
+    Keeps priority news (检修/事故/开停工) in addition to latest headlines.
     Merges auto-fetched news with existing manually-added news.
-    - existing_news: list of existing news items (may contain manually added ones)
-    - Returns: merged list of news items (max_items auto-fetched + all manual)
     """
     print("  Fetching chemical industry news from 100ppi.com...")
 
+    today_str = datetime.now().strftime("%Y-%m-%d")
     all_news = []
 
-    for commodity, url in NEWS_COMMODITY_PAGES.items():
+    sources = [("", u) for u in NEWS_CHANNEL_PAGES]
+    sources += [(name, u) for name, u in NEWS_COMMODITY_PAGES.items()]
+
+    for commodity, url in sources:
+        label = commodity or u"\u5316\u5de5\u9891\u9053"
         try:
             html = _fetch_page_with_cookie(url)
             if not html:
+                print(f"    [SKIP] {label}")
                 continue
-
-            # Extract news detail links with titles
-            detail_links = re.findall(
-                r'<a[^>]*href="(https?://www\.100ppi\.com/news/detail-[^"]+\.html|/news/detail-[^"]+\.html)"[^>]*>([^<]{10,150})</a>',
-                html,
-            )
-
-            for link, title in detail_links:
-                date_match = re.search(r"detail-(\d{8})-", link)
-                if not date_match:
-                    continue
-                date_str = date_match.group(1)
-                date_formatted = f"{date_str[:4]}-{date_str[4:6]}-{date_str[6:8]}"
-
-                title = title.strip()
-
-                # Skip boring repetitive content
-                if any(kw in title for kw in NEWS_SKIP_KEYWORDS):
-                    continue
-
-                full_url = (
-                    link if link.startswith("http") else "https://www.100ppi.com" + link
-                )
-                category = _classify_news(title)
-
-                all_news.append(
-                    {
-                        "date": date_formatted,
-                        "category": category,
-                        "title": title,
-                        "url": full_url,
-                        "commodity": commodity,
-                        "autoFetched": True,
-                    }
-                )
-
-            print(f"    {commodity}: {len(detail_links)} links found")
+            items = _parse_news_items(html, commodity, today_str)
+            all_news.extend(items)
+            print(f"    {label}: {len(items)} items")
         except Exception as e:
-            print(f"    {commodity}: ERROR - {e}")
-            continue
+            print(f"    {label}: ERROR - {e}")
+        time.sleep(0.2)
 
-    # Deduplicate by title
+    # Deduplicate by title (later sources may repeat channel items)
     seen = set()
     unique_auto = []
     for n in all_news:
-        if n["title"] not in seen:
-            seen.add(n["title"])
-            unique_auto.append(n)
+        if n["title"] in seen:
+            continue
+        seen.add(n["title"])
+        unique_auto.append(n)
 
-    # Sort by date descending
-    unique_auto.sort(key=lambda x: x["date"], reverse=True)
+    # Date descending
+    unique_auto.sort(key=lambda x: (x["date"], x.get("time", "")), reverse=True)
 
-    # Keep only top N auto-fetched
-    unique_auto = unique_auto[:max_items]
+    # Priority items (装置检修 / 安全事故 / 开停工) are always kept
+    priority_items = [n for n in unique_auto if n.get("priority")][:NEWS_MAX_PRIORITY]
+    priority_titles = {n["title"] for n in priority_items}
+
+    # Fill the rest with latest headlines
+    rest = [n for n in unique_auto if n["title"] not in priority_titles]
+    rest = rest[: max(0, max_items - len(priority_items))]
+
+    picked = priority_items + rest
+    picked.sort(key=lambda x: (x["date"], x.get("time", "")), reverse=True)
 
     # Separate manual news (no autoFetched flag) from existing
     manual_news = [n for n in (existing_news or []) if not n.get("autoFetched")]
 
-    # Merge: manual first, then auto-fetched
-    # Avoid duplicates: skip auto-fetched items whose title matches a manual one
     manual_titles = {n.get("title", "") for n in manual_news}
-    auto_filtered = [n for n in unique_auto if n["title"] not in manual_titles]
+    auto_filtered = [n for n in picked if n["title"] not in manual_titles]
 
     merged = manual_news + auto_filtered
     print(
-        f"  News: {len(manual_news)} manual + {len(auto_filtered)} auto-fetched = {len(merged)} total"
+        f"  News: {len(manual_news)} manual + {len(auto_filtered)} auto-fetched "
+        f"({len(priority_items)} priority) = {len(merged)} total"
     )
     return merged
 
@@ -1314,7 +1413,7 @@ def main():
 
     print("\n[2/3] Fetching chemical industry news...")
     existing_news = existing.get("news", []) if existing else []
-    news_items = fetch_news(existing_news, max_items=20)
+    news_items = fetch_news(existing_news, max_items=NEWS_MAX_ITEMS)
 
     print("\n[3/3] Building data.json...")
     data = build_data(prices, existing, news_items)

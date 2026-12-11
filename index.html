@@ -111,6 +111,15 @@ body{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-ser
 .news-board-body{max-height:none;overflow:visible}
 .news-board-toggle{padding:4px 12px;border-radius:4px;border:1px solid var(--c-border);background:var(--c-bg);color:var(--c-text-sec);font-size:12px;cursor:pointer;font-family:inherit;transition:all .2s}
 .news-board-toggle:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.news-filter{display:flex;flex-wrap:wrap;gap:6px;padding:10px 18px;border-bottom:1px solid var(--c-border);background:rgba(26,60,110,.02)}
+.news-filter-btn{padding:3px 11px;border-radius:12px;border:1px solid var(--c-border);background:var(--c-bg);color:var(--c-text-sec);font-size:12px;cursor:pointer;font-family:inherit;transition:all .2s}
+.news-filter-btn:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.news-filter-btn.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;font-weight:600}
+.news-filter-btn .nf-count{opacity:.75;margin-left:3px;font-size:11px}
+.news-item.priority-hit{background:rgba(217,119,6,.04)}
+.news-item.priority-hit:hover{background:rgba(217,119,6,.08)}
+.news-item-time{font-size:11px;color:var(--c-text-dim);margin-left:6px}
+.news-stale-badge{font-size:10px;padding:1px 6px;border-radius:3px;background:rgba(217,119,6,.12);color:var(--c-warn);margin-left:6px}
 .news-list{padding:8px 0}
 .news-item{display:flex;gap:12px;padding:10px 18px;border-bottom:1px solid rgba(220,224,230,.5);transition:background .2s}
 .news-item:last-child{border-bottom:none}
@@ -351,7 +360,19 @@ a.news-item-title:hover{color:var(--c-primary)}
 .modal-price span{font-size:14px;font-weight:400;color:var(--c-text-dim)}
 .modal-change{font-size:13px;margin-top:4px}
 .modal-chart-wrap{background:var(--c-bg);border-radius:8px;padding:16px;margin-bottom:16px}
-.modal-chart{width:100%;height:280px;display:block}
+.modal-chart{width:100%;height:280px;display:block;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.modal-chart.dragging{cursor:grabbing}
+
+/* Trend range selector */
+.modal-range-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}
+.range-btn{padding:3px 10px;border-radius:12px;border:1px solid var(--c-border);background:var(--c-bg);color:var(--c-text-sec);font-size:12px;cursor:pointer;font-family:inherit;transition:all .2s;white-space:nowrap}
+.range-btn:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.range-btn.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;font-weight:600}
+.range-divider{width:1px;height:16px;background:var(--c-border);margin:0 2px}
+.range-spacer{flex:1}
+.range-btn.export-btn{border-color:var(--c-primary);color:var(--c-primary);font-weight:600}
+.range-btn.export-btn:hover{background:var(--c-primary);color:#fff}
+.modal-range-info{font-size:11px;color:var(--c-text-dim);margin-bottom:6px;text-align:center}
 .modal-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .modal-stat{text-align:center;padding:12px;border-radius:6px;background:var(--c-panel2)}
 .modal-stat .ms-val{font-size:16px;font-weight:700}
@@ -575,7 +596,8 @@ a.news-item-title:hover{color:var(--c-primary)}
         </div>
         <button class="news-board-toggle" id="newsToggle">收起 &#x25B2;</button>
       </div>
-      <div class="news-board-body expanded" id="newsBody">
+<div class="news-board-body expanded" id="newsBody">
+        <div class="news-filter" id="newsFilter"></div>
         <div class="news-list" id="newsList"></div>
       </div>
     </div>
@@ -608,6 +630,21 @@ let priceData=null;
 let priceHistory=[];
 let activeProfitPeriod='today';
 let leaderView=false;
+let newsFilter='\u5168\u90e8';
+
+// ==================== TREND CHART STATE (drag / month view / export) ====================
+const trendState={
+  item:null,          // 当前产品
+  all:[],             // 全部历史 [{date:'2026-07-22', price:1234}]
+  trend:'flat',
+  viewStart:0,        // 可视窗口起始下标
+  viewCount:30,       // 可视窗口条数
+  rangeLabel:'近30天',
+  dragActive:false,
+  dragStartX:0,
+  dragStartView:0,
+  bound:false,        // 事件是否已绑定
+};
 
 async function loadData(cacheBust=false){
   try{
@@ -655,13 +692,32 @@ async function loadHistory(cacheBust=false){
   }catch(err){console.warn('Failed to load price_history.json:',err);}
 }
 
-function getHistory(item){
-  if(priceHistory.length>=7){
-    const hist=priceHistory.slice(-30).map(h=>({date:h.date.slice(5).replace('-','/'),price:h.prices[item.name]||item.price}));
+// 全部历史（YYYY-MM-DD），供趋势图拖动/月度回看使用
+function getHistoryAll(item){
+  if(priceHistory.length>=1){
+    const hist=priceHistory.map(h=>({
+      date:h.date,
+      price:(h.prices&&h.prices[item.name])||item.price
+    })).filter(d=>d.price>0);
     if(hist.length>0) hist[hist.length-1].price=item.price;
-    return hist;
+    if(hist.length>=2) return hist;
   }
-  return generateHistory(item);
+  // 历史不足：用 30 天模拟数据补齐（标注 simulated）
+  const today=new Date();
+  return generateHistory(item).map((d,i)=>{
+    const dt=new Date(today);
+    dt.setDate(dt.getDate()-(29-i));
+    const y=dt.getFullYear();
+    const m=String(dt.getMonth()+1).padStart(2,'0');
+    const day=String(dt.getDate()).padStart(2,'0');
+    return {date:y+'-'+m+'-'+day,price:d.price,simulated:true};
+  });
+}
+
+// 兼容旧调用：近 30 天，日期 MM/DD
+function getHistory(item){
+  const all=getHistoryAll(item);
+  return all.slice(-30).map(d=>({date:d.date.slice(5).replace('-','/'),price:d.price}));
 }
 
 function getAvgProfit(line,days){
@@ -715,30 +771,57 @@ function renderNewsBoard(){
     else{autoBadge.style.display="none";}
   }
   const catMap={'\u88c5\u7f6e\u68c0\u4fee':'news-tag-device','\u884c\u4e1a\u5feb\u8baf':'news-tag-industry','\u5e02\u573a\u52a8\u6001':'news-tag-market','\u4ef7\u683c\u9884\u8b66':'news-tag-price','\u5b89\u5168\u4e8b\u6545':'news-tag-safety','\u653f\u7b56\u6cd5\u89c4':'news-tag-policy'};
-  const sortedNews=[...newsItems].sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+const sortedNews=[...newsItems].sort((a,b)=>(b.date||"").localeCompare(a.date||""));
   const productNames=[...products,...rawMaterials,...intermediates].map(i=>i.name);
-  const filteredNews=sortedNews.filter(n=>{
-    const t=(n.title||"")+(n.summary||"")+(n.commodity||"");
-    return productNames.some(pn=>t.includes(pn));
-  });
-  const displayNews=filteredNews.length>0?filteredNews:sortedNews;
+
+  // ---- 分类筛选（默认全部展示，不再按产品名强过滤）----
+  const catOrder=["\u5168\u90e8","\u88c5\u7f6e\u68c0\u4fee","\u5b89\u5168\u4e8b\u6545","\u5e02\u573a\u52a8\u6001","\u653f\u7b56\u6cd5\u89c4","\u884c\u4e1a\u5feb\u8baf"];
+  const countByCat={};
+  sortedNews.forEach(n=>{const c=n.category||"\u884c\u4e1a\u5feb\u8baf";countByCat[c]=(countByCat[c]||0)+1;});
+  const filterEl=document.getElementById("newsFilter");
+  if(filterEl){
+    filterEl.innerHTML=catOrder.filter(c=>c==="\u5168\u90e8"||countByCat[c]).map(c=>{
+      const cnt=c==="\u5168\u90e8"?sortedNews.length:(countByCat[c]||0);
+      return '<button class="news-filter-btn'+(newsFilter===c?' active':'')+'" data-cat="'+c+'">'+c+'<span class="nf-count">'+cnt+'</span></button>';
+    }).join("");
+    filterEl.querySelectorAll(".news-filter-btn").forEach(btn=>{
+      btn.addEventListener("click",()=>{newsFilter=btn.dataset.cat;renderNewsBoard();});
+    });
+  }
+  const displayNews=newsFilter==="\u5168\u90e8"?sortedNews:sortedNews.filter(n=>(n.category||"\u884c\u4e1a\u5feb\u8baf")===newsFilter);
+
+  // ---- 新闻新鲜度提示 ----
+  const latestDate=sortedNews.reduce((m,n)=>((n.date||"")>m?n.date:m),"");
+  const staleDays=latestDate?Math.floor((Date.now()-new Date(latestDate.replace(/-/g,"/")))/86400000):999;
+  if(autoBadge&&autoBadge.style.display!=="none"&&staleDays>7){
+    autoBadge.textContent="\u6700\u65b0\u65b0\u95fb\u5df2 "+staleDays+" \u5929\u672a\u66f4\u65b0";
+    autoBadge.style.background="rgba(217,119,6,.12)";
+    autoBadge.style.color="var(--c-warn)";
+  }
+
   const html=displayNews.map(n=>{
     const parts=(n.date||"").split("-");
     const monthStr=parts.length>=2?(parts[1]+"\u6708"):"";
     const dayStr=parts.length>=3?parts[2]:"";
     const catClass=catMap[n.category]||'news-tag-industry';
     const commodityTag=n.commodity?'<span class="news-item-commodity">'+n.commodity+'</span>':'';
+    const related=productNames.some(pn=>((n.title||"")+(n.commodity||"")).includes(pn));
     const titleHtml=n.url?'<a href="'+n.url+'" target="_blank" rel="noopener" class="news-item-title">'+n.title+'</a>':'<div class="news-item-title">'+n.title+'</div>';
-    return '<div class="news-item">'+
+    return '<div class="news-item'+(n.priority?' priority-hit':'')+'">'+
       '<div class="news-item-date"><div class="ni-day">'+dayStr+'</div><div class="ni-month">'+monthStr+'</div></div>'+
       '<div class="news-item-content">'+
         '<span class="news-item-tag '+catClass+'">'+(n.category||"")+'</span>'+
-        commodityTag+titleHtml+
-        '<div class="news-item-summary">'+(n.summary||"")+'</div>'+
+        (n.priority?'<span class="news-item-tag news-tag-safety">\u91cd\u8981</span>':'')+
+        commodityTag+(related?'<span class="news-item-commodity">\u672c\u5382\u54c1</span>':'')+
+        titleHtml+
+        (n.time?'<span class="news-item-time">'+n.time+'</span>':'')+
+        (n.summary?'<div class="news-item-summary">'+n.summary+'</div>':'')+
         (n.source?'<div class="news-item-source">\u6765\u6e90\uff1a'+n.source+'</div>':'')+
       '</div></div>';
   }).join("");
-  document.getElementById("newsList").innerHTML=html;
+  document.getElementById("newsList").innerHTML=displayNews.length===0
+    ?'<div style="padding:24px;text-align:center;color:var(--c-text-dim);font-size:13px">\u8be5\u5206\u7c7b\u4e0b\u6682\u65e0\u65b0\u95fb</div>'
+    :html;
 }
 
 function initNewsToggle(){
@@ -1192,13 +1275,16 @@ function renderAIAnalysis(){
 
 // ==================== TREND MODAL ====================
 function showTrendModal(item){
-  const history=getHistory(item);
-  const isReal=priceHistory.length>=7;
-  const prices=history.map(d=>d.price);
-  const minP=Math.min(...prices);const maxP=Math.max(...prices);
-  const avgP=Math.round(prices.reduce((a,b)=>a+b,0)/prices.length);
+  const all=getHistoryAll(item);
+  const isReal=priceHistory.length>=7 && !all.some(d=>d.simulated);
   const arrow=item.trend==="up"?"\u25B2":item.trend==="down"?"\u25BC":"\u2014";
   const changeColor=item.trend==="up"?"var(--c-up)":item.trend==="down"?"var(--c-down)":"var(--c-flat)";
+
+  trendState.item=item;
+  trendState.all=all;
+  trendState.trend=item.trend||"flat";
+  trendState.bound=false;
+
   let alertHTML="";
   if(item.alert){
     const a=item.alert;let icon="\u26a0";
@@ -1214,22 +1300,175 @@ function showTrendModal(item){
     '<div style="text-align:right"><div class="modal-price">'+item.price.toLocaleString()+'<span>'+item.unit+'</span></div>'+
     '<div class="modal-change" style="color:'+changeColor+'">'+arrow+' '+(item.change>0?"+":"")+item.change+' ('+(item.changePct>0?"+":"")+item.changePct+'%)</div></div></div>'+
     alertHTML+
+    '<div class="modal-range-bar" id="trendRangeBar"></div>'+
+    '<div class="modal-range-info" id="trendRangeInfo"></div>'+
     '<div class="modal-chart-wrap"><canvas class="modal-chart" id="trendCanvas"></canvas></div>'+
     '<div class="modal-chart-label" style="text-align:center;font-size:11px;color:var(--c-text-dim);margin-top:4px">'+(isReal?'\u25cf \u771f\u5b9e\u5386\u53f2\u6570\u636e':'\u25cb \u6a21\u62df\u8d8b\u52bf\uff08\u5f85\u5386\u53f2\u6570\u636e\u79ef\u7d2f\uff09')+' \u00b7 \u865a\u7ebf\u4e3a\u7ebf\u6027\u56de\u5f52\u9884\u6d4b\uff0c\u4ec5\u4f9b\u53c2\u8003</div>'+
-    '<div class="modal-stats">'+
-      '<div class="modal-stat"><div class="ms-val" style="color:var(--c-up)">'+maxP.toLocaleString()+'</div><div class="ms-lbl">'+history.length+'\u65e5\u6700\u9ad8</div></div>'+
-      '<div class="modal-stat"><div class="ms-val" style="color:var(--c-down)">'+minP.toLocaleString()+'</div><div class="ms-lbl">'+history.length+'\u65e5\u6700\u4f4e</div></div>'+
-      '<div class="modal-stat"><div class="ms-val" style="color:var(--c-primary)">'+avgP.toLocaleString()+'</div><div class="ms-lbl">'+history.length+'\u65e5\u5747\u503c</div></div>'+
-      '<div class="modal-stat"><div class="ms-val" style="color:'+changeColor+'">'+(item.weekPct>0?"+":"")+item.weekPct+'%</div><div class="ms-lbl">\u5468\u6da8\u8dcc</div></div>'+
-    '</div>'+
+    '<div class="modal-stats" id="trendStats"></div>'+
     '<div class="modal-ai-analysis">'+
       '<div class="modal-ai-title"><span class="ai-icon">\u26a1</span><span class="ai-label">AI \u4ef7\u683c\u6ce2\u52a8\u5206\u6790</span></div>'+
       '<div class="modal-ai-content" id="trendAIContent"></div>'+
     '</div>';
   document.getElementById("modalOverlay").classList.add("active");
-  setTimeout(()=>drawTrendChart(document.getElementById("trendCanvas"),history,item.trend),50);
-  // Generate AI price analysis
-  setTimeout(()=>renderTrendAIAnalysis(item,history),60);
+
+  applyTrendRange('30d',false);
+  renderTrendRangeBar();
+  setTimeout(()=>{redrawTrend();bindTrendDrag();},50);
+  setTimeout(()=>renderTrendAIAnalysis(item,all.slice(-30)),60);
+}
+
+// ---- 时间范围切换（近7/30/90天、全部、各月份）----
+function applyTrendRange(mode,redraw){
+  const all=trendState.all||[];
+  const n=all.length;
+  if(!n) return;
+  if(mode==='all'){
+    trendState.viewStart=0;trendState.viewCount=n;trendState.rangeLabel='\u5168\u90e8';
+  }else if(/^\d+d$/.test(mode)){
+    const days=parseInt(mode,10);
+    trendState.viewCount=Math.min(days,n);
+    trendState.viewStart=Math.max(0,n-trendState.viewCount);
+    trendState.rangeLabel='\u8fd1'+days+'\u5929';
+  }else if(/^\d{4}-\d{2}$/.test(mode)){
+    const idxs=[];
+    all.forEach((d,i)=>{if((d.date||'').startsWith(mode))idxs.push(i);});
+    if(idxs.length){
+      trendState.viewStart=idxs[0];
+      trendState.viewCount=idxs[idxs.length-1]-idxs[0]+1;
+      trendState.rangeLabel=mode.slice(0,4)+'\u5e74'+parseInt(mode.slice(5),10)+'\u6708';
+    }
+  }
+  trendState.rangeMode=mode;
+  if(redraw!==false){
+    redrawTrend();
+    renderTrendRangeBar();
+  }
+}
+
+function renderTrendRangeBar(){
+  const bar=document.getElementById('trendRangeBar');
+  if(!bar) return;
+  const all=trendState.all||[];
+  const months=[...new Set(all.map(d=>(d.date||'').slice(0,7)).filter(Boolean))].sort().reverse().slice(0,14);
+  const fixed=[['7d','\u8fd17\u5929'],['30d','\u8fd130\u5929'],['90d','\u8fd190\u5929'],['all','\u5168\u90e8']];
+  let html=fixed.map(([m,l])=>'<button class="range-btn'+(trendState.rangeMode===m?' active':'')+'" data-mode="'+m+'">'+l+'</button>').join('');
+  html+='<span class="range-divider"></span>';
+  html+=months.map(m=>{
+    const label=m.slice(0,4)+'\u5e74'+parseInt(m.slice(5),10)+'\u6708';
+    return '<button class="range-btn'+(trendState.rangeMode===m?' active':'')+'" data-mode="'+m+'">'+label+'</button>';
+  }).join('');
+  html+='<span class="range-spacer"></span><button class="range-btn export-btn" id="trendExportBtn">\u5bfc\u51faCSV</button>';
+  bar.innerHTML=html;
+  bar.querySelectorAll('.range-btn[data-mode]').forEach(btn=>{
+    btn.addEventListener('click',()=>applyTrendRange(btn.dataset.mode,true));
+  });
+  const ex=document.getElementById('trendExportBtn');
+  if(ex) ex.addEventListener('click',exportTrendData);
+}
+
+function redrawTrend(){
+  const canvas=document.getElementById('trendCanvas');
+  if(!canvas) return;
+  const all=trendState.all||[];
+  if(!all.length) return;
+  const start=Math.max(0,Math.min(trendState.viewStart,all.length-1));
+  const count=Math.max(1,Math.min(trendState.viewCount,all.length-start));
+  const slice=all.slice(start,start+count);
+  const isLatest=(start+count>=all.length);
+  drawTrendChart(canvas,slice,trendState.trend,{isLatest:isLatest});
+  renderTrendStats(slice);
+
+  const info=document.getElementById('trendRangeInfo');
+  if(info){
+    const first=slice[0]?slice[0].date:'';
+    const last=slice[slice.length-1]?slice[slice.length-1].date:'';
+    const hint=all.length>count?'\u00b7 \u62d6\u52a8\u66f2\u7ebf\u53ef\u5e73\u79fb\u67e5\u770b':'';
+    info.textContent=first+' ~ '+last+'\uff08'+count+'/'+all.length+' \u4e2a\u6570\u636e\u70b9\uff09'+hint;
+  }
+}
+
+function renderTrendStats(slice){
+  const el=document.getElementById('trendStats');
+  if(!el||!slice.length) return;
+  const prices=slice.map(d=>d.price);
+  const maxP=Math.max(...prices),minP=Math.min(...prices);
+  const avgP=prices.reduce((a,b)=>a+b,0)/prices.length;
+  const firstP=prices[0],lastP=prices[prices.length-1];
+  const chg=((lastP-firstP)/firstP*100);
+  const chgColor=chg>0.01?'var(--c-up)':chg<-0.01?'var(--c-down)':'var(--c-flat)';
+  el.innerHTML=
+    '<div class="modal-stat"><div class="ms-val" style="color:var(--c-up)">'+Math.round(maxP).toLocaleString()+'</div><div class="ms-lbl">\u533a\u95f4\u6700\u9ad8</div></div>'+
+    '<div class="modal-stat"><div class="ms-val" style="color:var(--c-down)">'+Math.round(minP).toLocaleString()+'</div><div class="ms-lbl">\u533a\u95f4\u6700\u4f4e</div></div>'+
+    '<div class="modal-stat"><div class="ms-val" style="color:var(--c-primary)">'+Math.round(avgP).toLocaleString()+'</div><div class="ms-lbl">\u533a\u95f4\u5747\u503c</div></div>'+
+    '<div class="modal-stat"><div class="ms-val" style="color:'+chgColor+'">'+(chg>0?'+':'')+chg.toFixed(1)+'%</div><div class="ms-lbl">\u533a\u95f4\u6da8\u8dcc</div></div>';
+}
+
+// ---- 拖动平移（鼠标 / 触摸通用）----
+function bindTrendDrag(){
+  const canvas=document.getElementById('trendCanvas');
+  if(!canvas) return;
+  canvas.style.touchAction='pan-y';
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+  function onDown(e){
+    if((trendState.all||[]).length<2) return;
+    trendState.dragActive=true;
+    trendState.dragStartX=(e.touches?e.touches[0].clientX:e.clientX);
+    trendState.dragStartView=trendState.viewStart;
+    canvas.classList.add('dragging');
+  }
+  function onMove(e){
+    if(!trendState.dragActive) return;
+    const x=(e.touches?e.touches[0].clientX:e.clientX);
+    const dx=x-trendState.dragStartX;
+    const cw=Math.max(10,canvas.clientWidth-76);
+    const step=cw/Math.max(1,trendState.viewCount-1);
+    const shift=Math.round(-dx/step);
+    const maxStart=Math.max(0,(trendState.all||[]).length-trendState.viewCount);
+    const ns=clamp(trendState.dragStartView+shift,0,maxStart);
+    if(ns!==trendState.viewStart){
+      trendState.viewStart=ns;
+      redrawTrend();
+    }
+    if(e.cancelable) e.preventDefault();
+  }
+  function onUp(){
+    trendState.dragActive=false;
+    canvas.classList.remove('dragging');
+  }
+
+  canvas.addEventListener('pointerdown',onDown);
+  canvas.addEventListener('pointermove',onMove);
+  canvas.addEventListener('pointerup',onUp);
+  canvas.addEventListener('pointercancel',onUp);
+  canvas.addEventListener('pointerleave',onUp);
+  // 触摸兜底（部分老浏览器无 PointerEvent）
+  canvas.addEventListener('touchstart',onDown,{passive:true});
+  canvas.addEventListener('touchmove',onMove,{passive:false});
+  canvas.addEventListener('touchend',onUp);
+}
+
+// ---- 导出当前产品全部历史到本地 CSV ----
+function exportTrendData(){
+  const all=trendState.all||[];
+  if(!all.length) return;
+  const item=trendState.item||{name:'product'};
+  const rows=[['\u65e5\u671f','\u4ef7\u683c(\u5143/\u5428)','\u6570\u636e\u7c7b\u578b']];
+  all.forEach(d=>rows.push([d.date,d.price,d.simulated?'\u6a21\u62df':'\u5b9e\u9645']));
+  const esc=v=>{
+    const s=String(v);
+    return /[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;
+  };
+  const csv='\ufeff'+rows.map(r=>r.map(esc).join(',')).join('\r\n');
+  const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;
+  a.download=item.name+'_'+'\u4ef7\u683c\u5386\u53f2_'+new Date().toISOString().slice(0,10)+'.csv';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 
 function renderTrendAIAnalysis(item,history){
@@ -1242,7 +1481,7 @@ function renderTrendAIAnalysis(item,history){
     let html='<div class="trend-ai-summary">'+pa.summary+'</div>';
     if(pa.reasons&&pa.reasons.length>0){
       html+='<div class="trend-ai-reasons-title">\u4e3b\u8981\u539f\u56e0\uff1a</div><ul class="trend-ai-reasons">';
-      pa.reasons.forEach(r=>{html+='<li>'+r+'</li>';});
+      pa.reasons.forEach(r=>{html+='<li>\u2022 '+r+'</li>';});
       html+='</ul>';
     }
     if(pa.outlook){
@@ -1293,91 +1532,123 @@ function renderTrendAIAnalysis(item,history){
   }
   let html='<div class="trend-ai-summary">'+summary+'</div>';
   html+='<div class="trend-ai-reasons-title">\u4e3b\u8981\u539f\u56e0\uff1a</div><ul class="trend-ai-reasons">';
-  reasons.forEach(r=>{html+='<li>'+r+'</li>';});
+  reasons.forEach(r=>{html+='<li>\u2022 '+r+'</li>';});
   html+='</ul>';
   html+='<div class="trend-ai-outlook"><span class="trend-ai-outlook-label">\u540e\u5e02\u5c55\u671b\uff1a</span>'+outlook+'</div>';
   el.innerHTML=html;
 }
 
-function drawTrendChart(canvas,data,trend){
-  if(!canvas) return;
+function drawTrendChart(canvas,data,trend,opts){
+  opts=opts||{};
+  if(!canvas||!data||!data.length) return;
   const ctx=canvas.getContext("2d");
   const dpr=window.devicePixelRatio||1;
   const w=canvas.clientWidth;const h=canvas.clientHeight;
-  canvas.width=w*dpr;canvas.height=h*dpr;ctx.scale(dpr,dpr);
+  if(w<=0||h<=0) return;
+  canvas.width=w*dpr;canvas.height=h*dpr;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
   ctx.clearRect(0,0,w,h);
-  const pad={top:20,right:20,bottom:28,left:52};
-  const cw=w-pad.left-pad.right;const ch=h-pad.top-pad.bottom;
-  const prices=data.map(d=>d.price);const minP=Math.min(...prices);const maxP=Math.max(...prices);
-  const range=Math.max(maxP-minP,1);const yMin=minP-range*0.15;const yMax=maxP+range*0.15;
-  ctx.strokeStyle="#dce0e6";ctx.lineWidth=1;ctx.fillStyle="#9ca3af";ctx.font="10px monospace";ctx.textAlign="right";
+
+  const pad={top:20,right:20,bottom:28,left:56};
+  const cw=Math.max(10,w-pad.left-pad.right);
+  const ch=Math.max(10,h-pad.top-pad.bottom);
+  const n=data.length;
+  const prices=data.map(d=>d.price);
+  const minP=Math.min(...prices),maxP=Math.max(...prices);
+  const range=Math.max(maxP-minP,1);
+  const yMin=minP-range*0.15,yMax=maxP+range*0.15;
+  const xAt=i=> n<=1 ? pad.left+cw/2 : pad.left+(cw/(n-1))*i;
+  const yAt=p=> pad.top+ch-((p-yMin)/(yMax-yMin))*ch;
+
+  // ---- 网格与 Y 轴 ----
+  ctx.strokeStyle="#dce0e6";ctx.lineWidth=1;ctx.fillStyle="#9ca3af";
+  ctx.font="10px monospace";ctx.textAlign="right";
   for(let i=0;i<=4;i++){
-    const y=pad.top+(ch/4)*i;ctx.beginPath();ctx.moveTo(pad.left,y);ctx.lineTo(pad.left+cw,y);ctx.stroke();
-    const val=yMax-((yMax-yMin)/4)*i;ctx.fillText(Math.round(val).toLocaleString(),pad.left-6,y+3);
-  }
-  const lineColor=trend==="up"?"#c41e3a":trend==="down"?"#1a7a3c":"#8895a5";
-  ctx.beginPath();
-  data.forEach((d,i)=>{
-    const x=pad.left+(cw/(data.length-1))*i;
-    const y=pad.top+ch-((d.price-yMin)/(yMax-yMin))*ch;
-    if(i===0) ctx.moveTo(x,y);else ctx.lineTo(x,y);
-  });
-  ctx.lineTo(pad.left+cw,pad.top+ch);ctx.lineTo(pad.left,pad.top+ch);ctx.closePath();
-  const grad=ctx.createLinearGradient(0,pad.top,0,pad.top+ch);
-  const fillColor=trend==="up"?"rgba(196,30,58,0.08)":trend==="down"?"rgba(26,122,60,0.08)":"rgba(136,149,165,0.08)";
-  grad.addColorStop(0,fillColor);grad.addColorStop(1,"rgba(0,0,0,0)");ctx.fillStyle=grad;ctx.fill();
-  ctx.strokeStyle=lineColor;ctx.lineWidth=2;ctx.lineJoin="round";ctx.beginPath();
-  data.forEach((d,i)=>{
-    const x=pad.left+(cw/(data.length-1))*i;
-    const y=pad.top+ch-((d.price-yMin)/(yMax-yMin))*ch;
-    if(i===0) ctx.moveTo(x,y);else ctx.lineTo(x,y);
-  });
-  ctx.stroke();
-  const lastX=pad.left+cw;const lastY=pad.top+ch-((data[data.length-1].price-yMin)/(yMax-yMin))*ch;
-  ctx.fillStyle=lineColor;ctx.beginPath();ctx.arc(lastX,lastY,5,0,Math.PI*2);ctx.fill();
-  ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.stroke();
-  ctx.fillStyle="#9ca3af";ctx.font="10px sans-serif";ctx.textAlign="center";
-  for(let i=0;i<data.length;i+=7){
-    const x=pad.left+(cw/(data.length-1))*i;ctx.fillText(data[i].date,x,h-8);
+    const y=pad.top+(ch/4)*i;
+    ctx.beginPath();ctx.moveTo(pad.left,y);ctx.lineTo(pad.left+cw,y);ctx.stroke();
+    const val=yMax-((yMax-yMin)/4)*i;
+    ctx.fillText(Math.round(val).toLocaleString(),pad.left-6,y+3);
   }
 
-  // ---- Forecast extension (simple linear regression on last 7 points) ----
-  var forecastDays=3;
-  var sampleSize=Math.min(data.length,7);
-  var sample=data.slice(-sampleSize);
-  var sumX=0,sumY=0,sumXY=0,sumXX=0;
-  for(var si=0;si<sample.length;si++){
-    sumX+=si;sumY+=sample[si].price;sumXY+=si*sample[si].price;sumXX+=si*si;
+  const lineColor=trend==="up"?"#c41e3a":trend==="down"?"#1a7a3c":"#8895a5";
+
+  // ---- 面积填充 ----
+  if(n>1){
+    ctx.beginPath();
+    data.forEach((d,i)=>{
+      const x=xAt(i),y=yAt(d.price);
+      if(i===0) ctx.moveTo(x,y);else ctx.lineTo(x,y);
+    });
+    ctx.lineTo(xAt(n-1),pad.top+ch);
+    ctx.lineTo(xAt(0),pad.top+ch);
+    ctx.closePath();
+    const grad=ctx.createLinearGradient(0,pad.top,0,pad.top+ch);
+    const fillColor=trend==="up"?"rgba(196,30,58,0.08)":trend==="down"?"rgba(26,122,60,0.08)":"rgba(136,149,165,0.08)";
+    grad.addColorStop(0,fillColor);grad.addColorStop(1,"rgba(0,0,0,0)");
+    ctx.fillStyle=grad;ctx.fill();
   }
-  var n=sample.length;
-  var slope=(n*sumXY-sumX*sumY)/(n*sumXX-sumX*sumX||1);
-  var intercept=(sumY-slope*sumX)/n;
-  // Build forecast points
-  var lastIdx=data.length-1;
-  var foreStartX=pad.left+(cw/(data.length-1))*lastIdx;
-  var foreStartY=pad.top+ch-((data[lastIdx].price-yMin)/(yMax-yMin))*ch;
-  ctx.save();
-  ctx.strokeStyle="#888";
-  ctx.lineWidth=1.5;
-  ctx.setLineDash([4,4]);
-  ctx.beginPath();
-  ctx.moveTo(foreStartX,foreStartY);
-  for(var fi=1;fi<=forecastDays;fi++){
-    var predictPrice=intercept+slope*(sampleSize-1+fi);
-    // Clamp to chart area
-    var predictY=pad.top+ch-((predictPrice-yMin)/(yMax-yMin))*ch;
-    if(predictY<pad.top) predictY=pad.top+4;
-    if(predictY>pad.top+ch) predictY=pad.top+ch-4;
-    // Extend X axis proportionally
-    var predictX=foreStartX+(cw/(data.length-1))*fi;
-    ctx.lineTo(predictX,predictY);
-  }
+
+  // ---- 折线 ----
+  ctx.strokeStyle=lineColor;ctx.lineWidth=2;ctx.lineJoin="round";ctx.beginPath();
+  data.forEach((d,i)=>{
+    const x=xAt(i),y=yAt(d.price);
+    if(i===0) ctx.moveTo(x,y);else ctx.lineTo(x,y);
+  });
   ctx.stroke();
-  ctx.restore();
-  // Draw forecast label
-  ctx.fillStyle="#888";ctx.font="10px sans-serif";ctx.textAlign="center";
-  var foreMidX=Math.min(foreStartX+(cw/(data.length-1))*0.8, w-25);
-  ctx.fillText("\u9884\u6d4b",foreMidX,Math.max(foreStartY-12,pad.top+12));
+
+  // ---- 末端点 ----
+  const lastX=xAt(n-1),lastY=yAt(data[n-1].price);
+  ctx.fillStyle=lineColor;ctx.beginPath();ctx.arc(lastX,lastY,5,0,Math.PI*2);ctx.fill();
+  ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.stroke();
+
+  // ---- X 轴日期标签（自适应，始终含最后一点）----
+  ctx.fillStyle="#9ca3af";ctx.font="10px sans-serif";ctx.textAlign="center";
+  const shortDate=s=>s?s.slice(5).replace("-","/"):"";
+  const step=Math.max(1,Math.ceil(n/6));
+  for(let i=0;i<n;i+=step){
+    ctx.fillText(shortDate(data[i].date),xAt(i),h-8);
+  }
+  if((n-1)%step!==0){
+    ctx.fillText(shortDate(data[n-1].date),xAt(n-1),h-8);
+  }
+
+  // ---- 预测线：仅当视图包含最新数据且点数足够 ----
+  if(opts.isLatest!==false && n>=4){
+    var forecastDays=3;
+    var sampleSize=Math.min(n,7);
+    var sample=data.slice(-sampleSize);
+    var sumX=0,sumY=0,sumXY=0,sumXX=0;
+    for(var si=0;si<sample.length;si++){
+      sumX+=si;sumY+=sample[si].price;sumXY+=si*sample[si].price;sumXX+=si*si;
+    }
+    var sn=sample.length;
+    var slope=(sn*sumXY-sumX*sumY)/(sn*sumXX-sumX*sumX||1);
+    var intercept=(sumY-slope*sumX)/sn;
+    var lastIdx=n-1;
+    var foreStartX=xAt(lastIdx);
+    var foreStartY=yAt(data[lastIdx].price);
+    var stepX=(n>1)?(cw/(n-1)):cw;
+    ctx.save();
+    ctx.strokeStyle="#888";
+    ctx.lineWidth=1.5;
+    ctx.setLineDash([4,4]);
+    ctx.beginPath();
+    ctx.moveTo(foreStartX,foreStartY);
+    for(var fi=1;fi<=forecastDays;fi++){
+      var predictPrice=intercept+slope*(sampleSize-1+fi);
+      var predictY=yAt(predictPrice);
+      if(predictY<pad.top) predictY=pad.top+4;
+      if(predictY>pad.top+ch) predictY=pad.top+ch-4;
+      var predictX=Math.min(foreStartX+stepX*fi,w-pad.right-2);
+      ctx.lineTo(predictX,predictY);
+    }
+    ctx.stroke();
+    ctx.restore();
+    // 预测标签（放在虚线起点右侧，且保证不出画布）
+    ctx.fillStyle="#888";ctx.font="10px sans-serif";ctx.textAlign="center";
+    var foreMidX=Math.min(foreStartX+stepX*0.9,w-24);
+    ctx.fillText("\u9884\u6d4b",foreMidX,Math.max(foreStartY-12,pad.top+12));
+  }
 }
 
 // ==================== COST INPUT HANDLING ====================
