@@ -1088,6 +1088,40 @@ NEWS_MAX_ITEMS = 60
 # 优先类新闻保留上限
 NEWS_MAX_PRIORITY = 30
 
+# 品种关键词别名表（用于新闻相关性过滤：标题命中本单位品种才保留）
+PRODUCT_NEWS_ALIASES = {
+    "己内酰胺": ["己内酰胺", "CPL"],
+    "己二酸": ["己二酸"],
+    "尼龙6切片": ["尼龙6", "尼龙-6", "PA6"],
+    "尼龙6": ["尼龙6", "尼龙-6", "PA6"],
+    "合成氨": ["合成氨", "液氨"],
+    "液氨": ["液氨", "合成氨"],
+    "硝酸": ["硝酸"],
+    "60%硝酸": ["硝酸"],
+    "双氧水": ["双氧水", "过氧化氢"],
+    "硫酸": ["硫酸"],
+    "硫铵": ["硫铵", "硫酸铵"],
+    "硫酸铵": ["硫酸铵", "硫铵"],
+    "液氧": ["液氧"],
+    "液氮": ["液氮"],
+    "乙二醇": ["乙二醇", "MEG", "EG"],
+    "甲醇": ["甲醇"],
+    "32%氢氧化钠": ["氢氧化钠", "烧碱", "液碱"],
+    "氢氧化钠": ["氢氧化钠", "烧碱", "液碱"],
+    "硫磺": ["硫磺"],
+    "动力煤": ["动力煤", "煤炭", "煤价", "煤市"],
+    "尿素": ["尿素"],
+}
+
+# 明确不属于本单位品种的其它化工品（标题只提这些、且未提本单位品种时丢弃）
+OTHER_COMMODITIES = [
+    "醋酸丁酯", "醋酸乙烯", "醋酸", "丙烯酸", "丙烯腈", "苯乙烯", "丁二烯",
+    "环氧丙烷", "丙酮", "苯酚", "甲苯", "二甲苯", "MTBE", "燃料油", "沥青",
+    "天然橡胶", "钛白粉", "纯碱", "磷酸", "氯化钾", "复合肥", "草甘膦",
+    "三聚氰胺", "DMF", "苯胺", "TDI", "MDI", "聚丙烯", "聚乙烯", "PVC",
+    "石油焦", "丙烷", "乙烷", "甘油", "环氧树脂", "双酚A", "丙烯",
+]
+
 # Keywords for news classification
 NEWS_SKIP_KEYWORDS = [
     "\u57fa\u51c6\u4ef7",
@@ -1369,6 +1403,26 @@ def fetch_news(existing_news, max_items=NEWS_MAX_ITEMS):
     # Date descending
     unique_auto.sort(key=lambda x: (x["date"], x.get("time", "")), reverse=True)
 
+    # 相关性过滤：只保留与本单位品种相关的新闻；
+    # 未点名品种的行业级检修/事故/政策类快讯仍保留，点名其它品种的直接丢弃
+    tracked = list(PRODUCTS_ORDER) + list(RAW_MATERIALS_ORDER) + list(INTERMEDIATES_ORDER)
+    our_kw = set()
+    for _p in tracked:
+        for _kw in PRODUCT_NEWS_ALIASES.get(_p, [_p]):
+            our_kw.add(_kw)
+
+    def _relevant(item):
+        _t = item["title"]
+        if any(k in _t for k in our_kw):
+            return True
+        if any(k in _t for k in OTHER_COMMODITIES):
+            return False
+        return bool(item.get("priority"))
+
+    _before = len(unique_auto)
+    unique_auto = [n for n in unique_auto if _relevant(n)]
+    print(f"    Relevance filter: {_before} -> {len(unique_auto)} items")
+
     # Priority items (装置检修 / 安全事故 / 开停工) are always kept
     priority_items = [n for n in unique_auto if n.get("priority")][:NEWS_MAX_PRIORITY]
     priority_titles = {n["title"] for n in priority_items}
@@ -1494,8 +1548,7 @@ def build_data(prices, existing, news_items=None):
 UNIT_CONFIGS = {
     "syhg": {
         "meta": {
-            "乙二醇优级品": {"formula": "C2H6O2·优级", "unit": "元/吨", "tag": "product"},
-            "乙二醇合格品": {"formula": "C2H6O2·合格", "unit": "元/吨", "tag": "product"},
+            "乙二醇": {"formula": "C2H6O2", "unit": "元/吨", "tag": "product"},
             "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "raw"},
             "液氨": {"formula": "NH3(l)", "unit": "元/吨", "tag": "raw"},
             "液氮": {"formula": "N2(l)", "unit": "元/吨", "tag": "raw"},
@@ -1505,15 +1558,11 @@ UNIT_CONFIGS = {
             "硫磺": {"formula": "S", "unit": "元/吨", "tag": "mid"},
             "液氧": {"formula": "O2(l)", "unit": "元/吨", "tag": "mid"},
         },
-        "products": ["乙二醇优级品", "乙二醇合格品"],
+        "products": ["乙二醇"],
         "raw": ["甲醇", "液氨", "液氮", "32%氢氧化钠", "动力煤"],
         "mid": ["硫酸铵", "硫磺", "液氧"],
         "vane": {
-            "乙二醇优级品": {
-                "url": "https://www.100ppi.com/vane/detail-222.html",
-                "vid": 222,
-            },
-            "乙二醇合格品": {
+            "乙二醇": {
                 "url": "https://www.100ppi.com/vane/detail-222.html",
                 "vid": 222,
             },
@@ -1537,7 +1586,118 @@ UNIT_CONFIGS = {
         },
         "data_file": "data-syhg.json",
         "history_file": "price_history_syhg.json",
-    }
+    },
+    # ===== 潞安化工集团 · 煤基清洁能源（180 万吨/年煤制油）=====
+    "mjqj": {
+        "meta": {
+            "石脑油": {"formula": "Naphtha", "unit": "元/吨", "tag": "product"},
+            "柴油": {"formula": "0# Diesel", "unit": "元/吨", "tag": "product"},
+            "液化气": {"formula": "LPG", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+            "硫磺": {"formula": "S", "unit": "元/吨", "tag": "mid"},
+            "硫酸铵": {"formula": "(NH4)2SO4", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["石脑油", "柴油", "液化气"],
+        "raw": ["动力煤"],
+        "mid": ["硫磺", "硫酸铵"],
+        "vane": {
+            "石脑油": {"url": "https://www.100ppi.com/vane/detail-882.html", "vid": 882},
+            "柴油": {"url": "https://www.100ppi.com/vane/detail-490.html", "vid": 490},
+            "液化气": {"url": "https://www.100ppi.com/vane/detail-158.html", "vid": 158},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+            "硫磺": {"url": "https://www.100ppi.com/vane/detail-427.html", "vid": 427},
+            "硫酸铵": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
+        },
+        "subsite": {},
+        "news": {
+            "硫磺": "https://www.100ppi.com/news/list-14--404-1.html",
+            "硫酸铵": "https://www.100ppi.com/news/list-14--567-1.html",
+        },
+        "data_file": "data-mjqj.json",
+        "history_file": "price_history_mjqj.json",
+    },
+    # ===== 潞安化工集团 · 特种溶剂化学品（NMP 产业链）=====
+    "tcrj": {
+        "meta": {
+            "N-甲基吡咯烷酮": {"formula": "C5H9NO", "unit": "元/吨", "tag": "product"},
+            "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["N-甲基吡咯烷酮"],
+        "raw": ["甲醇"],
+        "mid": [],
+        "vane": {
+            "N-甲基吡咯烷酮": {
+                "url": "https://www.100ppi.com/vane/detail-1365.html",
+                "vid": 1365,
+            },
+            "甲醇": {"url": "https://www.100ppi.com/vane/detail-817.html", "vid": 817},
+        },
+        "subsite": {},
+        "news": {"甲醇": "https://www.100ppi.com/news/list-14--397-1.html"},
+        "data_file": "data-tcrj.json",
+        "history_file": "price_history_tcrj.json",
+    },
+    # ===== 潞安化工集团 · 潞安焦化（焦化 + 化产回收）=====
+    "lajh": {
+        "meta": {
+            "焦炭": {"formula": "Coke", "unit": "元/吨", "tag": "product"},
+            "炼焦煤": {"formula": "Coking coal", "unit": "元/吨", "tag": "raw"},
+            "煤焦油": {"formula": "Coal tar", "unit": "元/吨", "tag": "mid"},
+            "硫酸铵": {"formula": "(NH4)2SO4", "unit": "元/吨", "tag": "mid"},
+            "硫磺": {"formula": "S", "unit": "元/吨", "tag": "mid"},
+            "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["焦炭"],
+        "raw": ["炼焦煤"],
+        "mid": ["煤焦油", "硫酸铵", "硫磺", "甲醇"],
+        "vane": {
+            "焦炭": {"url": "https://www.100ppi.com/vane/detail-346.html", "vid": 346},
+            "炼焦煤": {"url": "https://www.100ppi.com/vane/detail-1121.html", "vid": 1121},
+            "煤焦油": {"url": "https://www.100ppi.com/vane/detail-1154.html", "vid": 1154},
+            "硫酸铵": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
+            "硫磺": {"url": "https://www.100ppi.com/vane/detail-427.html", "vid": 427},
+            "甲醇": {"url": "https://www.100ppi.com/vane/detail-817.html", "vid": 817},
+        },
+        "subsite": {},
+        "news": {
+            "硫酸铵": "https://www.100ppi.com/news/list-14--567-1.html",
+            "硫磺": "https://www.100ppi.com/news/list-14--404-1.html",
+        },
+        "data_file": "data-lajh.json",
+        "history_file": "price_history_lajh.json",
+    },
+    # ===== 潞安化工集团 · 天脊集团（复肥厂 / 应化公司）=====
+    "tj": {
+        "meta": {
+            "硝酸": {"formula": "HNO3", "unit": "元/吨", "tag": "product"},
+            "硝酸铵": {"formula": "NH4NO3", "unit": "元/吨", "tag": "product"},
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "液氨": {"formula": "NH3(l)", "unit": "元/吨", "tag": "raw"},
+            "硫酸": {"formula": "H2SO4", "unit": "元/吨", "tag": "raw"},
+            "磷酸": {"formula": "H3PO4", "unit": "元/吨", "tag": "raw"},
+            "磷酸一铵": {"formula": "NH4H2PO4", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["硝酸", "硝酸铵", "尿素"],
+        "raw": ["液氨", "硫酸", "磷酸"],
+        "mid": ["磷酸一铵"],
+        "vane": {
+            "硝酸": {"url": "https://www.100ppi.com/vane/detail-723.html", "vid": 723},
+            "硝酸铵": {"url": "https://www.100ppi.com/vane/detail-967.html", "vid": 967},
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "液氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965},
+            "硫酸": {"url": "https://www.100ppi.com/vane/detail-236.html", "vid": 236},
+            "磷酸": {"url": "https://www.100ppi.com/vane/detail-709.html", "vid": 709},
+            "磷酸一铵": {"url": "https://www.100ppi.com/vane/detail-785.html", "vid": 785},
+        },
+        "subsite": {},
+        "news": {
+            "液氨": "https://www.100ppi.com/news/list-14--524-1.html",
+            "硝酸": "https://www.100ppi.com/news/list-14--928-1.html",
+            "硫酸": "https://www.100ppi.com/news/list-14--515-1.html",
+        },
+        "data_file": "data-tj.json",
+        "history_file": "price_history_tj.json",
+    },
 }
 
 

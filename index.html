@@ -3,147 +3,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#1a3c6e">
-<title>化工产品价格看板</title>
+<meta name="theme-color" content="#0b1b33">
+<title>潞安化工集团 · 化工产品价格看板</title>
+<link rel="icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
 <style>
 :root{
-  --c-primary:#1a3c6e;
-  --c-gold:#c4a035;
-  --c-bg:#f4f6f9;
-  --c-panel:#ffffff;
-  --c-border:#dce0e6;
-  --c-text:#1f2937;
-  --c-text-sec:#4b5563;
-  --c-text-dim:#9ca3af;
-  --radius:10px;
-  --shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);
-  --shadow-lg:0 8px 24px rgba(26,60,110,.10);
+  --gold:#c9a227;
+  --ink:#0b1b33;
 }
 *{margin:0;padding:0;box-sizing:border-box}
+html,body{min-height:100%}
 body{
   font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
-  background:var(--c-bg);color:var(--c-text);line-height:1.5;
-  -webkit-font-smoothing:antialiased;min-height:100vh;
+  color:#eef3fa;line-height:1.5;-webkit-font-smoothing:antialiased;
+  background:#08121f;overflow-x:hidden;
 }
 
-/* 顶栏 */
-.topbar{
-  background:linear-gradient(135deg,#1a3c6e 0%,#1a3c6e 55%,#234a7d 100%);
-  box-shadow:0 2px 10px rgba(26,60,110,.28);
+/* 照片轮播背景：4 张装置照片淡入淡出，同时缓慢推近 */
+.bg{
+  position:fixed;top:0;left:0;right:0;bottom:0;z-index:-2;overflow:hidden;
+  background:linear-gradient(135deg,#081426 0%,#0d2340 45%,#071322 100%);
 }
-.topbar-inner{
-  max-width:1200px;margin:0 auto;padding:20px;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
+.bg-layer{
+  position:absolute;top:-4%;left:-4%;width:108%;height:108%;
+  background-size:cover;background-position:center;background-repeat:no-repeat;
+  opacity:0;will-change:opacity,transform;
+  animation:bgFade 40s ease-in-out infinite, bgZoom 40s linear infinite;
 }
-.brand{display:flex;align-items:center;gap:14px}
-.brand-mark{
-  width:42px;height:42px;border-radius:10px;flex-shrink:0;
-  background:linear-gradient(135deg,rgba(196,160,53,.95),rgba(196,160,53,.65));
-  display:flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:17px;color:#1a3c6e;letter-spacing:.5px;
+@keyframes bgFade{
+  0%{opacity:0}
+  4%{opacity:1}
+  25%{opacity:1}
+  29%{opacity:0}
+  100%{opacity:0}
 }
-.brand-text .t1{font-size:19px;font-weight:700;color:#fff;letter-spacing:1px}
-.brand-text .t2{font-size:11px;color:rgba(255,255,255,.62);margin-top:2px;letter-spacing:.5px}
-.topbar-meta{font-size:12px;color:rgba(255,255,255,.62);text-align:right;white-space:nowrap}
+@keyframes bgZoom{
+  0%{transform:scale(1)}
+  100%{transform:scale(1.09)}
+}
 
-/* 内容 */
-.container{max-width:1200px;margin:0 auto;padding:28px 20px 48px}
-.page-head{margin-bottom:20px}
-.page-title{font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px}
-.page-title .bar{width:3px;height:17px;background:var(--c-primary);border-radius:2px}
-.page-desc{font-size:12px;color:var(--c-text-dim);margin-top:6px;padding-left:11px}
+/* 深色半透明遮罩：保证照片上的文字可读 */
+.veil{
+  position:fixed;top:0;left:0;right:0;bottom:0;z-index:-1;
+  background:
+    radial-gradient(120% 95% at 50% 28%, rgba(6,14,26,.58) 0%, rgba(6,14,26,.86) 100%),
+    linear-gradient(180deg,rgba(5,12,24,.80) 0%,rgba(5,12,24,.62) 45%,rgba(5,12,24,.88) 100%);
+  backdrop-filter:blur(2px) saturate(1.1);
+}
 
-/* 单位卡片 */
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* 顶部品牌区 */
+header{padding:48px 0 24px}
+.brand{display:flex;flex-direction:column;gap:18px}
+.logo-box{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;border-radius:12px;padding:12px 18px;width:max-content;
+  box-shadow:0 10px 34px rgba(0,0,0,.34);
+}
+.logo-box img{height:40px;width:auto;display:block}
+.brand-title{font-size:26px;font-weight:800;letter-spacing:3px;color:#fff}
+.brand-line{width:56px;height:3px;background:var(--gold);border-radius:2px;margin:6px 0}
+.brand-sub{font-size:12px;letter-spacing:2.6px;color:rgba(255,255,255,.56);text-transform:uppercase}
+
+/* 区块标题 */
+.sec-head{display:flex;align-items:center;justify-content:space-between;margin:26px 0 14px}
+.sec-title{font-size:15px;font-weight:700;color:#fff;display:flex;align-items:center;gap:9px}
+.sec-title::before{content:'';width:3px;height:16px;background:var(--gold);border-radius:2px}
+.sec-meta{font-size:12px;color:rgba(255,255,255,.48)}
+
+/* 单位卡片（玻璃拟态） */
 .unit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
 .unit-card{
-  position:relative;background:var(--c-panel);border:1px solid var(--c-border);
-  border-radius:var(--radius);padding:20px 20px 18px;box-shadow:var(--shadow);
-  cursor:pointer;overflow:hidden;
-  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  position:relative;overflow:hidden;cursor:pointer;border-radius:14px;
+  background:rgba(255,255,255,.95);
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:0 14px 40px rgba(0,0,0,.30);
+  padding:20px 20px 16px;color:#16233a;
+  transition:transform .24s ease,box-shadow .24s ease;
 }
-.unit-card::before{
-  content:'';position:absolute;left:0;top:0;bottom:0;width:4px;
-  background:var(--card-accent,#1a3c6e);
-}
-.unit-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:rgba(26,60,110,.25)}
-.unit-card:active{transform:translateY(-1px)}
-.unit-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-.unit-name{font-size:17px;font-weight:700;letter-spacing:.3px}
-.unit-full{font-size:11px;color:var(--c-text-dim);margin-top:3px}
+.unit-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--card-accent,#1a3c6e)}
+.unit-card:hover{transform:translateY(-4px);box-shadow:0 22px 56px rgba(0,0,0,.38)}
+.unit-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.unit-name{font-size:18px;font-weight:800;letter-spacing:.5px}
+.unit-full{font-size:11px;color:#6b7a90;margin-top:4px}
 .unit-arrow{
-  width:30px;height:30px;border-radius:50%;flex-shrink:0;
-  background:rgba(26,60,110,.06);color:var(--c-primary);
-  display:flex;align-items:center;justify-content:center;
-  font-size:15px;transition:all .22s ease;
+  width:32px;height:32px;border-radius:50%;flex-shrink:0;
+  background:rgba(26,60,110,.08);color:#1a3c6e;
+  display:flex;align-items:center;justify-content:center;font-size:15px;
+  transition:all .22s ease;
 }
-.unit-card:hover .unit-arrow{background:var(--card-accent,#1a3c6e);color:#fff;transform:translateX(2px)}
+.unit-card:hover .unit-arrow{background:var(--card-accent,#1a3c6e);color:#fff}
 .unit-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.unit-tag{
-  font-size:11px;padding:2px 9px;border-radius:11px;
-  background:rgba(26,60,110,.06);color:var(--c-text-sec);
-  transition:background .2s,color .2s;
-}
-.unit-card:hover .unit-tag{background:rgba(26,60,110,.09)}
-.unit-tag.more{background:transparent;color:var(--c-text-dim);border:1px dashed var(--c-border)}
+.unit-tag{font-size:11px;padding:3px 10px;border-radius:12px;background:rgba(26,60,110,.07);color:#43536d}
+.unit-tag.more{background:transparent;border:1px dashed rgba(26,60,110,.25);color:#7b8798}
 .unit-foot{
-  display:flex;align-items:center;justify-content:space-between;
-  margin-top:16px;padding-top:13px;border-top:1px solid rgba(220,224,230,.7);
-  font-size:12px;color:var(--c-text-dim);
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:16px;padding-top:12px;border-top:1px solid rgba(22,35,58,.10);
+  font-size:12px;color:#6b7a90;
 }
-.unit-enter{color:var(--c-primary);font-weight:600;display:inline-flex;align-items:center;gap:4px}
+.unit-enter{color:#1a3c6e;font-weight:700}
 
-/* 空状态 */
-.empty{padding:56px 20px;text-align:center;color:var(--c-text-dim);font-size:13px}
+footer{margin:34px 0 40px;text-align:center;font-size:11.5px;color:rgba(255,255,255,.42);line-height:1.9}
 
-/* 响应式 */
 @media(max-width:640px){
-  .topbar-inner{padding:16px;flex-direction:column;align-items:flex-start;gap:10px}
-  .topbar-meta{text-align:left}
-  .container{padding:20px 14px 40px}
+  header{padding:32px 0 18px}
+  .logo-box img{height:32px}
+  .brand-title{font-size:21px;letter-spacing:2px}
   .unit-grid{grid-template-columns:1fr;gap:12px}
-  .unit-card{padding:18px}
+  .wrap{padding:0 16px}
 }
 @media(prefers-reduced-motion:reduce){
-  .unit-card,.unit-arrow{transition:none}
+  .bg-layer{animation:none;opacity:0}
+  .bg-layer:first-child{opacity:1}
+  .unit-card{transition:none}
 }
 </style>
 </head>
 <body>
+<div class="bg" aria-hidden="true">
+  <div class="bg-layer" style="background-image:url('assets/bg/tasukaran-industrial-plant-7527754.webp');animation-delay:0s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/vilkasss-pipeline-8838498.webp');animation-delay:10s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/tylijura-ai-generated-9043431.webp');animation-delay:20s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/u_h8lmcr5owy-ai-generated-8533746.webp');animation-delay:30s"></div>
+</div>
+<div class="veil" aria-hidden="true"></div>
 
-<header class="topbar">
-  <div class="topbar-inner">
+<div class="wrap">
+  <header>
     <div class="brand">
-      <div class="brand-mark">化</div>
-      <div class="brand-text">
-        <div class="t1">化工产品价格看板</div>
-        <div class="t2">CHEMICAL PRICE BOARD</div>
+      <div class="logo-box"><img src="assets/huagonglogo.png" alt="潞安化工集团"></div>
+      <div>
+        <div class="brand-title">潞安化工集团</div>
+        <div class="brand-line"></div>
+        <div class="brand-sub">化工产品价格看板</div>
       </div>
     </div>
-    <div class="topbar-meta" id="topMeta">选择单位进入</div>
-  </div>
-</header>
+  </header>
 
-<main class="container">
-  <div class="page-head">
-    <div class="page-title"><span class="bar"></span>选择单位</div>
-    <div class="page-desc">点击卡片进入对应单位的价格看板，各单位数据独立更新</div>
+  <div class="sec-head">
+    <div class="sec-title">选择单位</div>
+    <div class="sec-meta" id="unitMeta">加载中</div>
   </div>
   <div class="unit-grid" id="unitGrid"></div>
-</main>
+
+  <footer>
+    数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
+    价格仅供参考，不构成交易依据 · 每日自动更新
+  </footer>
+</div>
 
 <script src="assets/units.js"></script>
 <script>
 (function () {
   var grid = document.getElementById('unitGrid');
-  var meta = document.getElementById('topMeta');
+  var meta = document.getElementById('unitMeta');
   var units = window.UNITS || {};
   var codes = Object.keys(units);
 
   if (!codes.length) {
-    grid.innerHTML = '<div class="empty">暂无单位配置，请在 assets/units.js 中添加</div>';
+    grid.innerHTML = '<div style="padding:40px;text-align:center;color:rgba(255,255,255,.5)">暂无单位配置</div>';
     return;
   }
-
   meta.textContent = '共 ' + codes.length + ' 个单位';
 
   grid.innerHTML = codes.map(function (code) {
@@ -177,12 +199,10 @@ body{
   function go(code) {
     location.href = 'unit.html?u=' + encodeURIComponent(code);
   }
-
   grid.addEventListener('click', function (e) {
     var card = e.target.closest('.unit-card');
     if (card) go(card.dataset.code);
   });
-
   grid.addEventListener('keydown', function (e) {
     if (e.key !== 'Enter' && e.key !== ' ') return;
     var card = e.target.closest('.unit-card');
