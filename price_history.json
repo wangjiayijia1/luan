@@ -1,95 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-09-11",
-      "prices": {
-        "己内酰胺": 14036.67,
-        "己二酸": 9100.0,
-        "尼龙6切片": 14500.0,
-        "合成氨": 2726.67,
-        "硝酸": 1310.0,
-        "双氧水": 660.0,
-        "硫酸": 1850.0,
-        "液氨": 2726.67,
-        "硫铵": 1173.33,
-        "纯苯": 9767.67,
-        "硫磺": 8289.25,
-        "环己酮": 10200.0,
-        "环己烷": 6666.67
-      },
-      "profitLines": [
-        {
-          "name": "己内酰胺",
-          "productPrice": 14036.67,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 9767.67
-            }
-          ]
-        },
-        {
-          "name": "己二酸",
-          "productPrice": 9100.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 9767.67
-            },
-            {
-              "label": "硝酸",
-              "price": 1310.0
-            }
-          ]
-        },
-        {
-          "name": "尼龙6切片",
-          "productPrice": 14500.0,
-          "rawMaterials": [
-            {
-              "label": "己内酰胺",
-              "price": 14036.67
-            }
-          ]
-        },
-        {
-          "name": "环己酮(外售)",
-          "productPrice": 10200.0,
-          "rawMaterials": [
-            {
-              "label": "纯苯",
-              "price": 9767.67
-            }
-          ]
-        },
-        {
-          "name": "合成氨",
-          "productPrice": 2726.67,
-          "rawMaterials": [
-            {
-              "label": "原料煤",
-              "price": 920
-            }
-          ]
-        },
-        {
-          "name": "双氧水",
-          "productPrice": 660.0,
-          "rawMaterials": []
-        },
-        {
-          "name": "硝酸",
-          "productPrice": 1310.0,
-          "rawMaterials": [
-            {
-              "label": "液氨",
-              "price": 2726.67
-            }
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-09-12",
       "prices": {
         "己内酰胺": 14036.67,
@@ -8005,6 +7916,95 @@
             {
               "label": "液氨",
               "price": 2643.33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "己内酰胺": 12418.33,
+        "己二酸": 9200.0,
+        "尼龙6切片": 13500.0,
+        "合成氨": 2656.67,
+        "硝酸": 1476.67,
+        "双氧水": 716.67,
+        "硫酸": 1220.0,
+        "液氨": 2656.67,
+        "硫铵": 1176.67,
+        "纯苯": 7702.5,
+        "硫磺": 4751.75,
+        "环己酮": 10000.0,
+        "环己烷": 7833.33
+      },
+      "profitLines": [
+        {
+          "name": "己内酰胺",
+          "productPrice": 12418.33,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7702.5
+            }
+          ]
+        },
+        {
+          "name": "己二酸",
+          "productPrice": 9200.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7702.5
+            },
+            {
+              "label": "硝酸",
+              "price": 1476.67
+            }
+          ]
+        },
+        {
+          "name": "尼龙6切片",
+          "productPrice": 13500.0,
+          "rawMaterials": [
+            {
+              "label": "己内酰胺",
+              "price": 12418.33
+            }
+          ]
+        },
+        {
+          "name": "环己酮(外售)",
+          "productPrice": 10000.0,
+          "rawMaterials": [
+            {
+              "label": "纯苯",
+              "price": 7702.5
+            }
+          ]
+        },
+        {
+          "name": "合成氨",
+          "productPrice": 2656.67,
+          "rawMaterials": [
+            {
+              "label": "原料煤",
+              "price": 920
+            }
+          ]
+        },
+        {
+          "name": "双氧水",
+          "productPrice": 716.67,
+          "rawMaterials": []
+        },
+        {
+          "name": "硝酸",
+          "productPrice": 1476.67,
+          "rawMaterials": [
+            {
+              "label": "液氨",
+              "price": 2656.67
             }
           ]
         }
