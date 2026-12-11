@@ -286,6 +286,17 @@ VANE_SOURCES = {
     "\u786b\u94f5": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
     "\u786b\u9178": {"url": "https://www.100ppi.com/vane/detail-236.html", "vid": 236},
     "\u786b\u78fa": {"url": "https://www.100ppi.com/vane/detail-427.html", "vid": 427},
+    "\u52a8\u529b\u7164": {
+        "url": "https://www.100ppi.com/vane/detail-369.html",
+        "vid": 369,
+    },
+    # 60% 稀硝酸：100ppi 仅有浓硝酸基准价（vid=723），按浓度折算 60/98
+    "60%\u785d\u9178": {
+        "url": "https://www.100ppi.com/vane/detail-723.html",
+        "vid": 723,
+        "scale": 60.0 / 98.0,
+        "proxy_for": "\u785d\u9178",
+    },
     "\u6db2\u6c28": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965},
     "\u73af\u5df1\u70f7": {
         "url": "https://www.100ppi.com/vane/detail-1364.html",
@@ -332,6 +343,11 @@ PRODUCT_META = {
     },
     "\u5408\u6210\u6c28": {"formula": "NH3", "unit": "\u5143/\u5428", "tag": "product"},
     "\u785d\u9178": {"formula": "HNO3", "unit": "\u5143/\u5428", "tag": "product"},
+    "60%\u785d\u9178": {
+        "formula": "HNO3 60%\u00b7\u6298\u7b97",
+        "unit": "\u5143/\u5428",
+        "tag": "product",
+    },
     "\u53cc\u6c27\u6c34": {
         "formula": "H2O2",
         "unit": "\u5143/\u5428",
@@ -342,8 +358,12 @@ PRODUCT_META = {
     "\u786b\u94f5": {"formula": "(NH4)2SO4", "unit": "\u5143/\u5428", "tag": "product"},
     "\u7eaf\u82ef": {"formula": "C6H6", "unit": "\u5143/\u5428", "tag": "raw"},
     "\u786b\u78fa": {"formula": "S", "unit": "\u5143/\u5428", "tag": "raw"},
+    "\u52a8\u529b\u7164": {"formula": "Coal", "unit": "\u5143/\u5428", "tag": "raw"},
     "\u73af\u5df1\u916e": {"formula": "C6H10O", "unit": "\u5143/\u5428", "tag": "mid"},
     "\u73af\u5df1\u70f7": {"formula": "C6H12", "unit": "\u5143/\u5428", "tag": "mid"},
+    # 液氧/液氮：来自 mysteel 工业气体频道区域报价
+    "\u6db2\u6c27": {"formula": "O2(l)", "unit": "\u5143/\u5428", "tag": "product"},
+    "\u6db2\u6c2e": {"formula": "N2(l)", "unit": "\u5143/\u5428", "tag": "product"},
 }
 
 PRODUCTS_ORDER = [
@@ -351,13 +371,16 @@ PRODUCTS_ORDER = [
     "\u5df1\u4e8c\u9178",
     "\u5c3c\u9f996\u5207\u7247",
     "\u5408\u6210\u6c28",
-    "\u785d\u9178",
+"\u785d\u9178",
+    "60%\u785d\u9178",
     "\u53cc\u6c27\u6c34",
     "\u786b\u9178",
     "\u6db2\u6c28",
     "\u786b\u94f5",
+    "\u6db2\u6c27",
+    "\u6db2\u6c2e",
 ]
-RAW_MATERIALS_ORDER = ["\u7eaf\u82ef", "\u786b\u78fa"]
+RAW_MATERIALS_ORDER = ["\u7eaf\u82ef", "\u786b\u78fa", "\u52a8\u529b\u7164"]
 INTERMEDIATES_ORDER = ["\u73af\u5df1\u916e", "\u73af\u5df1\u70f7"]
 
 # Profit line: product price key -> price name in fetched data
@@ -822,6 +845,11 @@ def fetch_all_prices():
             vid = config["vid"]
 
             if price is not None:
+                # 规格折算（如 60% 稀硝酸按 60/98 折算自浓硝酸基准价）
+                scale = config.get("scale", 1.0)
+                if scale != 1.0:
+                    price = round(price * scale, 2)
+
                 week_pct = fetch_week_pct(vid)
                 time.sleep(0.2)
 
@@ -1228,6 +1256,74 @@ def _parse_news_items(html, commodity_hint, today_str):
     return items
 
 
+# ==================== Mysteel Gas Prices (液氧 / 液氮) ====================
+
+MYSTEEL_GAS_URL = "https://www.mysteel.com/oilchem/gyqt/"
+
+MYSTEEL_GAS_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+}
+
+
+def fetch_mysteel_gases():
+    """抓取 mysteel 工业气体频道的液氧/液氮区域报价。
+
+    返回 {name: {price, change, changePct, weekPct, trend, region}}，失败返回 {}。
+    该源为区域代表价（液氧-河北、液氮-山东），失败不影响其他品种。
+    """
+    import gzip
+
+    try:
+        req = Request(MYSTEEL_GAS_URL, headers=MYSTEEL_GAS_HEADERS)
+        with urlopen(req, timeout=20) as resp:
+            raw = resp.read()
+            if "gzip" in (resp.headers.get("Content-Encoding") or "").lower():
+                raw = gzip.decompress(raw)
+            html = raw.decode("utf-8", errors="replace")
+    except Exception as e:
+        print(f"  [WARN] mysteel gases unavailable: {e}")
+        return {}
+
+    idx = html.find("主流产品市场价格")
+    if idx < 0:
+        print("  [WARN] mysteel price block not found")
+        return {}
+
+    seg = html[idx: idx + 8000]
+    text = re.sub(r"<[^>]+>", " ", seg).replace("&nbsp;", " ")
+    text = re.sub(r"\s+", " ", text)
+
+    out = {}
+    for name in ("液氧", "液氮"):
+        m = re.search(
+            name + r"-([\u4e00-\u9fa5]{1,6})\s+([\d.]+)\s+(-?[\d.]+)\s+(-?[\d.]+)%",
+            text,
+        )
+        if not m:
+            print(f"  [WARN] mysteel {name}: not parsed")
+            continue
+        region = m.group(1)
+        price = float(m.group(2))
+        change = float(m.group(3))
+        pct = float(m.group(4))
+        trend = "up" if pct > 0.01 else "down" if pct < -0.01 else "flat"
+        out[name] = {
+            "price": price,
+            "change": change,
+            "changePct": pct,
+            "weekPct": 0.0,
+            "trend": trend,
+            "region": region,
+        }
+        print(f"  [OK] {name}({region}): {price} ({pct:+.2f}%)")
+    return out
+
+
 def fetch_news(existing_news, max_items=NEWS_MAX_ITEMS):
     """
     Fetch chemical industry news from 100ppi.com.
@@ -1393,9 +1489,105 @@ def build_data(prices, existing, news_items=None):
 # ==================== Main ====================
 
 
+# ==================== 多单位支持 ====================
+
+UNIT_CONFIGS = {
+    "syhg": {
+        "meta": {
+            "乙二醇优级品": {"formula": "C2H6O2·优级", "unit": "元/吨", "tag": "product"},
+            "乙二醇合格品": {"formula": "C2H6O2·合格", "unit": "元/吨", "tag": "product"},
+            "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "raw"},
+            "液氨": {"formula": "NH3(l)", "unit": "元/吨", "tag": "raw"},
+            "液氮": {"formula": "N2(l)", "unit": "元/吨", "tag": "raw"},
+            "32%氢氧化钠": {"formula": "NaOH 32%·近似", "unit": "元/吨", "tag": "raw"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+            "硫酸铵": {"formula": "(NH4)2SO4", "unit": "元/吨", "tag": "mid"},
+            "硫磺": {"formula": "S", "unit": "元/吨", "tag": "mid"},
+            "液氧": {"formula": "O2(l)", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["乙二醇优级品", "乙二醇合格品"],
+        "raw": ["甲醇", "液氨", "液氮", "32%氢氧化钠", "动力煤"],
+        "mid": ["硫酸铵", "硫磺", "液氧"],
+        "vane": {
+            "乙二醇优级品": {
+                "url": "https://www.100ppi.com/vane/detail-222.html",
+                "vid": 222,
+            },
+            "乙二醇合格品": {
+                "url": "https://www.100ppi.com/vane/detail-222.html",
+                "vid": 222,
+            },
+            "甲醇": {"url": "https://www.100ppi.com/vane/detail-817.html", "vid": 817},
+            "液氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965},
+            "32%氢氧化钠": {
+                "url": "https://www.100ppi.com/vane/detail-368.html",
+                "vid": 368,
+            },
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+            "硫酸铵": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
+            "硫磺": {"url": "https://www.100ppi.com/vane/detail-427.html", "vid": 427},
+        },
+        "subsite": {},
+        "news": {
+            "乙二醇": "https://www.100ppi.com/news/list-14--448-1.html",
+            "甲醇": "https://www.100ppi.com/news/list-14--397-1.html",
+            "液氨": "https://www.100ppi.com/news/list-14--524-1.html",
+            "硫酸铵": "https://www.100ppi.com/news/list-14--567-1.html",
+            "硫磺": "https://www.100ppi.com/news/list-14--404-1.html",
+        },
+        "data_file": "data-syhg.json",
+        "history_file": "price_history_syhg.json",
+    }
+}
+
+
+def apply_unit(unit):
+    """切换到指定单位的数据配置（thxcl 为默认，无需切换）"""
+    global PRODUCT_META, PRODUCTS_ORDER, RAW_MATERIALS_ORDER, INTERMEDIATES_ORDER
+    global VANE_SOURCES, SUBSITE_SOURCES, NEWS_COMMODITY_PAGES
+    global PROFIT_LINES, PROFIT_LINE_PRICE_MAP, PROFIT_LINE_RAW_MAP, PEER_PLANTS
+    global OUTPUT_FILE, HISTORY_FILE
+
+    if unit in ("", "thxcl", None):
+        return
+    cfg = UNIT_CONFIGS.get(unit)
+    if not cfg:
+        print(f"[WARN] unknown unit '{unit}', fallback to thxcl")
+        return
+
+    PRODUCT_META = cfg["meta"]
+    PRODUCTS_ORDER = cfg["products"]
+    RAW_MATERIALS_ORDER = cfg["raw"]
+    INTERMEDIATES_ORDER = cfg["mid"]
+    VANE_SOURCES = cfg["vane"]
+    SUBSITE_SOURCES = cfg.get("subsite", {})
+    NEWS_COMMODITY_PAGES = cfg.get("news", {})
+    PROFIT_LINES = []
+    PROFIT_LINE_PRICE_MAP = {}
+    PROFIT_LINE_RAW_MAP = {}
+    PEER_PLANTS = []
+    OUTPUT_FILE = os.path.join(SCRIPT_DIR, cfg["data_file"])
+    HISTORY_FILE = os.path.join(SCRIPT_DIR, cfg["history_file"])
+    print(
+        f"[UNIT] {unit}: {len(PRODUCTS_ORDER)} products, "
+        f"{len(RAW_MATERIALS_ORDER)} raw, {len(INTERMEDIATES_ORDER)} mid "
+        f"-> {os.path.basename(OUTPUT_FILE)}"
+    )
+
+
 def main():
+    unit = "thxcl"
+    argv = sys.argv[1:]
+    for i, a in enumerate(argv):
+        if a == "--unit" and i + 1 < len(argv):
+            unit = argv[i + 1]
+        elif a.startswith("--unit="):
+            unit = a.split("=", 1)[1]
+    apply_unit(unit)
+
     print("=" * 60)
-    print("Taihua Price Board - Price Fetcher")
+    print("Chemical Price Board - Price Fetcher")
+    print(f"Unit: {unit}")
     print(f"Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print("=" * 60)
 
@@ -1403,6 +1595,13 @@ def main():
 
     print("\n[1/3] Fetching prices...")
     prices, failed = fetch_all_prices()
+
+    # 合并 mysteel 工业气体价格（液氧 / 液氮）
+    gas_prices = fetch_mysteel_gases()
+    if gas_prices:
+        prices.update(gas_prices)
+        print(f"  Merged gas prices: {', '.join(gas_prices.keys())}")
+
     print(f"\nResult: {len(prices)} fetched, {len(failed)} failed")
     if failed:
         print(f"Failed: {', '.join(failed)}")
