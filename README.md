@@ -7,13 +7,13 @@
 **当前地址**
 
 ```
-https://wangjiayijia1.github.io/wangjiayi/index.html
+https://wangjiayijia1.github.io/luan/index.html
 ```
 
 末尾的 `index.html` 可以省略，效果一样：
 
 ```
-https://wangjiayijia1.github.io/wangjiayi/
+https://wangjiayijia1.github.io/luan/
 ```
 
 **说明**：GitHub Pages 的地址由「账号名 + 仓库名」决定，形如 `https://账号名.github.io/仓库名/`。想缩短地址，见文末「缩短访问地址」。
@@ -21,9 +21,9 @@ https://wangjiayijia1.github.io/wangjiayi/
 ## 页面结构
 
 ```
-https://wangjiayijia1.github.io/wangjiayi/          → 入口页（单位卡片列表）
-https://wangjiayijia1.github.io/wangjiayi/unit.html?u=thxcl   → 太化新材料看板
-https://wangjiayijia1.github.io/wangjiayi/unit.html?u=syhg    → 寿阳化工看板
+https://wangjiayijia1.github.io/luan/          → 入口页（单位卡片列表）
+https://wangjiayijia1.github.io/luan/unit.html?u=thxcl   → 太化新材料看板
+https://wangjiayijia1.github.io/luan/unit.html?u=syhg    → 寿阳化工看板
 ```
 
 每个单位看板包含两块：**价格总览**（产品 / 原料 / 中间体分区卡片、涨跌概览、同行厂区对照）与**公告 / 市场要闻**（装置检修、安全事故、市场动态、政策法规，可按分类筛选）。
@@ -95,15 +95,19 @@ python fetch_prices.py --unit syhg      # 寿阳化工
 
 （不带 `--unit` 时默认抓取太化新材料。）
 
-## 缩短访问地址
+## 访问地址的由来
 
-GitHub Pages 地址里的账号名无法缩短，能改的只有仓库名，或改用自定义域名。三种做法：
+GitHub Pages 地址固定为 `https://账号名.github.io/仓库名/`。仓库名已从中改短为 `luan`，因此地址是：
 
-1. **仓库改名为 `wangjiayijia1.github.io`**（推荐，免费、最短）
+```
+https://wangjiayijia1.github.io/luan/
+```
+
+还可以更短的两条路：
+
+1. **仓库改名为 `wangjiayijia1.github.io`**（免费、最短）
    仓库 **Settings → Repository name** 改成 `wangjiayijia1.github.io`，等 1–2 分钟 Pages 重新发布，地址变成 `https://wangjiayijia1.github.io/`。
-2. **仓库改成短名**，例如 `luan`
-   地址变成 `https://wangjiayijia1.github.io/luan/`。
-3. **自定义域名**（最好记，需购买域名）
+2. **自定义域名**（最好记，需购买域名）
    买好域名后在 Pages 里填 Custom domain，并在 DNS 加 CNAME 指向 `wangjiayijia1.github.io`，仓库根目录放一个 `CNAME` 文件，地址即为 `https://你的域名/`。
 
-改仓库名后，上面的访问地址请同步替换；页面内均为相对路径，代码不需要改动。
+账号名 `wangjiayijia1` 无法单独缩短（除非改 GitHub 用户名，会影响所有仓库）。改仓库名后，上面的访问地址请同步替换；页面内均为相对路径，代码不需要改动。
