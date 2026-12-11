@@ -1,0 +1,76 @@
+{
+  "lastUpdate": "2026-12-11 21:58:44",
+  "products": [
+    {
+      "name": "尿素",
+      "formula": "CH4N2O",
+      "price": 1752.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.29,
+      "trend": "down",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 1.95,
+      "changePct": 0.19,
+      "weekPct": 0.2,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "山东华鲁恒升",
+      "location": "山东德州",
+      "products": [
+        "尿素",
+        "醋酸",
+        "己二酸",
+        "DMF"
+      ],
+      "capacity": "尿素产能 200 万吨/年级",
+      "status": "一头多线柔性联产，成本控制行业标杆。",
+      "note": "鲁西北尿素与化工品的主要竞争者，齐鲁一化尿素价格长期跟随其调整。"
+    },
+    {
+      "name": "山东联盟化工",
+      "location": "山东寿光",
+      "products": [
+        "尿素",
+        "复合肥",
+        "三聚氰胺"
+      ],
+      "capacity": "尿素与复合肥配套",
+      "status": "复合肥内耗尿素，外销比例随季节变化。",
+      "note": "鲁中地区同业，复合肥原料采购与齐鲁一化有交叉。"
+    },
+    {
+      "name": "江苏灵谷化工",
+      "location": "江苏宜兴",
+      "products": [
+        "尿素",
+        "合成氨"
+      ],
+      "capacity": "煤头尿素",
+      "status": "装置负荷稳定，主供苏南农资。",
+      "note": "华东尿素价格联动来源。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

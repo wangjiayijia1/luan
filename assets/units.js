@@ -91,6 +91,78 @@ window.UNITS = {
       '硝酸', '硝酸铵', '尿素',
       '液氨', '硫酸', '磷酸', '磷酸一铵'
     ]
+  },
+  fxqj: {
+    code: 'fxqj',
+    name: '潞安化工 · 丰喜泉稷',
+    short: '丰喜泉稷',
+    subtitle: '焦炉煤气制尿素 / LNG 价格看板',
+    dataFile: 'data-fxqj.json',
+    historyFile: 'price_history_fxqj.json',
+    theme: '#2a6f6a',
+    accent: '#c9a227',
+    sources: '生意社(100ppi.com)',
+    products: ['尿素', '液化天然气', '液氨', '动力煤', '硫酸铵']
+  },
+  fxpl: {
+    code: 'fxpl',
+    name: '潞安化工 · 丰喜平陆',
+    short: '丰喜平陆',
+    subtitle: '三聚氰胺 / 尿素价格看板',
+    dataFile: 'data-fxpl.json',
+    historyFile: 'price_history_fxpl.json',
+    theme: '#3f6b3a',
+    accent: '#c9a227',
+    sources: '生意社(100ppi.com)',
+    products: ['三聚氰胺', '尿素', '动力煤']
+  },
+  fxly: {
+    code: 'fxly',
+    name: '潞安化工 · 丰喜临猗',
+    short: '丰喜临猗',
+    subtitle: '尿素 / 甲醇 / 三聚氰胺价格看板',
+    dataFile: 'data-fxly.json',
+    historyFile: 'price_history_fxly.json',
+    theme: '#4a6d8c',
+    accent: '#c9a227',
+    sources: '生意社(100ppi.com)',
+    products: ['尿素', '甲醇', '三聚氰胺', '动力煤']
+  },
+  zyqn: {
+    code: 'zyqn',
+    name: '潞安化工 · 正元氢能',
+    short: '正元氢能',
+    subtitle: '合成氨 / 尿素 / 氢气价格看板',
+    dataFile: 'data-zyqn.json',
+    historyFile: 'price_history_zyqn.json',
+    theme: '#2f5f7a',
+    accent: '#c9a227',
+    sources: '生意社(100ppi.com)',
+    products: ['液氨', '尿素', '动力煤', '硫磺']
+  },
+  hthg: {
+    code: 'hthg',
+    name: '潞安化工 · 恒通化工',
+    short: '恒通化工',
+    subtitle: '氯碱 / PVC / 双氧水价格看板',
+    dataFile: 'data-hthg.json',
+    historyFile: 'price_history_hthg.json',
+    theme: '#8c4a5f',
+    accent: '#c9a227',
+    sources: '生意社(100ppi.com)',
+    products: ['烧碱', 'PVC树脂SG5', '双氧水', '甲醇', '动力煤']
+  },
+  qlyh: {
+    code: 'qlyh',
+    name: '潞安化工 · 齐鲁一化',
+    short: '齐鲁一化',
+    subtitle: '尿素价格看板',
+    dataFile: 'data-qlyh.json',
+    historyFile: 'price_history_qlyh.json',
+    theme: '#6b5f3a',
+    accent: '#c9a227',
+    sources: '生意社(100ppi.com)',
+    products: ['尿素', '动力煤']
   }
 };
 

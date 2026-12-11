@@ -63,6 +63,10 @@ header{padding:48px 0 24px}
   filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));
 }
 .logo-box img{height:40px;width:auto;display:block}
+.brand-logo{
+  display:block;width:265px;height:40px;
+  background:url('assets/huagonglogo.png') no-repeat center/contain;
+}
 .brand-title{font-size:26px;font-weight:800;letter-spacing:3px;color:#fff}
 .brand-line{width:56px;height:3px;background:var(--gold);border-radius:2px;margin:6px 0}
 .brand-sub{font-size:12px;letter-spacing:2.6px;color:rgba(255,255,255,.56);text-transform:uppercase}
@@ -108,12 +112,12 @@ header{padding:48px 0 24px}
 /* 底部固定条：装置剪影循环 + 数据来源声明 */
 .bottom-fixed{position:fixed;left:0;right:0;bottom:0;z-index:5;pointer-events:none}
 .skyline{
-  position:relative;height:126px;overflow:hidden;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 100%);
-  mask-image:linear-gradient(180deg,transparent 0%,#000 22%,#000 100%);
+  position:relative;height:132px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 8%,#000 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 8%,#000 100%);
 }
-.skyline-track{display:flex;width:max-content;height:100%;animation:skylineScroll 40s linear infinite}
-.skyline-track img{width:534px;height:auto;flex:0 0 auto;display:block;opacity:.26}
+.skyline-track{display:flex;width:max-content;height:100%;animation:skylineScroll 90s linear infinite}
+.skyline-track img{width:560px;height:auto;flex:0 0 auto;display:block;opacity:.44}
 @keyframes skylineScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .bottom-fixed footer{
   background:rgba(4,10,20,.74);border-top:1px solid rgba(255,255,255,.08);
@@ -148,7 +152,7 @@ body{padding-bottom:198px}
 <div class="wrap">
   <header>
     <div class="brand">
-      <div class="logo-box"><img src="assets/huagonglogo.png" alt="潞安化工集团"></div>
+      <div class="logo-box" role="img" aria-label="潞安化工集团"><span class="brand-logo"></span></div>
       <div>
         <div class="brand-title">潞安化工集团</div>
         <div class="brand-line"></div>
@@ -166,6 +170,10 @@ body{padding-bottom:198px}
   </div>
 
 <div class="bottom-fixed">
+  <footer>
+    数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
+    价格仅供参考，不构成交易依据 · 每日自动更新
+  </footer>
   <div class="skyline" aria-hidden="true">
     <div class="skyline-track">
       <img src="assets/bg/skyline.webp" alt=""><img src="assets/bg/skyline.webp" alt="">
@@ -174,10 +182,6 @@ body{padding-bottom:198px}
       <img src="assets/bg/skyline.webp" alt=""><img src="assets/bg/skyline.webp" alt="">
     </div>
   </div>
-  <footer>
-    数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
-    价格仅供参考，不构成交易依据 · 每日自动更新
-  </footer>
 </div>
 
 <script src="assets/units.js?v=3"></script>

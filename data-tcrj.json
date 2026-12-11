@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-11 21:12:21",
+  "lastUpdate": "2026-12-11 21:59:43",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
@@ -33,7 +33,41 @@
     "power": 0.55
   },
   "profitLines": [],
-  "peerPlants": [],
+  "peerPlants": [
+    {
+      "name": "迈奇化学",
+      "location": "山东菏泽",
+      "products": [
+        "N-甲基吡咯烷酮",
+        "γ-丁内酯"
+      ],
+      "capacity": "NMP 产能居国内前列",
+      "status": "电子级与工业级并行，配套锂电客户。",
+      "note": "国内 NMP 主要供应方，其出厂价是行业报价基准。"
+    },
+    {
+      "name": "安徽海兴化工",
+      "location": "安徽安庆",
+      "products": [
+        "N-甲基吡咯烷酮",
+        "GBL"
+      ],
+      "capacity": "GBL-NMP 一体化",
+      "status": "装置负荷随锂电排产波动。",
+      "note": "华东 NMP 主要竞争者，价格战时期率先降价。"
+    },
+    {
+      "name": "山东长信化学科技",
+      "location": "山东滨州",
+      "products": [
+        "N-甲基吡咯烷酮",
+        "2-吡咯烷酮"
+      ],
+      "capacity": "多套 NMP 装置",
+      "status": "医药级与工业级双线。",
+      "note": "与特种溶剂公司在医药中间体客户上正面竞争。"
+    }
+  ],
   "news": [
     {
       "date": "2026-12-11",

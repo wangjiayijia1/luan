@@ -1584,6 +1584,11 @@ UNIT_CONFIGS = {
             "硫酸铵": "https://www.100ppi.com/news/list-14--567-1.html",
             "硫磺": "https://www.100ppi.com/news/list-14--404-1.html",
         },
+        "peer_plants": [
+            {"name": "阳煤平定化工", "location": "山西阳泉", "products": ["乙二醇", "甲醇"], "capacity": "煤制乙二醇装置", "status": "与寿阳同属阳煤体系，煤制乙二醇路线一致。", "note": "同集团兄弟单位，乙二醇外销区域重叠，价格协同为主。"},
+            {"name": "内蒙古易高煤化", "location": "内蒙古鄂尔多斯", "products": ["乙二醇", "甲醇"], "capacity": "煤制乙二醇规模化装置", "status": "成本受煤价影响大，负荷随乙二醇加工差调整。", "note": "西北货源经铁路进入华北，压制山西乙二醇出厂价。"},
+            {"name": "山西焦化（甲醇）", "location": "山西临汾", "products": ["甲醇", "焦炭"], "capacity": "焦炉煤气制甲醇", "status": "甲醇随焦炉负荷联动，外销量波动明显。", "note": "同省甲醇主要供应方，寿阳甲醇采购比价对象。"}
+        ],
         "data_file": "data-syhg.json",
         "history_file": "price_history_syhg.json",
     },
@@ -1613,6 +1618,11 @@ UNIT_CONFIGS = {
             "硫磺": "https://www.100ppi.com/news/list-14--404-1.html",
             "硫酸铵": "https://www.100ppi.com/news/list-14--567-1.html",
         },
+        "peer_plants": [
+            {"name": "神华宁煤煤制油分公司", "location": "宁夏银川", "products": ["煤基柴油", "石脑油", "液化气", "费托蜡"], "capacity": "400 万吨/年煤制油（全球单套最大）", "status": "多系列装置满负荷运行，产品以西北与华北为主。", "note": "国内煤制油龙头，石脑油与煤基柴油的定价基准主要参照其出厂价。"},
+            {"name": "兖矿榆林未来能源", "location": "陕西榆林", "products": ["煤基柴油", "石脑油", "费托蜡"], "capacity": "100 万吨/年煤间接液化", "status": "装置稳定运行，石脑油多供周边乙烯装置。", "note": "陕北煤制油基地，与潞安在石脑油外销半径上有重叠。"},
+            {"name": "内蒙古伊泰煤制油", "location": "内蒙古鄂尔多斯", "products": ["煤基柴油", "石脑油", "液化气"], "capacity": "16 万吨/年示范装置稳定扩产", "status": "示范线运行多年，产品主销蒙陕。", "note": "同路线竞争者，柴油与石脑油价差是主要比较口径。"}
+        ],
         "data_file": "data-mjqj.json",
         "history_file": "price_history_mjqj.json",
     },
@@ -1634,6 +1644,11 @@ UNIT_CONFIGS = {
         },
         "subsite": {},
         "news": {"甲醇": "https://www.100ppi.com/news/list-14--397-1.html"},
+        "peer_plants": [
+            {"name": "迈奇化学", "location": "山东菏泽", "products": ["N-甲基吡咯烷酮", "γ-丁内酯"], "capacity": "NMP 产能居国内前列", "status": "电子级与工业级并行，配套锂电客户。", "note": "国内 NMP 主要供应方，其出厂价是行业报价基准。"},
+            {"name": "安徽海兴化工", "location": "安徽安庆", "products": ["N-甲基吡咯烷酮", "GBL"], "capacity": "GBL-NMP 一体化", "status": "装置负荷随锂电排产波动。", "note": "华东 NMP 主要竞争者，价格战时期率先降价。"},
+            {"name": "山东长信化学科技", "location": "山东滨州", "products": ["N-甲基吡咯烷酮", "2-吡咯烷酮"], "capacity": "多套 NMP 装置", "status": "医药级与工业级双线。", "note": "与特种溶剂公司在医药中间体客户上正面竞争。"}
+        ],
         "data_file": "data-tcrj.json",
         "history_file": "price_history_tcrj.json",
     },
@@ -1663,6 +1678,11 @@ UNIT_CONFIGS = {
             "硫酸铵": "https://www.100ppi.com/news/list-14--567-1.html",
             "硫磺": "https://www.100ppi.com/news/list-14--404-1.html",
         },
+        "peer_plants": [
+            {"name": "山西焦化", "location": "山西临汾", "products": ["焦炭", "煤焦油", "粗苯", "硫酸铵"], "capacity": "焦炭产能 300 万吨/年级", "status": "化产回收配套完整，焦炭主供华北钢厂。", "note": "山西焦化龙头，焦炭与煤焦油报价是省内风向标。"},
+            {"name": "美锦能源", "location": "山西太原", "products": ["焦炭", "煤焦油", "焦炉煤气"], "capacity": "焦炭产能千万吨级", "status": "焦炉煤气制氢与 LNG 延伸，化产深加工比例高。", "note": "太原周边最大焦化集团，与潞安焦化在焦炭外销半径上重叠。"},
+            {"name": "山西阳光焦化", "location": "山西河津", "products": ["焦炭", "煤焦油", "粗苯"], "capacity": "焦炭产能 500 万吨/年级", "status": "环保限产执行严格，开工率随秋冬季政策波动。", "note": "晋南焦化主力，煤焦油与硫酸铵价格联动明显。"}
+        ],
         "data_file": "data-lajh.json",
         "history_file": "price_history_lajh.json",
     },
@@ -1695,8 +1715,173 @@ UNIT_CONFIGS = {
             "硝酸": "https://www.100ppi.com/news/list-14--928-1.html",
             "硫酸": "https://www.100ppi.com/news/list-14--515-1.html",
         },
+        "peer_plants": [
+            {"name": "四川金象赛瑞化工", "location": "四川眉山", "products": ["硝酸铵", "硝酸", "三聚氰胺"], "capacity": "硝基化工与三聚氰胺一体化", "status": "硝酸铵主供民爆与硝基肥客户。", "note": "国内硝酸铵主要供应方，天脊硝铵外销价与其高度联动。"},
+            {"name": "陕西兴化集团", "location": "陕西兴平", "products": ["硝酸铵", "合成氨", "硝酸"], "capacity": "硝铵产能北方前列", "status": "装置稳定，主供西北民爆市场。", "note": "北方硝铵同业，与天脊在民爆客户上直接竞争。"},
+            {"name": "河南晋开化工", "location": "河南开封", "products": ["硝酸", "硝酸铵", "尿素", "复合肥"], "capacity": "硝基复合肥配套", "status": "硝酸与硝基肥联产，负荷随农需调整。", "note": "中原硝基肥同业，与天脊复肥在中原市场重叠。"}
+        ],
         "data_file": "data-tj.json",
         "history_file": "price_history_tj.json",
+    },
+    # ===== 丰喜泉稷（焦炉煤气制尿素 / LNG）=====
+    "fxqj": {
+        "meta": {
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "液化天然气": {"formula": "LNG", "unit": "元/吨", "tag": "product"},
+            "液氨": {"formula": "NH3(l)", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+            "硫酸铵": {"formula": "(NH4)2SO4", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["尿素", "液化天然气", "液氨"],
+        "raw": ["动力煤"],
+        "mid": ["硫酸铵"],
+        "vane": {
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "液化天然气": {"url": "https://www.100ppi.com/vane/detail-897.html", "vid": 897},
+            "液氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+            "硫酸铵": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
+        },
+        "subsite": {},
+        "news": {"液氨": "https://www.100ppi.com/news/list-14--524-1.html"},
+        "peer_plants": [
+            {"name": "河南心连心化学工业集团", "location": "河南新乡", "products": ["尿素", "合成氨", "二甲醚"], "capacity": "尿素产能居行业前列（公开资料约 300 万吨/年）", "status": "持续技改扩产，煤头成本控制能力行业领先。", "note": "晋东南尿素外销的主要竞争来源，对泉稷尿素出厂价形成直接压制。"},
+            {"name": "阳煤丰喜肥业（集团）", "location": "山西运城", "products": ["尿素", "三聚氰胺", "甲醇"], "capacity": "多套尿素装置分布平陆、临猗等地", "status": "与泉稷同属丰喜体系，园区内煤气化平台共用。", "note": "同集团兄弟单位，价格策略通常协同，避免内部杀价。"},
+            {"name": "晋能控股装备制造集团（天源化工）", "location": "山西晋城", "products": ["尿素", "合成氨", "甲醇"], "capacity": "无烟煤制尿素为主", "status": "晋城无烟煤基地配套，开工率随煤价与农需波动。", "note": "同处晋东南，尿素与液氨调价节奏与泉稷高度相关。"}
+        ],
+        "data_file": "data-fxqj.json",
+        "history_file": "price_history_fxqj.json",
+    },
+    # ===== 丰喜平陆（三聚氰胺 / 尿素）=====
+    "fxpl": {
+        "meta": {
+            "三聚氰胺": {"formula": "C3H6N6", "unit": "元/吨", "tag": "product"},
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["三聚氰胺", "尿素"],
+        "raw": ["动力煤"],
+        "mid": [],
+        "vane": {
+            "三聚氰胺": {"url": "https://www.100ppi.com/vane/detail-559.html", "vid": 559},
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "四川金象赛瑞化工", "location": "四川眉山", "products": ["三聚氰胺", "尿素", "硝酸铵"], "capacity": "三聚氰胺产能居国内前列", "status": "常压法工艺，出口占比高，价格跟随出口订单波动。", "note": "国内三聚氰胺价格风向标之一，平陆报价通常参考其出厂价。"},
+            {"name": "山东合力泰化工", "location": "山东淄博", "products": ["三聚氰胺", "尿素"], "capacity": "多套三聚氰胺装置", "status": "装置运行稳定，主要供应华东板材与浸渍纸客户。", "note": "华东市场主要供应方，与山西货源在华东形成价差竞争。"},
+            {"name": "河南中原大化", "location": "河南濮阳", "products": ["尿素", "三聚氰胺"], "capacity": "煤头尿素联产三聚氰胺", "status": "装置负荷随天然气与煤价调整。", "note": "中原地区同业，运输半径与平陆部分重叠。"}
+        ],
+        "data_file": "data-fxpl.json",
+        "history_file": "price_history_fxpl.json",
+    },
+    # ===== 丰喜临猗（尿素 / 甲醇 / 三聚氰胺）=====
+    "fxly": {
+        "meta": {
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "product"},
+            "三聚氰胺": {"formula": "C3H6N6", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["尿素", "甲醇", "三聚氰胺"],
+        "raw": ["动力煤"],
+        "mid": [],
+        "vane": {
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "甲醇": {"url": "https://www.100ppi.com/vane/detail-817.html", "vid": 817},
+            "三聚氰胺": {"url": "https://www.100ppi.com/vane/detail-559.html", "vid": 559},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {"甲醇": "https://www.100ppi.com/news/list-14--397-1.html"},
+        "peer_plants": [
+            {"name": "山西晋丰煤化工", "location": "山西晋城", "products": ["尿素", "甲醇"], "capacity": "无烟煤制尿素", "status": "以尿素为主，甲醇随行情调节负荷。", "note": "同省尿素同业，山西南部农需季调价互相观望。"},
+            {"name": "陕西渭河煤化工", "location": "陕西渭南", "products": ["尿素", "甲醇", "二甲醚"], "capacity": "大型煤化工基地", "status": "装置规模大，外销半径覆盖晋南部分地区。", "note": "跨省货源进入山西南部，影响临猗尿素与甲醇的区域价差。"},
+            {"name": "河南晋开化工", "location": "河南开封", "products": ["尿素", "甲醇", "复合肥"], "capacity": "煤头尿素联产", "status": "复合肥装置配套，尿素自用与外销并行。", "note": "中原同业，与临猗在甲醇现货上有交集。"}
+        ],
+        "data_file": "data-fxly.json",
+        "history_file": "price_history_fxly.json",
+    },
+    # ===== 正元氢能（合成氨 / 尿素 / 氢气）=====
+    "zyqn": {
+        "meta": {
+            "液氨": {"formula": "NH3(l)", "unit": "元/吨", "tag": "product"},
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+            "硫磺": {"formula": "S", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["液氨", "尿素"],
+        "raw": ["动力煤"],
+        "mid": ["硫磺"],
+        "vane": {
+            "液氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965},
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+            "硫磺": {"url": "https://www.100ppi.com/vane/detail-427.html", "vid": 427},
+        },
+        "subsite": {},
+        "news": {"液氨": "https://www.100ppi.com/news/list-14--524-1.html"},
+        "peer_plants": [
+            {"name": "河北正元化肥（沧州正元）", "location": "河北沧州", "products": ["合成氨", "尿素"], "capacity": "园区配套合成氨装置", "status": "与正元氢能同体系，氢氨一体化布局。", "note": "同集团兄弟单位，合成氨外销与氢气供应协同。"},
+            {"name": "河北东光化工", "location": "河北沧州", "products": ["尿素", "合成氨"], "capacity": "煤头尿素", "status": "冀东南主要尿素供应方。", "note": "正元氢能在冀中南液氨市场的直接竞争对手。"},
+            {"name": "山西天泽煤化工", "location": "山西晋城", "products": ["尿素", "甲醇", "合成氨"], "capacity": "无烟煤制合成氨", "status": "液氨外销量较大，主要供应周边化工与脱硝客户。", "note": "液氨调价与河北货源形成跨省联动。"}
+        ],
+        "data_file": "data-zyqn.json",
+        "history_file": "price_history_zyqn.json",
+    },
+    # ===== 恒通化工（烧碱 / PVC / 双氧水）=====
+    "hthg": {
+        "meta": {
+            "烧碱": {"formula": "NaOH", "unit": "元/吨", "tag": "product"},
+            "PVC树脂SG5": {"formula": "(C2H3Cl)n", "unit": "元/吨", "tag": "product"},
+            "双氧水": {"formula": "H2O2", "unit": "元/吨", "tag": "product"},
+            "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "raw"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["烧碱", "PVC树脂SG5", "双氧水"],
+        "raw": ["甲醇", "动力煤"],
+        "mid": [],
+        "vane": {
+            "烧碱": {"url": "https://www.100ppi.com/vane/detail-368.html", "vid": 368},
+            "PVC树脂SG5": {"url": "https://www.100ppi.com/vane/detail-107.html", "vid": 107},
+            "双氧水": {"url": "https://www.100ppi.com/vane/detail-758.html", "vid": 758},
+            "甲醇": {"url": "https://www.100ppi.com/vane/detail-817.html", "vid": 817},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {"双氧水": "https://www.100ppi.com/news/list-14--1239-1.html"},
+        "peer_plants": [
+            {"name": "山东信发化工", "location": "山东聊城", "products": ["烧碱", "PVC", "氧化铝"], "capacity": "氯碱一体化超大规模", "status": "自备电厂+氧化铝消化碱氯，成本优势显著。", "note": "山东氯碱成本标杆，恒通烧碱出厂价难以明显高于其到货价。"},
+            {"name": "山东滨化集团", "location": "山东滨州", "products": ["烧碱", "环氧丙烷"], "capacity": "氯碱与 PO 一体化", "status": "装置运行平稳，出口与内销并行。", "note": "鲁北烧碱主要供应方，与恒通在省内有价格竞争。"},
+            {"name": "江苏华昌化工", "location": "江苏张家港", "products": ["烧碱", "复合肥", "氢气"], "capacity": "氯碱+化肥联产", "status": "氯碱负荷随 PVC 与液氯行情调整。", "note": "华东市场价格联动来源，PVC 与烧碱价差影响恒通氯碱利润。"}
+        ],
+        "data_file": "data-hthg.json",
+        "history_file": "price_history_hthg.json",
+    },
+    # ===== 齐鲁一化（尿素）=====
+    "qlyh": {
+        "meta": {
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["尿素"],
+        "raw": ["动力煤"],
+        "mid": [],
+        "vane": {
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "山东华鲁恒升", "location": "山东德州", "products": ["尿素", "醋酸", "己二酸", "DMF"], "capacity": "尿素产能 200 万吨/年级", "status": "一头多线柔性联产，成本控制行业标杆。", "note": "鲁西北尿素与化工品的主要竞争者，齐鲁一化尿素价格长期跟随其调整。"},
+            {"name": "山东联盟化工", "location": "山东寿光", "products": ["尿素", "复合肥", "三聚氰胺"], "capacity": "尿素与复合肥配套", "status": "复合肥内耗尿素，外销比例随季节变化。", "note": "鲁中地区同业，复合肥原料采购与齐鲁一化有交叉。"},
+            {"name": "江苏灵谷化工", "location": "江苏宜兴", "products": ["尿素", "合成氨"], "capacity": "煤头尿素", "status": "装置负荷稳定，主供苏南农资。", "note": "华东尿素价格联动来源。"}
+        ],
+        "data_file": "data-qlyh.json",
+        "history_file": "price_history_qlyh.json",
     },
 }
 
@@ -1725,7 +1910,7 @@ def apply_unit(unit):
     PROFIT_LINES = []
     PROFIT_LINE_PRICE_MAP = {}
     PROFIT_LINE_RAW_MAP = {}
-    PEER_PLANTS = []
+    PEER_PLANTS = cfg.get("peer_plants", [])
     OUTPUT_FILE = os.path.join(SCRIPT_DIR, cfg["data_file"])
     HISTORY_FILE = os.path.join(SCRIPT_DIR, cfg["history_file"])
     print(

@@ -1,0 +1,263 @@
+{
+  "lastUpdate": "2026-12-11 21:58:23",
+  "products": [
+    {
+      "name": "尿素",
+      "formula": "CH4N2O",
+      "price": 1752.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.29,
+      "trend": "down",
+      "tag": "product"
+    },
+    {
+      "name": "甲醇",
+      "formula": "CH4O",
+      "price": 3718.0,
+      "unit": "元/吨",
+      "change": -24.33,
+      "changePct": -0.65,
+      "weekPct": 1.19,
+      "trend": "up",
+      "tag": "product"
+    },
+    {
+      "name": "三聚氰胺",
+      "formula": "C3H6N6",
+      "price": 6287.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 1.21,
+      "trend": "up",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 1.95,
+      "changePct": 0.19,
+      "weekPct": 0.2,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "山西晋丰煤化工",
+      "location": "山西晋城",
+      "products": [
+        "尿素",
+        "甲醇"
+      ],
+      "capacity": "无烟煤制尿素",
+      "status": "以尿素为主，甲醇随行情调节负荷。",
+      "note": "同省尿素同业，山西南部农需季调价互相观望。"
+    },
+    {
+      "name": "陕西渭河煤化工",
+      "location": "陕西渭南",
+      "products": [
+        "尿素",
+        "甲醇",
+        "二甲醚"
+      ],
+      "capacity": "大型煤化工基地",
+      "status": "装置规模大，外销半径覆盖晋南部分地区。",
+      "note": "跨省货源进入山西南部，影响临猗尿素与甲醇的区域价差。"
+    },
+    {
+      "name": "河南晋开化工",
+      "location": "河南开封",
+      "products": [
+        "尿素",
+        "甲醇",
+        "复合肥"
+      ],
+      "capacity": "煤头尿素联产",
+      "status": "复合肥装置配套，尿素自用与外销并行。",
+      "note": "中原同业，与临猗在甲醇现货上有交集。"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-11",
+      "time": "14:50",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：海外多套甲醇装置检修 进口成本抬升",
+      "url": "https://www.100ppi.com/news/detail-20261211-6625584.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "time": "17:03",
+      "category": "行业快讯",
+      "title": "生意社：12月10日安徽地区甲醇市场行情波动",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619559.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "time": "17:02",
+      "category": "行业快讯",
+      "title": "生意社：12月10日山西地区甲醇市场行情平稳",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619557.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "time": "17:01",
+      "category": "行业快讯",
+      "title": "生意社：12月10日河南地区甲醇市场窄幅走低",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619554.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "time": "16:55",
+      "category": "行业快讯",
+      "title": "生意社：12月10日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619552.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-10",
+      "time": "14:46",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：12月9日外盘甲醇市场价格涨跌互现",
+      "url": "https://www.100ppi.com/news/detail-20261210-6619088.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-09",
+      "time": "15:22",
+      "category": "行业快讯",
+      "title": "生意社：12月9日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261209-6612972.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-09",
+      "time": "11:03",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月8日山东联盟甲醇报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261209-6607603.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-08",
+      "time": "16:00",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月8日兖矿集团甲醇竞拍结果公布",
+      "url": "https://www.100ppi.com/news/detail-20261208-6606795.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:48",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：伊朗甲醇供应受限 甲醇获强支撑",
+      "url": "https://www.100ppi.com/news/detail-20261208-6606776.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-03",
+      "time": "15:26",
+      "category": "市场动态",
+      "title": "生意社：12月3日河南地区甲醇市场窄幅上涨",
+      "url": "https://www.100ppi.com/news/detail-20261203-6583962.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-03",
+      "time": "15:07",
+      "category": "行业快讯",
+      "title": "生意社：12月3日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261203-6583935.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-03",
+      "time": "14:31",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：兖矿集团甲醇竞拍成交向好 装置平稳运行",
+      "url": "https://www.100ppi.com/news/detail-20261203-6583890.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-03",
+      "time": "14:30",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：山东联盟甲醇报价上调 装置运行正常",
+      "url": "https://www.100ppi.com/news/detail-20261203-6583889.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-02",
+      "time": "15:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：兖矿甲醇竞拍溢价成交 装置运行平稳",
+      "url": "https://www.100ppi.com/news/detail-20261202-6577544.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
+  "aiAnalysis": null
+}

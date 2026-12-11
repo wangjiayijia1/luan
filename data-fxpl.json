@@ -1,0 +1,85 @@
+{
+  "lastUpdate": "2026-12-11 21:58:18",
+  "products": [
+    {
+      "name": "三聚氰胺",
+      "formula": "C3H6N6",
+      "price": 6287.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 1.21,
+      "trend": "up",
+      "tag": "product"
+    },
+    {
+      "name": "尿素",
+      "formula": "CH4N2O",
+      "price": 1752.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.29,
+      "trend": "down",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 1.95,
+      "changePct": 0.19,
+      "weekPct": 0.2,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "四川金象赛瑞化工",
+      "location": "四川眉山",
+      "products": [
+        "三聚氰胺",
+        "尿素",
+        "硝酸铵"
+      ],
+      "capacity": "三聚氰胺产能居国内前列",
+      "status": "常压法工艺，出口占比高，价格跟随出口订单波动。",
+      "note": "国内三聚氰胺价格风向标之一，平陆报价通常参考其出厂价。"
+    },
+    {
+      "name": "山东合力泰化工",
+      "location": "山东淄博",
+      "products": [
+        "三聚氰胺",
+        "尿素"
+      ],
+      "capacity": "多套三聚氰胺装置",
+      "status": "装置运行稳定，主要供应华东板材与浸渍纸客户。",
+      "note": "华东市场主要供应方，与山西货源在华东形成价差竞争。"
+    },
+    {
+      "name": "河南中原大化",
+      "location": "河南濮阳",
+      "products": [
+        "尿素",
+        "三聚氰胺"
+      ],
+      "capacity": "煤头尿素联产三聚氰胺",
+      "status": "装置负荷随天然气与煤价调整。",
+      "note": "中原地区同业，运输半径与平陆部分重叠。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

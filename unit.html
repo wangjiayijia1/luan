@@ -41,7 +41,10 @@ body{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-ser
 .topbar{background:linear-gradient(135deg,#1a3c6e 0%,#1a3c6e 60%,#234a7d 100%);position:sticky;top:0;z-index:100;box-shadow:0 2px 6px rgba(26,60,110,.3)}
 .topbar-inner{max-width:1400px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px}
 .topbar-left{display:flex;align-items:center;gap:14px}
-.topbar-logo-img{height:42px;width:auto;flex-shrink:0}
+.topbar-logo-img{
+  display:block;height:42px;width:278px;flex-shrink:0;
+  background:url('assets/huagonglogo.png') no-repeat center/contain;
+}
 .topbar-title-wrap{display:flex;flex-direction:column;justify-content:center}
 .topbar-home{display:flex;align-items:center;text-decoration:none;cursor:pointer;transition:opacity .18s ease}
 .topbar-home:hover{opacity:.84}
@@ -285,7 +288,9 @@ a.news-item-title:hover{color:var(--c-primary)}
 
 /* Peer Plants Section */
 .peer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px;margin-top:14px}
-.peer-card{background:var(--c-panel);border:1px solid var(--c-border);border-radius:var(--radius);padding:16px;position:relative;transition:all .2s;box-shadow:var(--shadow)}
+.peer-card{background:var(--c-panel);border:1px solid var(--c-border);border-radius:var(--radius);padding:16px;position:relative;transition:all .2s;box-shadow:var(--shadow);cursor:pointer}
+.peer-card::after{content:'点击查看详情';position:absolute;right:14px;bottom:10px;font-size:10.5px;color:var(--c-text-dim);opacity:0;transition:opacity .2s}
+.peer-card:hover::after{opacity:1}
 .peer-card:hover{border-color:var(--c-primary);box-shadow:var(--shadow-lg)}
 .peer-card-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}
 .peer-name{font-size:14px;font-weight:700;color:var(--c-text)}
@@ -481,7 +486,7 @@ a.news-item-title:hover{color:var(--c-primary)}
   .news-item-date .ni-day{font-size:14px}
   .news-item-date .ni-month{font-size:11px}
   .dashboard-grid{grid-template-columns:1fr}
-  .topbar-logo-img{height:36px}
+  .topbar-logo-img{height:36px;width:238px}
 }
 @media(max-width:480px){
   .price-grid{grid-template-columns:1fr}
@@ -520,7 +525,7 @@ a.news-item-title:hover{color:var(--c-primary)}
   <div class="topbar-inner">
     <div class="topbar-left">
 <a class="topbar-home" href="index.html" title="返回首页" aria-label="返回首页">
-        <img src="assets/huagonglogo.png" class="topbar-logo-img" alt="潞安化工集团">
+        <span class="topbar-logo-img" role="img" aria-label="潞安化工集团"></span>
       </a>
       <a class="topbar-title-wrap topbar-home" href="index.html" title="返回首页">
 <div class="topbar-title" id="topbarTitle">潞安化工集团 · 太化新材料</div>
@@ -612,6 +617,13 @@ a.news-item-title:hover{color:var(--c-primary)}
 </div>
 
 <!-- Modal -->
+<div class="modal-overlay" id="peerOverlay">
+  <div class="modal" id="peerBox">
+    <button class="modal-close" id="peerClose">&times;</button>
+    <div id="peerBody"></div>
+  </div>
+</div>
+
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal" id="modalBox">
     <button class="modal-close" id="modalClose">&times;</button>
@@ -760,16 +772,50 @@ function renderPeerPlants(){
   }
   const sec=grid.closest('.price-section');
   if(sec) sec.style.display='';
-  const html=peerPlants.map(p=>{
-    const tags=p.products.map(t=>'<span class="peer-product-tag">'+t+'</span>').join("");
-    return '<div class="peer-card">'+
-      '<div class="peer-card-head"><div class="peer-name">'+p.name+'</div><div class="peer-location">'+p.location+'</div></div>'+
+const html=peerPlants.map((p,i)=>{
+    const tags=(p.products||[]).map(t=>'<span class="peer-product-tag">'+t+'</span>').join("");
+    return '<div class="peer-card" data-peer="'+i+'" role="button" tabindex="0" title="点击查看该单位简介">'+
+      '<div class="peer-card-head"><div class="peer-name">'+p.name+'</div><div class="peer-location">'+(p.location||'')+'</div></div>'+
       '<div class="peer-products">'+tags+'</div>'+
-      '<div class="peer-capacity">'+p.capacity+'</div>'+
-      '<div class="peer-status">'+p.status+'</div>'+
-      '<div class="peer-note">'+p.note+'</div></div>';
+      '<div class="peer-capacity">'+(p.capacity||'')+'</div>'+
+      '<div class="peer-status">'+(p.status||'')+'</div>'+
+      '<div class="peer-note">'+(p.note||'')+'</div></div>';
   }).join("");
-  document.getElementById("peerGrid").innerHTML=html;
+  grid.innerHTML=html;
+
+  // 点击卡片 → 弹出该单位简介
+  grid.onclick=function(e){
+    const card=e.target.closest('.peer-card');
+    if(!card) return;
+    openPeerDetail(+card.dataset.peer);
+  };
+  grid.onkeydown=function(e){
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    const card=e.target.closest('.peer-card');
+    if(!card) return;
+    e.preventDefault();
+    openPeerDetail(+card.dataset.peer);
+  };
+}
+
+// 同行业单位简介弹窗
+function openPeerDetail(i){
+  const p=peerPlants[i];
+  if(!p) return;
+  const ov=document.getElementById('peerOverlay');
+  const box=document.getElementById('peerBody');
+  if(!ov||!box) return;
+  const tags=(p.products||[]).map(t=>'<span style="font-size:11px;padding:3px 9px;border-radius:10px;background:#eef2f7;color:#475569">'+t+'</span>').join('');
+  box.innerHTML=
+    '<div class="modal-head" style="margin-bottom:10px">'+
+      '<div><div class="modal-title">'+p.name+'</div>'+
+      '<div class="modal-formula">'+(p.location||'')+'</div></div>'+
+    '</div>'+
+    (p.capacity?'<div style="font-size:12.5px;line-height:1.7;color:#334155;margin-bottom:10px">产能：'+p.capacity+'</div>':'')+
+    (tags?'<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">'+tags+'</div>':'')+
+    (p.status?'<div style="font-size:12.5px;line-height:1.75;color:#334155;background:#f6f8fb;border-radius:8px;padding:10px 12px;margin-bottom:10px">运行情况：'+p.status+'</div>':'')+
+    (p.note?'<div style="font-size:11.5px;line-height:1.65;color:#7b8798;border-left:2px solid #1a3c6e;padding-left:10px">'+p.note+'</div>':'');
+  ov.classList.add('active');
 }
 
 // ==================== NEWS BOARD ====================
@@ -2009,6 +2055,17 @@ init();
       if (e.target.closest('a')) return;
       location.href = 'index.html';
     });
+  });
+
+  // 同行业单位详情弹窗关闭
+  var pOv = document.getElementById('peerOverlay');
+  var pCl = document.getElementById('peerClose');
+  if (pCl) pCl.addEventListener('click', function () { pOv.classList.remove('active'); });
+  if (pOv) pOv.addEventListener('click', function (e) {
+    if (e.target === pOv) pOv.classList.remove('active');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && pOv) pOv.classList.remove('active');
   });
 })();
 </script>
