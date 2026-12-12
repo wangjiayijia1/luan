@@ -29,7 +29,7 @@ body{
   position:absolute;top:-4%;left:-4%;width:108%;height:108%;
   background-size:cover;background-position:center;background-repeat:no-repeat;
   opacity:0;will-change:opacity,transform;
-  animation:bgFade 24s ease-in-out infinite, bgZoom 24s linear infinite;
+  animation:bgFade 12s ease-in-out infinite, bgZoom 12s linear infinite;
 }
 @keyframes bgFade{
   0%{opacity:0}
@@ -40,19 +40,19 @@ body{
 }
 @keyframes bgZoom{
   0%{transform:scale(1)}
-  100%{transform:scale(1.09)}
+  100%{transform:scale(1.025)}
 }
 
 /* 深色半透明遮罩：保证照片上的文字可读 */
 .veil{
   position:fixed;top:0;left:0;right:0;bottom:0;z-index:-1;
-  background:
-    radial-gradient(120% 95% at 50% 28%, rgba(6,14,26,.58) 0%, rgba(6,14,26,.86) 100%),
-    linear-gradient(180deg,rgba(5,12,24,.80) 0%,rgba(5,12,24,.62) 45%,rgba(5,12,24,.88) 100%);
-  backdrop-filter:blur(2px) saturate(1.1);
+background:
+    radial-gradient(120% 95% at 50% 28%, rgba(6,14,26,.30) 0%, rgba(6,14,26,.56) 100%),
+    linear-gradient(180deg,rgba(5,12,24,.46) 0%,rgba(5,12,24,.32) 45%,rgba(5,12,24,.54) 100%);
+  backdrop-filter:blur(1px) saturate(1.08);
 }
 
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px;width:100%;flex:1 0 auto}
 
 /* 顶部品牌区 */
 header{padding:48px 0 24px}
@@ -109,13 +109,13 @@ header{padding:48px 0 24px}
 }
 .unit-enter{color:#1a3c6e;font-weight:700}
 
-/* 底部固定条：装置剪影循环 + 数据来源声明 */
-.bottom-fixed{position:fixed;left:0;right:0;bottom:0;z-index:5;pointer-events:none}
-.bottom-fixed footer{
-  background:rgba(4,10,20,.74);border-top:1px solid rgba(255,255,255,.08);
-  text-align:center;font-size:11.5px;color:rgba(255,255,255,.52);line-height:1.8;padding:10px 16px;
+/* 页尾：跟随内容排在页面最下面，不做固定悬浮 */
+body{min-height:100vh;display:flex;flex-direction:column}
+.page-footer{
+  margin-top:34px;padding:14px 16px 22px;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;font-size:11.5px;color:rgba(255,255,255,.52);line-height:1.8;
 }
-body{padding-bottom:74px}
 
 @media(max-width:640px){
   header{padding:32px 0 18px}
@@ -133,10 +133,10 @@ body{padding-bottom:74px}
 </head>
 <body>
 <div class="bg" aria-hidden="true">
-  <div class="bg-layer" style="background-image:url('assets/bg/tasukaran-industrial-plant-7527754.webp');animation-delay:0s"></div>
-  <div class="bg-layer" style="background-image:url('assets/bg/vilkasss-pipeline-8838498.webp');animation-delay:6s"></div>
-  <div class="bg-layer" style="background-image:url('assets/bg/tylijura-ai-generated-9043431.webp');animation-delay:12s"></div>
-  <div class="bg-layer" style="background-image:url('assets/bg/u_h8lmcr5owy-ai-generated-8533746.webp');animation-delay:18s"></div>
+<div class="bg-layer" style="background-image:url('assets/bg/tasukaran-industrial-plant-7527754.webp');animation-delay:0s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/vilkasss-pipeline-8838498.webp');animation-delay:3s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/tylijura-ai-generated-9043431.webp');animation-delay:6s"></div>
+  <div class="bg-layer" style="background-image:url('assets/bg/u_h8lmcr5owy-ai-generated-8533746.webp');animation-delay:9s"></div>
 </div>
 <div class="veil" aria-hidden="true"></div>
 
@@ -160,12 +160,10 @@ body{padding-bottom:74px}
 
   </div>
 
-<div class="bottom-fixed">
-  <footer>
+<footer class="page-footer">
     数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
     价格仅供参考，不构成交易依据 · 每日自动更新
   </footer>
-</div>
 
 <script>
 /* 单位配置已内联，避免外部 js 缓存导致首页只显示旧单位 */
