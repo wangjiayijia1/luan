@@ -217,15 +217,9 @@ body{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-ser
 .topbar-inner{max-width:1400px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px}
 .topbar-left{display:flex;align-items:center;gap:14px}
 .topbar-logo-img{
-  display:block;height:42px;width:46px;flex-shrink:0;
+  display:block;height:42px;width:44px;flex-shrink:0;
   background:url('assets/huagonglogo.png') no-repeat left center/auto 100%;
-  -webkit-mask-image:linear-gradient(90deg,#000 72%,rgba(0,0,0,0) 100%);
-  mask-image:linear-gradient(90deg,#000 72%,rgba(0,0,0,0) 100%);
-  transition:width .55s cubic-bezier(.2,.85,.25,1);
-  will-change:width;
 }
-.topbar-left:hover .topbar-logo-img,
-.topbar-home:hover .topbar-logo-img{width:278px;-webkit-mask-image:none;mask-image:none}
 .topbar-title-wrap{display:flex;flex-direction:column;justify-content:center}
 .topbar-home{display:flex;align-items:center;text-decoration:none;cursor:pointer;transition:opacity .18s ease}
 .topbar-home:hover{opacity:.84}
@@ -678,9 +672,7 @@ a.news-item-title:hover{color:var(--c-primary)}
   .news-item-date .ni-day{font-size:14px}
   .news-item-date .ni-month{font-size:11px}
   .dashboard-grid{grid-template-columns:1fr}
-  .topbar-logo-img{height:34px;width:38px}
-  .topbar-left:hover .topbar-logo-img,
-  .topbar-home:hover .topbar-logo-img{width:38px}
+  .topbar-logo-img{height:34px;width:36px}
 }
 @media(max-width:480px){
   .price-grid{grid-template-columns:1fr}
@@ -711,6 +703,32 @@ a.news-item-title:hover{color:var(--c-primary)}
 .delay-banner-icon{font-size:18px}
 .delay-banner-close{margin-left:auto;cursor:pointer;color:#856404;font-size:16px;opacity:.7}
 .delay-banner-close:hover{opacity:1}
+
+/* ==================== 统一动效（r56） ==================== */
+:root{--ease-out:cubic-bezier(.16,.84,.44,1)}
+/* 顶栏内容逐行从下往上浮起 */
+@keyframes lineRise{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.topbar-logo-img{animation:lineRise .62s var(--ease-out) both;animation-delay:.05s}
+.topbar-title{animation:lineRise .62s var(--ease-out) both;animation-delay:.16s}
+.topbar-date{animation:lineRise .62s var(--ease-out) both;animation-delay:.28s}
+/* 卡片悬停：缓出 0.3s */
+.price-card{transition:transform .3s var(--ease-out),box-shadow .3s var(--ease-out),border-color .3s var(--ease-out)}
+.ov-card,.peer-card{transition:transform .3s var(--ease-out),box-shadow .3s var(--ease-out),border-color .3s var(--ease-out)}
+/* 按钮悬停：缓出 0.3s */
+.tab-btn,.ps-btn,.range-btn,.news-board-toggle,.news-filter-btn,.update-btn,.cost-reset,.dd-item,.modal-close,.delay-banner-close{transition:background-color .3s ease-out,color .3s ease-out,border-color .3s ease-out,box-shadow .3s ease-out,transform .3s ease-out,opacity .3s ease-out}
+/* 滚动入场：内容整体交错 + 卡片滚到才播 */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .55s var(--ease-out),transform .55s var(--ease-out)}
+.rv.in{opacity:1;transform:translateY(0)}
+/* 入场结束后悬停仍能上浮（放在 .rv.in 之后，避免被其 transform 覆盖） */
+.price-card:hover{transform:translateY(-3px)}
+.ov-card:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .topbar-logo-img,.topbar-title,.topbar-date{animation:none}
+}
 </style>
 </head>
 <body>
@@ -2126,7 +2144,8 @@ function initTabs(){
       document.querySelectorAll(".tab-btn").forEach(b=>b.classList.remove("active"));
       document.querySelectorAll(".tab-content").forEach(c=>c.classList.remove("active"));
       e.target.classList.add("active");
-      document.getElementById("tab-"+e.target.dataset.tab).classList.add("active");
+document.getElementById("tab-"+e.target.dataset.tab).classList.add("active");
+      initReveal();
     }
   });
 }
@@ -2155,7 +2174,7 @@ function initUpdatePrice(){
     btn.textContent="\u8bf7\u7a0d\u540e";btn.disabled=true;btn.style.opacity="0.6";
     const ok=await loadData(true);
     if(ok){
-renderAllPriceCards();renderPeerPlants();renderNewsBoard();initCardClick();setDate();
+renderAllPriceCards();renderPeerPlants();renderNewsBoard();initCardClick();setDate();initReveal();
       btn.textContent="\u66f4\u65b0\u6210\u529f";setTimeout(()=>{btn.textContent=originalText;btn.disabled=false;btn.style.opacity="";},1500);
     }else{
       btn.textContent="\u66f4\u65b0\u5931\u8d25";setTimeout(()=>{btn.textContent=originalText;btn.disabled=false;btn.style.opacity="";},1500);
@@ -2177,6 +2196,44 @@ if('serviceWorker' in navigator){
       }
     }
     window.addEventListener('online',updateOnlineStatus);window.addEventListener('offline',updateOnlineStatus);updateOnlineStatus();
+  });
+}
+
+// ==================== SCROLL REVEAL ====================
+var revealIO=null;
+function initReveal(){
+  if(!('IntersectionObserver' in window)) return;
+  if(!revealIO){
+    revealIO=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          revealIO.unobserve(en.target);
+          setTimeout(function(){ if(en.target) en.target.style.transitionDelay=''; },1000);
+        }
+      });
+    },{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
+  }
+  var add=function(el,delay){
+    if(!el||el.classList.contains('rv')) return;
+    el.classList.add('rv');
+    if(delay) el.style.transitionDelay=delay+'ms';
+    revealIO.observe(el);
+  };
+  // 区块整体交错出现
+  Array.prototype.forEach.call(document.querySelectorAll('.tab-bar,.overview-bar,.price-section,.news-board'),function(el,i){
+    add(el,Math.min(i*65,390));
+  });
+  // 卡片：滚到视口才播入场，同组内按列交错
+  Array.prototype.forEach.call(document.querySelectorAll('.price-grid,.peer-grid'),function(grid){
+    Array.prototype.forEach.call(grid.children,function(c,i){
+      if(!c.classList||(!c.classList.contains('price-card')&&!c.classList.contains('peer-card'))) return;
+      add(c,60+Math.min((i%6)*55,275));
+    });
+  });
+  // 新闻条目
+  Array.prototype.forEach.call(document.querySelectorAll('#newsList .news-item'),function(n,i){
+    add(n,60+Math.min((i%6)*45,225));
   });
 }
 
@@ -2248,8 +2305,9 @@ async function init(){
   const ok=await loadData();
   if(ok){
     checkDataDelay();
-    renderAllPriceCards();renderPeerPlants();renderNewsBoard();initNewsToggle();
+renderAllPriceCards();renderPeerPlants();renderNewsBoard();initNewsToggle();
     initCardClick();
+    initReveal();
     initTabs();initModalClose();initUpdatePrice();
   }else{
     document.querySelectorAll('.skeleton-card,.skeleton-peer-card,.skeleton-kpi,.skeleton-line').forEach(el=>el.classList.remove('skeleton'));
