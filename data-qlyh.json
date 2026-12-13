@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13 12:09:29",
+  "lastUpdate": "2026-12-11 22:31:31",
   "products": [
     {
       "name": "尿素",
@@ -19,8 +19,8 @@
       "formula": "Coal",
       "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 1.95,
+      "changePct": 0.19,
       "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"

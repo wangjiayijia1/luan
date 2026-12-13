@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13 12:00:26",
+  "lastUpdate": "2026-12-11 20:58:49",
   "products": [
     {
       "name": "己内酰胺",
@@ -39,8 +39,8 @@
       "formula": "NH3",
       "price": 2656.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 23.17,
+      "changePct": 0.88,
       "weekPct": -4.24,
       "trend": "down",
       "tag": "product"
@@ -72,8 +72,8 @@
       "formula": "H2O2",
       "price": 716.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 6.6,
+      "changePct": 0.93,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "product"
@@ -83,8 +83,8 @@
       "formula": "H2SO4",
       "price": 1220.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -74.29,
+      "changePct": -5.74,
       "weekPct": -4.83,
       "trend": "down",
       "tag": "product"
@@ -94,8 +94,8 @@
       "formula": "NH3(l)",
       "price": 2656.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 23.17,
+      "changePct": 0.88,
       "weekPct": -4.24,
       "trend": "down",
       "tag": "product"
@@ -140,8 +140,8 @@
       "formula": "C6H6",
       "price": 7702.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -30.16,
+      "changePct": -0.39,
       "weekPct": 5.85,
       "trend": "up",
       "tag": "raw"
@@ -151,8 +151,8 @@
       "formula": "S",
       "price": 4751.75,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -392.51,
+      "changePct": -7.63,
       "weekPct": -0.34,
       "trend": "down",
       "tag": "raw"
@@ -162,8 +162,8 @@
       "formula": "Coal",
       "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 1.95,
+      "changePct": 0.19,
       "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
@@ -175,8 +175,8 @@
       "formula": "C6H10O",
       "price": 10000.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 99.01,
+      "changePct": 1.0,
       "weekPct": 5.43,
       "trend": "up",
       "tag": "mid"

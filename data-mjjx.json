@@ -1,0 +1,74 @@
+{
+  "lastUpdate": "2026-12-14 01:25:55",
+  "products": [
+    {
+      "name": "合成氨",
+      "formula": "NH3",
+      "price": 2656.67,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 1.39,
+      "trend": "up",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.39,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "山西焦化（合成氨）",
+      "location": "山西洪洞",
+      "products": [
+        "合成氨",
+        "焦炭",
+        "甲醇"
+      ],
+      "capacity": "焦炉气制合成氨",
+      "status": "焦炉气自用为主，合成氨外销随焦炉负荷波动。",
+      "note": "同路线企业，焦炉气制氨成本是主要比较口径。"
+    },
+    {
+      "name": "河北正元化工",
+      "location": "河北石家庄",
+      "products": [
+        "合成氨",
+        "尿素"
+      ],
+      "capacity": "煤制合成氨大装置",
+      "status": "成本控制较好，外销覆盖冀中南。",
+      "note": "华北合成氨主要供应方，价格影响本地液氨。"
+    },
+    {
+      "name": "潞安焦化",
+      "location": "山西长治",
+      "products": [
+        "焦炭",
+        "焦炉煤气"
+      ],
+      "capacity": "焦化与化产回收",
+      "status": "同集团焦炉气潜在供应方。",
+      "note": "同集团内部单位，焦炉气互供关系紧密。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

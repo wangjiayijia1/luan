@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13 12:07:42",
+  "lastUpdate": "2026-12-11 22:31:00",
   "products": [
     {
       "name": "尿素",
@@ -17,8 +17,8 @@
       "formula": "CH4O",
       "price": 3718.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -24.33,
+      "changePct": -0.65,
       "weekPct": 1.19,
       "trend": "up",
       "tag": "product"
@@ -41,8 +41,8 @@
       "formula": "Coal",
       "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 1.95,
+      "changePct": 0.19,
       "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
@@ -277,6 +277,17 @@
       "category": "行业快讯",
       "title": "PriceSeek提醒：山东联盟甲醇报价上调 装置运行正常",
       "url": "https://www.100ppi.com/news/detail-20261203-6583889.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-02",
+      "time": "15:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：兖矿甲醇竞拍溢价成交 装置运行平稳",
+      "url": "https://www.100ppi.com/news/detail-20261202-6577544.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": true,

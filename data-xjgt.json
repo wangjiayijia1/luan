@@ -1,0 +1,86 @@
+{
+  "lastUpdate": "2026-12-14 01:27:46",
+  "products": [
+    {
+      "name": "甲醇",
+      "formula": "CH4O",
+      "price": 3718.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -1.23,
+      "trend": "down",
+      "tag": "product"
+    },
+    {
+      "name": "1,4-丁二醇",
+      "formula": "C4H10O2",
+      "price": 10016.67,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.39,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "新疆美克化工",
+      "location": "新疆库尔勒",
+      "products": [
+        "BDO",
+        "PTMEG"
+      ],
+      "capacity": "BDO 主力产能",
+      "status": "电石-BDO-PTMEG 一体化运行。",
+      "note": "西北 BDO 主力，价格是国泰新华的直接对标。"
+    },
+    {
+      "name": "新疆天业（集团）",
+      "location": "新疆石河子",
+      "products": [
+        "电石",
+        "PVC",
+        "BDO"
+      ],
+      "capacity": "电石与氯碱一体化",
+      "status": "电石自用与外销并行。",
+      "note": "同区域电石主要供应方，成本优势明显。"
+    },
+    {
+      "name": "中泰化学",
+      "location": "新疆乌鲁木齐",
+      "products": [
+        "电石",
+        "PVC",
+        "烧碱"
+      ],
+      "capacity": "电石与氯碱大基地",
+      "status": "一体化装置长周期运行。",
+      "note": "西北氯碱龙头，电石与烧碱价格影响区域比价。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

@@ -1,0 +1,107 @@
+{
+  "lastUpdate": "2026-12-14 01:26:11",
+  "products": [
+    {
+      "name": "环己酮",
+      "formula": "C6H10O",
+      "price": 10000.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 4.12,
+      "trend": "up",
+      "tag": "product"
+    },
+    {
+      "name": "己二酸",
+      "formula": "C6H10O4",
+      "price": 9200.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "product"
+    },
+    {
+      "name": "硝酸",
+      "formula": "HNO3",
+      "price": 1476.67,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "纯苯",
+      "formula": "C6H6",
+      "price": 7702.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.31,
+      "trend": "down",
+      "tag": "raw"
+    },
+    {
+      "name": "液氨",
+      "formula": "NH3(l)",
+      "price": 2656.67,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 1.39,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "太化新材料",
+      "location": "山西太原",
+      "products": [
+        "己内酰胺",
+        "己二酸",
+        "双氧水"
+      ],
+      "capacity": "己二酸 14 万吨",
+      "status": "己二酸与己内酰胺一体化运行。",
+      "note": "同集团内部单位，己二酸外销口径需协调。"
+    },
+    {
+      "name": "山东海力化工",
+      "location": "山东淄博",
+      "products": [
+        "己二酸",
+        "环己酮"
+      ],
+      "capacity": "己二酸主力产能",
+      "status": "环己烷氧化路线，负荷随尼龙需求调整。",
+      "note": "国内己二酸主要供应方，出厂价是行业基准。"
+    },
+    {
+      "name": "河南神马尼龙",
+      "location": "河南平顶山",
+      "products": [
+        "己二酸",
+        "尼龙66盐"
+      ],
+      "capacity": "己二酸与尼龙一体化",
+      "status": "自用为主，外销量有限。",
+      "note": "华中己二酸主力，与丰喜化工在尼龙链客户上竞争。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

@@ -690,15 +690,22 @@ def fetch_url(url, timeout=12, retries=1, headers=None):
 
 def parse_vane_price(html):
     """Extract benchmark price from vane page"""
+# 优先要求紧跟“元”，避免把“1,4-丁二醇基准价”里的 1 误判成价格
     m = re.search(
-        r"\u57fa\u51c6\u4ef7[\u4e3a\uff1a:\s]*(\d+\.?\d*)\s*\u5143?\s*/?\s*\u5428?",
+        r"\u57fa\u51c6\u4ef7[\u4e3a\uff1a:\s]*([\d,]+\.?\d*)\s*\u5143",
         html,
     )
     if m:
-        return float(m.group(1))
-    m = re.search(r"\u53c2\u8003\u4ef7[\u4e3a\uff1a:\s]*(\d+\.?\d*)", html)
+        return float(m.group(1).replace(",", ""))
+    m = re.search(r"\u53c2\u8003\u4ef7[\u4e3a\uff1a:\s]*([\d,]+\.?\d*)\s*\u5143", html)
     if m:
-        return float(m.group(1))
+        return float(m.group(1).replace(",", ""))
+    # 兜底：无“元”字样时取数字，但低于 100 的视为误匹配
+    m = re.search(r"\u57fa\u51c6\u4ef7[\u4e3a\uff1a:\s]*([\d,]+\.?\d*)", html)
+    if m:
+        v = float(m.group(1).replace(",", ""))
+        if v >= 100:
+            return v
     return None
 
 
@@ -1913,8 +1920,134 @@ UNIT_CONFIGS = {
             {"name": "山东瑞星集团", "location": "山东泰安", "products": ["尿素", "复合肥", "三聚氰胺"], "capacity": "尿素与复合肥配套", "status": "复合肥装置消化部分尿素，外销随季节变化。", "note": "鲁中同业，与齐鲁一化在省内农资渠道直接竞争。"},
             {"name": "河南心连心化学工业", "location": "河南新乡", "products": ["尿素", "甲醇", "二甲醚"], "capacity": "尿素产能行业前列", "status": "成本控制行业标杆，外销半径覆盖鲁西南。", "note": "外埠主力，其出厂价决定齐鲁一化的跟价节奏。"},
             {"name": "江苏华昌化工", "location": "江苏张家港", "products": ["尿素", "复合肥", "烧碱"], "capacity": "化肥与氯碱联产", "status": "装置稳定，主供苏南与沿江农资市场。", "note": "华东同业，港口下水价与山东出厂价的价差是其竞争力来源。"}],
-        "data_file": "data-qlyh.json",
+"data_file": "data-qlyh.json",
         "history_file": "price_history_qlyh.json",
+    },
+    "ys": {
+        "meta": {
+            "焦炭": {"formula": "Coke", "unit": "元/吨", "tag": "product"},
+            "炼焦煤": {"formula": "Coking Coal", "unit": "元/吨", "tag": "raw"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+            "煤焦油": {"formula": "Coal Tar", "unit": "元/吨", "tag": "mid"},
+            "硫酸铵": {"formula": "(NH4)2SO4", "unit": "元/吨", "tag": "mid"},
+        },
+        "products": ["焦炭"],
+        "raw": ["炼焦煤", "动力煤"],
+        "mid": ["煤焦油", "硫酸铵"],
+        "vane": {
+            "焦炭": {"url": "https://www.100ppi.com/vane/detail-346.html", "vid": 346},
+            "炼焦煤": {"url": "https://www.100ppi.com/vane/detail-1121.html", "vid": 1121},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+            "煤焦油": {"url": "https://www.100ppi.com/vane/detail-1154.html", "vid": 1154},
+            "硫酸铵": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "山西阳光焦化", "location": "山西河津", "products": ["焦炭", "煤焦油", "硫酸铵"], "capacity": "焦炭产能 500 万吨/年级", "status": "捣固焦炉为主，化产回收配套完整。", "note": "山西焦炭主要供应方，出厂价是区域比价基准。"},
+            {"name": "山西美锦能源", "location": "山西清徐", "products": ["焦炭", "煤焦油", "焦炉煤气"], "capacity": "多座焦炉", "status": "焦化与氢能并行，负荷随焦炭利润调整。", "note": "同省同业，焦炭外销半径与羿神重叠。"},
+            {"name": "河北旭阳化工", "location": "河北邢台", "products": ["焦炭", "煤焦油", "硫酸铵"], "capacity": "焦化一体化园区", "status": "化产深加工配套，外销以华北钢厂为主。", "note": "华北钢厂焦炭主要供应方，与山西货源竞争。"}
+        ],
+        "data_file": "data-ys.json",
+        "history_file": "price_history_ys.json",
+    },
+    "mjjx": {
+        "meta": {
+            "合成氨": {"formula": "NH3", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["合成氨"],
+        "raw": ["动力煤"],
+        "mid": [],
+        "vane": {
+            "合成氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965, "proxy_for": "液氨"},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "山西焦化（合成氨）", "location": "山西洪洞", "products": ["合成氨", "焦炭", "甲醇"], "capacity": "焦炉气制合成氨", "status": "焦炉气自用为主，合成氨外销随焦炉负荷波动。", "note": "同路线企业，焦炉气制氨成本是主要比较口径。"},
+            {"name": "河北正元化工", "location": "河北石家庄", "products": ["合成氨", "尿素"], "capacity": "煤制合成氨大装置", "status": "成本控制较好，外销覆盖冀中南。", "note": "华北合成氨主要供应方，价格影响本地液氨。"},
+            {"name": "潞安焦化", "location": "山西长治", "products": ["焦炭", "焦炉煤气"], "capacity": "焦化与化产回收", "status": "同集团焦炉气潜在供应方。", "note": "同集团内部单位，焦炉气互供关系紧密。"}
+        ],
+        "data_file": "data-mjjx.json",
+        "history_file": "price_history_mjjx.json",
+    },
+    "mjhy": {
+        "meta": {
+            "合成氨": {"formula": "NH3", "unit": "元/吨", "tag": "product"},
+            "尿素": {"formula": "CH4N2O", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["合成氨", "尿素"],
+        "raw": ["动力煤"],
+        "mid": [],
+        "vane": {
+            "合成氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965, "proxy_for": "液氨"},
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "正元氢能", "location": "河北石家庄", "products": ["合成氨", "尿素"], "capacity": "合成氨 60 / 尿素 80 万吨", "status": "煤头大装置稳定运行。", "note": "同集团兄弟单位，尿素外销区域相邻。"},
+            {"name": "丰喜泉稷", "location": "山西运城", "products": ["合成氨", "尿素"], "capacity": "合成氨 30 / 尿素 52 万吨", "status": "焦炉煤气制氨联产尿素。", "note": "同集团内部单位，尿素定价口径需统一。"},
+            {"name": "天脊集团", "location": "山西长治", "products": ["合成氨", "硝酸磷肥", "硝铵"], "capacity": "合成氨 45 / 硝酸 108 万吨", "status": "硝基肥为主，合成氨自用为主。", "note": "同集团内部单位，合成氨互供与外销协调。"}
+        ],
+        "data_file": "data-mjhy.json",
+        "history_file": "price_history_mjhy.json",
+    },
+    "fxhg": {
+        "meta": {
+            "环己酮": {"formula": "C6H10O", "unit": "元/吨", "tag": "product"},
+            "己二酸": {"formula": "C6H10O4", "unit": "元/吨", "tag": "product"},
+            "硝酸": {"formula": "HNO3", "unit": "元/吨", "tag": "product"},
+            "纯苯": {"formula": "C6H6", "unit": "元/吨", "tag": "raw"},
+            "液氨": {"formula": "NH3(l)", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["环己酮", "己二酸", "硝酸"],
+        "raw": ["纯苯", "液氨"],
+        "mid": [],
+        "vane": {
+            "环己酮": {"url": "https://www.100ppi.com/vane/detail-742.html", "vid": 742},
+            "己二酸": {"url": "https://www.100ppi.com/vane/detail-837.html", "vid": 837},
+            "硝酸": {"url": "https://www.100ppi.com/vane/detail-723.html", "vid": 723},
+            "纯苯": {"url": "https://www.100ppi.com/vane/detail-120.html", "vid": 120},
+            "液氨": {"url": "https://www.100ppi.com/vane/detail-965.html", "vid": 965},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "太化新材料", "location": "山西太原", "products": ["己内酰胺", "己二酸", "双氧水"], "capacity": "己二酸 14 万吨", "status": "己二酸与己内酰胺一体化运行。", "note": "同集团内部单位，己二酸外销口径需协调。"},
+            {"name": "山东海力化工", "location": "山东淄博", "products": ["己二酸", "环己酮"], "capacity": "己二酸主力产能", "status": "环己烷氧化路线，负荷随尼龙需求调整。", "note": "国内己二酸主要供应方，出厂价是行业基准。"},
+            {"name": "河南神马尼龙", "location": "河南平顶山", "products": ["己二酸", "尼龙66盐"], "capacity": "己二酸与尼龙一体化", "status": "自用为主，外销量有限。", "note": "华中己二酸主力，与丰喜化工在尼龙链客户上竞争。"}
+        ],
+        "data_file": "data-fxhg.json",
+        "history_file": "price_history_fxhg.json",
+    },
+    "xjgt": {
+        "meta": {
+            "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "product"},
+            "1,4-丁二醇": {"formula": "C4H10O2", "unit": "元/吨", "tag": "product"},
+            "动力煤": {"formula": "Coal", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": ["甲醇", "1,4-丁二醇"],
+        "raw": ["动力煤"],
+        "mid": [],
+        "vane": {
+            "甲醇": {"url": "https://www.100ppi.com/vane/detail-817.html", "vid": 817},
+            "1,4-丁二醇": {"url": "https://www.100ppi.com/vane/detail-788.html", "vid": 788},
+            "动力煤": {"url": "https://www.100ppi.com/vane/detail-369.html", "vid": 369},
+        },
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "新疆美克化工", "location": "新疆库尔勒", "products": ["BDO", "PTMEG"], "capacity": "BDO 主力产能", "status": "电石-BDO-PTMEG 一体化运行。", "note": "西北 BDO 主力，价格是国泰新华的直接对标。"},
+            {"name": "新疆天业（集团）", "location": "新疆石河子", "products": ["电石", "PVC", "BDO"], "capacity": "电石与氯碱一体化", "status": "电石自用与外销并行。", "note": "同区域电石主要供应方，成本优势明显。"},
+            {"name": "中泰化学", "location": "新疆乌鲁木齐", "products": ["电石", "PVC", "烧碱"], "capacity": "电石与氯碱大基地", "status": "一体化装置长周期运行。", "note": "西北氯碱龙头，电石与烧碱价格影响区域比价。"}
+        ],
+        "data_file": "data-xjgt.json",
+        "history_file": "price_history_xjgt.json",
     },
 }
 

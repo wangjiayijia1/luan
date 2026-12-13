@@ -1,0 +1,85 @@
+{
+  "lastUpdate": "2026-12-14 01:26:00",
+  "products": [
+    {
+      "name": "合成氨",
+      "formula": "NH3",
+      "price": 2656.67,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 1.39,
+      "trend": "up",
+      "tag": "product"
+    },
+    {
+      "name": "尿素",
+      "formula": "CH4N2O",
+      "price": 1752.5,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.29,
+      "trend": "up",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.39,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "正元氢能",
+      "location": "河北石家庄",
+      "products": [
+        "合成氨",
+        "尿素"
+      ],
+      "capacity": "合成氨 60 / 尿素 80 万吨",
+      "status": "煤头大装置稳定运行。",
+      "note": "同集团兄弟单位，尿素外销区域相邻。"
+    },
+    {
+      "name": "丰喜泉稷",
+      "location": "山西运城",
+      "products": [
+        "合成氨",
+        "尿素"
+      ],
+      "capacity": "合成氨 30 / 尿素 52 万吨",
+      "status": "焦炉煤气制氨联产尿素。",
+      "note": "同集团内部单位，尿素定价口径需统一。"
+    },
+    {
+      "name": "天脊集团",
+      "location": "山西长治",
+      "products": [
+        "合成氨",
+        "硝酸磷肥",
+        "硝铵"
+      ],
+      "capacity": "合成氨 45 / 硝酸 108 万吨",
+      "status": "硝基肥为主，合成氨自用为主。",
+      "note": "同集团内部单位，合成氨互供与外销协调。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

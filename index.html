@@ -214,6 +214,71 @@ header{position:relative}
   .menu-btn{padding:8px 12px}
   .same-grid{grid-template-columns:1fr}
 }
+
+/* ==================== Canva 卡片级视觉层（r67 · flat-canvas-product） ==================== */
+:root{--ease-canva:cubic-bezier(.22,.61,.36,1)}
+.unit-card{
+  border-radius:24px;border:none;
+  background:linear-gradient(165deg,rgba(255,255,255,.97),rgba(250,252,255,.94));
+  box-shadow:0 18px 44px -22px rgba(0,0,0,.45),0 1px 0 rgba(255,255,255,.6) inset;
+}
+.unit-card:hover{transform:translateY(-6px);box-shadow:0 30px 64px -26px rgba(0,0,0,.55)}
+.unit-card::before{width:5px;border-radius:0 6px 6px 0}
+.unit-name{font-size:19px;letter-spacing:0}
+.unit-tag{border-radius:10px;background:rgba(52,87,166,.07);color:#43536d}
+.unit-arrow{background:rgba(52,87,166,.08);color:#3457a6}
+.menu-btn{
+  border-radius:999px;background:linear-gradient(135deg,#ffffff,#eef3ff);
+  color:#22355c;border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 12px 26px -16px rgba(0,0,0,.6);
+}
+.same-card{border-radius:22px;border:none;box-shadow:0 18px 44px -24px rgba(0,0,0,.45)}
+.same-card:hover{transform:translateY(-5px);box-shadow:0 26px 56px -26px rgba(0,0,0,.55)}
+.own-chip{border-radius:12px}
+.drawer{
+  background:linear-gradient(180deg,#ffffff,#f7f9ff);
+  border-left:1px solid rgba(20,28,46,.08);
+  box-shadow:-24px 0 60px rgba(10,16,30,.35);
+}
+.drawer-title{color:#141c2e}
+.dtab{background:#fff;border-color:#e7ebf3;color:#5b6880}
+.dtab:hover{color:#141c2e;border-color:#c3d2ef}
+.dtab.active{background:linear-gradient(135deg,#3457a6,#4c74c9);border-color:transparent;color:#fff}
+.drawer-close{background:rgba(20,28,46,.06);color:#141c2e}
+.drawer-close:hover{background:#3457a6;color:#fff}
+.drawer-search input{background:#f4f7fd;border-color:#e7ebf3;color:#141c2e}
+.drawer-search input::placeholder{color:#94a0b4}
+.dgroup-title{color:#9a8756}
+.dunit:hover{background:rgba(52,87,166,.06)}
+.dunit-name{color:#141c2e}
+.dunit-sub{color:#7b8798}
+.dunit-cap{color:#3457a6}
+.dsame{border-color:#e7ebf3}
+.dsame-head{background:#f6f9ff}
+.dsame-head:hover{background:#eef3ff}
+.dsame-name{color:#141c2e}
+.dsame-meta{color:#3457a6}
+.dsame-row{color:#4a5570}
+.dsame-row:hover{background:rgba(52,87,166,.06);color:#141c2e}
+.same-row-name{color:#43536d}
+.page-footer{border-top-color:rgba(255,255,255,.14)}
+/* 单位卡逐张入场 */
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.unit-grid > .unit-card{animation:cardIn .62s var(--ease-canva) both}
+.unit-grid > .unit-card:nth-child(1){animation-delay:.02s}
+.unit-grid > .unit-card:nth-child(2){animation-delay:.06s}
+.unit-grid > .unit-card:nth-child(3){animation-delay:.10s}
+.unit-grid > .unit-card:nth-child(4){animation-delay:.14s}
+.unit-grid > .unit-card:nth-child(5){animation-delay:.18s}
+.unit-grid > .unit-card:nth-child(6){animation-delay:.22s}
+.unit-grid > .unit-card:nth-child(7){animation-delay:.26s}
+.unit-grid > .unit-card:nth-child(8){animation-delay:.30s}
+.unit-grid > .unit-card:nth-child(9){animation-delay:.34s}
+.unit-grid > .unit-card:nth-child(n+10){animation-delay:.38s}
+@media (prefers-reduced-motion:reduce){
+  .unit-grid > .unit-card{animation:none}
+  .unit-card:hover,.same-card:hover{transform:none}
+}
 </style>
 </head>
 <body>

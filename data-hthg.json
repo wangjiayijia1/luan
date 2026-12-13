@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13 12:09:13",
+  "lastUpdate": "2026-12-11 22:31:30",
   "products": [
     {
       "name": "烧碱",
@@ -17,8 +17,8 @@
       "formula": "(C2H3Cl)n",
       "price": 5009.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -27.2,
+      "changePct": -0.54,
       "weekPct": 1.18,
       "trend": "up",
       "tag": "product"
@@ -28,8 +28,8 @@
       "formula": "H2O2",
       "price": 716.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 6.6,
+      "changePct": 0.93,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "product"
@@ -41,8 +41,8 @@
       "formula": "CH4O",
       "price": 3718.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -24.33,
+      "changePct": -0.65,
       "weekPct": 1.19,
       "trend": "up",
       "tag": "raw"
@@ -52,8 +52,8 @@
       "formula": "Coal",
       "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 1.95,
+      "changePct": 0.19,
       "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
@@ -335,6 +335,17 @@
       "url": "https://www.100ppi.com/news/detail-20261123-6532854.html",
       "commodity": "双氧水",
       "sourceTag": "装置动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-20",
+      "time": "15:17",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：11月20日山东金诚石化双氧水价格下跌",
+      "url": "https://www.100ppi.com/news/detail-20261120-6523695.html",
+      "commodity": "双氧水",
+      "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     }

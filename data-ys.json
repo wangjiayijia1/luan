@@ -1,0 +1,110 @@
+{
+  "lastUpdate": "2026-12-14 01:27:38",
+  "products": [
+    {
+      "name": "焦炭",
+      "formula": "Coke",
+      "price": 2070.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [
+    {
+      "name": "炼焦煤",
+      "formula": "Coking Coal",
+      "price": 2071.25,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 1.22,
+      "trend": "up",
+      "tag": "raw"
+    },
+    {
+      "name": "动力煤",
+      "formula": "Coal",
+      "price": 1026.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.39,
+      "trend": "up",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [
+    {
+      "name": "煤焦油",
+      "formula": "Coal Tar",
+      "price": 5490.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.44,
+      "trend": "down",
+      "tag": "mid"
+    },
+    {
+      "name": "硫酸铵",
+      "formula": "(NH4)2SO4",
+      "price": 1176.67,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -1.12,
+      "trend": "down",
+      "tag": "mid"
+    }
+  ],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "山西阳光焦化",
+      "location": "山西河津",
+      "products": [
+        "焦炭",
+        "煤焦油",
+        "硫酸铵"
+      ],
+      "capacity": "焦炭产能 500 万吨/年级",
+      "status": "捣固焦炉为主，化产回收配套完整。",
+      "note": "山西焦炭主要供应方，出厂价是区域比价基准。"
+    },
+    {
+      "name": "山西美锦能源",
+      "location": "山西清徐",
+      "products": [
+        "焦炭",
+        "煤焦油",
+        "焦炉煤气"
+      ],
+      "capacity": "多座焦炉",
+      "status": "焦化与氢能并行，负荷随焦炭利润调整。",
+      "note": "同省同业，焦炭外销半径与羿神重叠。"
+    },
+    {
+      "name": "河北旭阳化工",
+      "location": "河北邢台",
+      "products": [
+        "焦炭",
+        "煤焦油",
+        "硫酸铵"
+      ],
+      "capacity": "焦化一体化园区",
+      "status": "化产深加工配套，外销以华北钢厂为主。",
+      "note": "华北钢厂焦炭主要供应方，与山西货源竞争。"
+    }
+  ],
+  "news": [],
+  "aiAnalysis": null
+}

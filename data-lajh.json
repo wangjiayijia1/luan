@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13 12:04:31",
+  "lastUpdate": "2026-12-11 22:30:28",
   "products": [
     {
       "name": "焦炭",
@@ -32,8 +32,8 @@
       "formula": "Coal tar",
       "price": 5490.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -2.75,
+      "changePct": -0.05,
       "weekPct": 0.15,
       "trend": "up",
       "tag": "mid"
@@ -54,8 +54,8 @@
       "formula": "S",
       "price": 4751.75,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -392.51,
+      "changePct": -7.63,
       "weekPct": -0.34,
       "trend": "down",
       "tag": "mid"
@@ -65,8 +65,8 @@
       "formula": "CH4O",
       "price": 3718.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -24.33,
+      "changePct": -0.65,
       "weekPct": 1.19,
       "trend": "up",
       "tag": "mid"
@@ -603,6 +603,17 @@
       "url": "https://www.100ppi.com/news/detail-20261125-6543730.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-24",
+      "time": "15:18",
+      "category": "行业快讯",
+      "title": "生意社：11月24日山东鲁西化工硫酸铵价格平稳",
+      "url": "https://www.100ppi.com/news/detail-20261124-6538601.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
     }

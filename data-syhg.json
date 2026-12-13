@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-13 12:01:40",
+  "lastUpdate": "2026-12-11 22:29:55",
   "products": [
     {
       "name": "乙二醇",
       "formula": "C2H6O2",
       "price": 6283.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -127.58,
+      "changePct": -1.99,
       "weekPct": -0.46,
       "trend": "down",
       "tag": "product"
@@ -19,8 +19,8 @@
       "formula": "CH4O",
       "price": 3718.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -24.33,
+      "changePct": -0.65,
       "weekPct": 1.19,
       "trend": "up",
       "tag": "raw"
@@ -30,8 +30,8 @@
       "formula": "NH3(l)",
       "price": 2656.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 23.17,
+      "changePct": 0.88,
       "weekPct": -4.24,
       "trend": "down",
       "tag": "raw"
@@ -63,8 +63,8 @@
       "formula": "Coal",
       "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 1.95,
+      "changePct": 0.19,
       "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
@@ -87,8 +87,8 @@
       "formula": "S",
       "price": 4751.75,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -392.51,
+      "changePct": -7.63,
       "weekPct": -0.34,
       "trend": "down",
       "tag": "mid"
@@ -801,17 +801,6 @@
     },
     {
       "date": "2026-12-03",
-      "time": "15:07",
-      "category": "行业快讯",
-      "title": "生意社：12月3日山东地区甲醇企业出厂报价持稳",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583935.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
       "time": "14:47",
       "category": "行业快讯",
       "title": "PriceSeek提醒：中科炼化下调二甘醇报价 装置满负荷运行",
@@ -838,6 +827,17 @@
       "category": "行业快讯",
       "title": "PriceSeek提醒：山东联盟甲醇报价上调 装置运行正常",
       "url": "https://www.100ppi.com/news/detail-20261203-6583889.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-02",
+      "time": "15:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：兖矿甲醇竞拍溢价成交 装置运行平稳",
+      "url": "https://www.100ppi.com/news/detail-20261202-6577544.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": true,

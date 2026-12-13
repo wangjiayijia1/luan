@@ -727,8 +727,9 @@ a.news-item-title:hover{color:var(--c-primary)}
 /* 按钮悬停：缓出 0.3s */
 .tab-btn,.ps-btn,.range-btn,.news-board-toggle,.news-filter-btn,.update-btn,.cost-reset,.dd-item,.modal-close,.delay-banner-close{transition:background-color .3s ease-out,color .3s ease-out,border-color .3s ease-out,box-shadow .3s ease-out,transform .3s ease-out,opacity .3s ease-out}
 /* 滚动入场：内容整体交错 + 卡片滚到才播 */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .55s var(--ease-out),transform .55s var(--ease-out)}
-.rv.in{opacity:1;transform:translateY(0)}
+@keyframes riseIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.rv{animation:riseIn .58s var(--ease-out) both}
+.rv.in{opacity:1;transform:none}
 /* 入场结束后悬停仍能上浮（放在 .rv.in 之后，避免被其 transform 覆盖） */
 .price-card:hover{transform:translateY(-3px)}
 .ov-card:hover{transform:translateY(-2px)}
@@ -743,6 +744,78 @@ a.news-item-title:hover{color:var(--c-primary)}
 .cap-chip{font-size:12px;padding:5px 12px;border-radius:14px;background:rgba(26,60,110,.07);color:#43536d;border:1px solid rgba(26,60,110,.12)}
 .price-card.cap-only{cursor:default}
 .price-card.cap-only:hover{transform:none}
+
+/* ==================== Canva 浅色画布主题层（r67 · flat-canvas-product） ==================== */
+:root{
+  --c-bg:#f5f7fb; --c-panel:#ffffff; --c-panel2:#f3f5fa;
+  --c-border:#e7ebf3; --c-text:#141c2e; --c-text-sec:#5b6880; --c-text-dim:#94a0b4;
+  --c-primary:#3457a6; --c-primary2:#4c74c9; --c-gold:#c8a24a;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(20,28,46,.04),0 10px 24px -14px rgba(20,28,46,.18);
+  --shadow-lg:0 2px 6px rgba(20,28,46,.06),0 24px 48px -20px rgba(20,28,46,.28);
+  --ease-canva:cubic-bezier(.22,.61,.36,1);
+}
+body{
+  background:
+    radial-gradient(52% 42% at 6% -4%, #e8efff 0%, rgba(232,239,255,0) 62%),
+    radial-gradient(46% 38% at 100% 2%, #fff3e2 0%, rgba(255,243,226,0) 58%),
+    radial-gradient(40% 36% at 50% 110%, #eaf3ee 0%, rgba(234,243,238,0) 60%),
+    var(--c-bg);
+  background-attachment:fixed;
+}
+.topbar{
+  background:linear-gradient(135deg,#182642 0%,#22355c 55%,#2c4173 100%);
+  box-shadow:0 10px 30px -18px rgba(12,20,36,.65);
+  position:sticky;
+}
+.topbar::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(200,162,74,.55),transparent)}
+.container{padding:26px 22px 40px}
+.tab-bar{
+  background:rgba(255,255,255,.86);border:1px solid var(--c-border);
+  border-radius:999px;padding:6px;box-shadow:var(--shadow);backdrop-filter:blur(10px);
+}
+.tab-btn{border-radius:999px;padding:9px 20px;color:var(--c-text-sec)}
+.tab-btn:hover{background:rgba(52,87,166,.07);color:var(--c-primary)}
+.tab-btn.active{background:linear-gradient(135deg,#3457a6,#4c74c9);color:#fff;box-shadow:0 8px 18px -10px rgba(52,87,166,.9)}
+.ov-card{
+  border:none;border-radius:20px;padding:18px 20px;
+  background:linear-gradient(160deg,#ffffff 0%,#fbfcff 100%);
+  box-shadow:var(--shadow);
+}
+.ov-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.ov-label{font-size:11px;letter-spacing:1.5px;color:#8b97ac;font-weight:600}
+.ov-value{font-size:26px;font-weight:800;letter-spacing:-.5px}
+.price-section{
+  background:rgba(255,255,255,.72);border:1px solid var(--c-border);
+  border-radius:24px;padding:20px 20px 22px;box-shadow:var(--shadow);
+  backdrop-filter:blur(6px);margin-bottom:18px;
+}
+.section-head{margin-bottom:16px}
+.sh-title{font-size:17px;font-weight:800;letter-spacing:.2px}
+.sh-bar{width:4px;height:18px;border-radius:2px;background:linear-gradient(180deg,#3457a6,#c8a24a)}
+.price-grid{gap:14px}
+.price-card{
+  border:none;border-radius:18px;padding:16px 18px;
+  background:linear-gradient(165deg,#ffffff,#fbfcff);
+  box-shadow:var(--shadow);
+}
+.price-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.price-card::before{width:4px;border-radius:0 4px 4px 0}
+.pc-price{font-size:26px;font-weight:800;letter-spacing:-.6px}
+.pc-name{font-size:14.5px}
+.range-btn,.ps-btn,.news-board-toggle,.news-filter-btn{border-radius:999px;border-color:var(--c-border);background:#fff}
+.range-btn:hover,.ps-btn:hover,.news-filter-btn:hover,.news-board-toggle:hover{border-color:#b9cbf0;background:#f6f9ff;color:var(--c-primary)}
+.range-btn.active,.news-filter-btn.active{background:linear-gradient(135deg,#3457a6,#4c74c9);color:#fff;border-color:transparent}
+.update-btn{border-radius:999px;background:linear-gradient(135deg,#3457a6,#4c74c9);color:#fff;border:none;box-shadow:0 8px 18px -10px rgba(52,87,166,.9)}
+.peer-card{border:none;border-radius:20px;background:#fff;box-shadow:var(--shadow)}
+.peer-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.modal{border-radius:26px;box-shadow:0 30px 80px -30px rgba(12,20,36,.5)}
+.modal-chart-wrap{border-radius:16px;background:#fbfcff}
+.skeleton{background:linear-gradient(90deg,#f0f3f9 25%,#f8fafd 50%,#f0f3f9 75%)}
+.cap-note{border-radius:16px;background:#fff7e8;border-color:#ffe3ae}
+@media (prefers-reduced-motion:reduce){
+  .ov-card:hover,.price-card:hover,.peer-card:hover{transform:none}
+}
 </style>
 </head>
 <body>
@@ -2223,7 +2296,7 @@ function initReveal(){
         if(en.isIntersecting){
           en.target.classList.add('in');
           revealIO.unobserve(en.target);
-          setTimeout(function(){ if(en.target) en.target.style.transitionDelay=''; },1000);
+          setTimeout(function(){ if(en.target) en.target.style.animationDelay=''; },1000);
         }
       });
     },{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
@@ -2231,12 +2304,12 @@ function initReveal(){
   var add=function(el,delay){
     if(!el||el.classList.contains('rv')) return;
     el.classList.add('rv');
-    if(delay) el.style.transitionDelay=delay+'ms';
+    if(delay) el.style.animationDelay=delay+'ms';
     revealIO.observe(el);
   };
   // 区块整体交错出现
-  Array.prototype.forEach.call(document.querySelectorAll('.tab-bar,.overview-bar,.price-section,.news-board'),function(el,i){
-    add(el,Math.min(i*65,390));
+  Array.prototype.forEach.call(document.querySelectorAll('.tab-bar,.overview-bar,.news-board'),function(el,i){
+    add(el,Math.min(i*65,260));
   });
   // 卡片：滚到视口才播入场，同组内按列交错
   Array.prototype.forEach.call(document.querySelectorAll('.price-grid,.peer-grid'),function(grid){
@@ -2249,6 +2322,20 @@ function initReveal(){
   Array.prototype.forEach.call(document.querySelectorAll('#newsList .news-item'),function(n,i){
     add(n,60+Math.min((i%6)*45,225));
   });
+  // 兜底：IntersectionObserver 未回调时，至少把当前视口内的内容显示出来
+  clearTimeout(window._rvFallback);
+  window._rvFallback=setTimeout(function(){
+    var vh=window.innerHeight||800;
+    Array.prototype.forEach.call(document.querySelectorAll('.rv:not(.in)'),function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top<vh&&r.bottom>0) el.classList.add('in');
+    });
+  },600);
+  // 最终保底：任何情况下 1.2s 后内容都可见（滚动入场只是提前 0.5s 播放）
+  clearTimeout(window._rvFallback2);
+  window._rvFallback2=setTimeout(function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.rv:not(.in)'),function(el){ el.classList.add('in'); });
+  },1200);
 }
 
 // ==================== SKELETON LOADING ====================

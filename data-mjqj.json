@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-13 12:02:48",
+  "lastUpdate": "2026-12-11 22:29:42",
   "products": [
     {
       "name": "石脑油",
       "formula": "Naphtha",
       "price": 7887.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 25.16,
+      "changePct": 0.32,
       "weekPct": 2.57,
       "trend": "up",
       "tag": "product"
@@ -17,8 +17,8 @@
       "formula": "0# Diesel",
       "price": 7902.71,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -101.66,
+      "changePct": -1.27,
       "weekPct": 1.61,
       "trend": "up",
       "tag": "product"
@@ -28,8 +28,8 @@
       "formula": "LPG",
       "price": 6325.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 25.2,
+      "changePct": 0.4,
       "weekPct": 7.26,
       "trend": "up",
       "tag": "product"
@@ -41,8 +41,8 @@
       "formula": "Coal",
       "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 1.95,
+      "changePct": 0.19,
       "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
@@ -54,8 +54,8 @@
       "formula": "S",
       "price": 4751.75,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -392.51,
+      "changePct": -7.63,
       "weekPct": -0.34,
       "trend": "down",
       "tag": "mid"
@@ -603,6 +603,17 @@
       "url": "https://www.100ppi.com/news/detail-20261125-6543730.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-24",
+      "time": "15:18",
+      "category": "行业快讯",
+      "title": "生意社：11月24日山东鲁西化工硫酸铵价格平稳",
+      "url": "https://www.100ppi.com/news/detail-20261124-6538601.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
     }
