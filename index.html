@@ -129,6 +129,83 @@ body{min-height:100vh;display:flex;flex-direction:column}
   .bg-layer:first-child{opacity:1}
   .unit-card{transition:none}
 }
+
+/* ==================== 右上角菜单 + 抽屉（r60） ==================== */
+header{position:relative}
+.menu-btn{
+  position:absolute;right:0;top:50%;transform:translateY(-50%);
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 16px;border-radius:22px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.10);color:#fff;font-size:13px;font-family:inherit;
+  cursor:pointer;transition:all .3s ease-out;backdrop-filter:blur(6px);
+}
+.menu-btn:hover{background:rgba(255,255,255,.20);border-color:rgba(255,255,255,.5);transform:translateY(-50%) scale(1.03)}
+.menu-ico{font-size:15px;line-height:1}
+.drawer-mask{position:fixed;inset:0;background:rgba(4,10,20,.55);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s;z-index:200;backdrop-filter:blur(2px)}
+.drawer-mask.open{opacity:1;visibility:visible}
+.drawer{
+  position:fixed;top:0;right:0;bottom:0;width:390px;max-width:93vw;z-index:201;
+  background:linear-gradient(180deg,#0f2138 0%,#0b1a2e 100%);
+  border-left:1px solid rgba(255,255,255,.10);
+  box-shadow:-24px 0 60px rgba(0,0,0,.5);
+  transform:translateX(102%);transition:transform .34s cubic-bezier(.22,.61,.36,1);
+  display:flex;flex-direction:column;
+}
+.drawer.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 12px}
+.drawer-title{font-size:16px;font-weight:800;color:#fff;letter-spacing:1px}
+.drawer-close{width:32px;height:32px;border-radius:8px;border:none;background:rgba(255,255,255,.1);color:#fff;font-size:18px;cursor:pointer;transition:all .3s ease-out}
+.drawer-close:hover{background:rgba(196,30,58,.9)}
+.drawer-tabs{display:flex;gap:8px;padding:0 20px 12px;border-bottom:1px solid rgba(255,255,255,.08)}
+.dtab{flex:1;padding:9px 0;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:transparent;color:rgba(255,255,255,.7);font-size:13px;font-family:inherit;cursor:pointer;transition:all .3s ease-out}
+.dtab:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+.dtab.active{background:rgba(196,160,53,.22);border-color:rgba(196,160,53,.6);color:#f4d98b;font-weight:700}
+.drawer-search{padding:12px 20px 8px}
+.drawer-search input{width:100%;padding:9px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;font-size:13px;font-family:inherit;outline:none;transition:border-color .3s ease-out}
+.drawer-search input:focus{border-color:rgba(196,160,53,.7)}
+.drawer-search input::placeholder{color:rgba(255,255,255,.42)}
+.drawer-body{flex:1;overflow-y:auto;padding:6px 16px 24px}
+.dpanel{display:none}
+.dpanel.active{display:block}
+.dgroup{margin-top:14px}
+.dgroup-title{font-size:11px;letter-spacing:2px;color:rgba(196,160,53,.9);margin:0 4px 8px}
+.dunit{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;cursor:pointer;transition:background .3s ease-out,transform .3s ease-out}
+.dunit:hover{background:rgba(255,255,255,.08);transform:translateX(3px)}
+.dunit-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.dunit-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.dunit-name{font-size:13.5px;color:#fff;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dunit-sub{font-size:11px;color:rgba(255,255,255,.5);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dunit-cap{font-size:11.5px;color:#f4d98b;flex-shrink:0}
+.dsame{margin-top:10px;border:1px solid rgba(255,255,255,.10);border-radius:10px;overflow:hidden}
+.dsame-head{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;background:rgba(255,255,255,.05);cursor:pointer;transition:background .3s ease-out}
+.dsame-head:hover{background:rgba(255,255,255,.1)}
+.dsame-name{font-size:13.5px;font-weight:700;color:#fff}
+.dsame-meta{font-size:11.5px;color:#f4d98b}
+.dsame-body{display:none;padding:4px 6px 8px}
+.dsame.open .dsame-body{display:block}
+.dsame-row{display:flex;justify-content:space-between;gap:10px;padding:7px 8px;border-radius:6px;font-size:12px;color:rgba(255,255,255,.78);cursor:pointer;transition:background .3s ease-out}
+.dsame-row:hover{background:rgba(255,255,255,.08);color:#fff}
+
+/* ==================== 首页底部：集团内部同产品（r59） ==================== */
+.same-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-bottom:8px}
+.same-card{background:rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.5);border-radius:10px;padding:16px 18px;box-shadow:0 12px 32px rgba(0,0,0,.26);color:#16233a;transition:transform .3s ease-out,box-shadow .3s ease-out}
+.same-card:hover{transform:translateY(-3px);box-shadow:0 20px 46px rgba(0,0,0,.34)}
+.same-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.same-name{font-size:16px;font-weight:800}
+.same-total{font-size:12px;color:#6b7a90;text-align:right}
+.same-total b{color:#a34a2a;font-size:15px}
+.same-bars{margin-top:12px;display:flex;flex-direction:column;gap:7px}
+.same-row{display:flex;align-items:center;gap:8px;font-size:12px;cursor:pointer;border-radius:6px;padding:2px 4px;transition:background .3s ease-out}
+.same-row:hover{background:rgba(26,60,110,.06)}
+.same-row-name{width:96px;flex-shrink:0;color:#43536d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.same-bar{flex:1;height:6px;border-radius:3px;background:rgba(26,60,110,.10);overflow:hidden}
+.same-bar i{display:block;height:100%;border-radius:3px}
+.same-row-cap{width:70px;text-align:right;flex-shrink:0;color:#16233a;font-weight:600}
+@media(max-width:640px){
+  .menu-txt{display:none}
+  .menu-btn{padding:8px 12px}
+  .same-grid{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -141,7 +218,10 @@ body{min-height:100vh;display:flex;flex-direction:column}
 <div class="veil" aria-hidden="true"></div>
 
 <div class="wrap">
-  <header>
+<header>
+    <button class="menu-btn" id="menuBtn" aria-label="打开集团导航菜单" aria-expanded="false">
+      <span class="menu-ico">&#9776;</span><span class="menu-txt">菜单</span>
+    </button>
     <div class="brand">
       <div class="logo-box" role="img" aria-label="潞安化工集团"><span class="brand-logo"></span></div>
       <div>
@@ -156,14 +236,39 @@ body{min-height:100vh;display:flex;flex-direction:column}
     <div class="sec-title">选择单位</div>
     <div class="sec-meta" id="unitMeta">加载中</div>
   </div>
-  <div class="unit-grid" id="unitGrid"></div>
+<div class="unit-grid" id="unitGrid"></div>
+
+  <div class="sec-head">
+    <div class="sec-title">集团内部同产品</div>
+    <div class="sec-meta" id="sameMeta">加载中</div>
+  </div>
+  <div class="same-grid" id="sameGrid"></div>
 
   </div>
 
 <footer class="page-footer">
     数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
     价格仅供参考，不构成交易依据 · 每日自动更新
-  </footer>
+</footer>
+
+<div class="drawer-mask" id="drawerMask" aria-hidden="true"></div>
+<aside class="drawer" id="drawer" aria-label="集团导航抽屉" aria-hidden="true">
+  <div class="drawer-head">
+    <div class="drawer-title">集团导航</div>
+    <button class="drawer-close" id="drawerClose" aria-label="关闭菜单">&times;</button>
+  </div>
+  <div class="drawer-tabs">
+    <button class="dtab active" data-dtab="units">按公司</button>
+    <button class="dtab" data-dtab="same">同类产品</button>
+  </div>
+  <div class="drawer-search">
+    <input id="drawerSearch" type="search" placeholder="搜索公司或产品，如“合成氨”" autocomplete="off">
+  </div>
+  <div class="drawer-body">
+    <div class="dpanel active" id="dPanelUnits"></div>
+    <div class="dpanel" id="dPanelSame"></div>
+  </div>
+</aside>
 
 <script>
 /* 单位配置已内联，避免外部 js 缓存导致首页只显示旧单位 */
@@ -341,6 +446,13 @@ window.getCurrentUnit = function () {
   return window.UNITS[code] || window.UNITS.thxcl;
 };
 </script>
+<script src="assets/units-data.js?v=1"></script>
+<script>
+/* 合并《潞安化工-产能表》全量配置：新增单位 + 产品产能/工艺/原料辅料 */
+Object.keys(window.LUAN_UNITS || {}).forEach(function (k) {
+  window.UNITS[k] = Object.assign({}, window.UNITS[k] || {}, window.LUAN_UNITS[k]);
+});
+</script>
 <script>
 (function () {
   var grid = document.getElementById('unitGrid');
@@ -356,9 +468,11 @@ window.getCurrentUnit = function () {
 
   grid.innerHTML = codes.map(function (code) {
     var u = units[code];
-    var products = u.products || [];
-    var shown = products.slice(0, 6);
-    var rest = products.length - shown.length;
+var products = u.products || [];
+    var items = u.items || [];
+    var names = items.length ? items.map(function (x) { return x.n; }) : products;
+    var shown = names.slice(0, 6);
+    var rest = names.length - shown.length;
     var tags = shown.map(function (p) {
       return '<span class="unit-tag">' + p + '</span>';
     }).join('');
@@ -376,7 +490,7 @@ window.getCurrentUnit = function () {
              '</div>' +
              '<div class="unit-tags">' + tags + '</div>' +
              '<div class="unit-foot">' +
-               '<span>' + products.length + ' 个监测品种</span>' +
+               '<span>' + (products.length ? products.length + ' 个监测品种' : '产能已录 · 价格待接入') + '</span>' +
                '<span class="unit-enter">进入看板 &#8250;</span>' +
              '</div>' +
            '</article>';
@@ -393,6 +507,159 @@ window.getCurrentUnit = function () {
     if (e.key !== 'Enter' && e.key !== ' ') return;
     var card = e.target.closest('.unit-card');
     if (card) { e.preventDefault(); go(card.dataset.code); }
+  });
+})();
+</script>
+<script>
+/* ==================== 集团内部同产品 + 抽屉导航（r59 / r60） ==================== */
+(function () {
+  var units = window.UNITS || {};
+  var codes = Object.keys(units);
+
+  // 按产品聚合：产品名 -> [{code,short,cap,p,theme}]
+  var byProduct = {};
+  codes.forEach(function (c) {
+    var u = units[c] || {};
+    (u.items || []).forEach(function (it) {
+      var k = it.n;
+      (byProduct[k] = byProduct[k] || []).push({
+        code: c, short: u.short, cap: it.cap || 0, p: it.p || '', theme: u.theme || '#1a3c6e'
+      });
+    });
+  });
+  var sameList = Object.keys(byProduct).filter(function (k) {
+    return byProduct[k].length > 1;
+  }).map(function (k) {
+    var arr = byProduct[k].slice().sort(function (a, b) { return b.cap - a.cap; });
+    var total = arr.reduce(function (s, x) { return s + x.cap; }, 0);
+    return { name: k, units: arr, total: Math.round(total * 10) / 10 };
+  }).sort(function (a, b) {
+    return b.units.length - a.units.length || b.total - a.total;
+  });
+
+  // 首页底部「集团内部同产品」
+  var grid = document.getElementById('sameGrid');
+  var meta = document.getElementById('sameMeta');
+  if (grid) {
+    if (!sameList.length) {
+      grid.innerHTML = '<div style="padding:24px;color:rgba(255,255,255,.6)">暂无多单位共产产品</div>';
+    } else {
+      if (meta) meta.textContent = sameList.length + ' 个品种 · 覆盖 ' + codes.length + ' 家单位';
+      grid.innerHTML = sameList.map(function (g) {
+        var max = g.units[0].cap || 1;
+        var rows = g.units.map(function (x) {
+          var w = Math.max(8, Math.round(x.cap / max * 100));
+          return '<div class="same-row" data-code="' + x.code + '" title="' + x.short + ' · ' + x.cap + ' 万吨/年 · ' + x.p + '">' +
+                   '<span class="same-row-name">' + x.short + '</span>' +
+                   '<span class="same-bar"><i style="width:' + w + '%;background:' + (x.theme || '#1a3c6e') + '"></i></span>' +
+                   '<span class="same-row-cap">' + x.cap + ' 万吨</span>' +
+                 '</div>';
+        }).join('');
+        return '<article class="same-card">' +
+                 '<div class="same-top"><div class="same-name">' + g.name + '</div>' +
+                 '<div class="same-total">' + g.units.length + ' 家 · 合计 <b>' + g.total + '</b> 万吨/年</div></div>' +
+                 '<div class="same-bars">' + rows + '</div>' +
+               '</article>';
+      }).join('');
+    }
+  }
+
+  // 抽屉内容
+  var drawer = document.getElementById('drawer');
+  var mask = document.getElementById('drawerMask');
+  var btn = document.getElementById('menuBtn');
+  var closeBtn = document.getElementById('drawerClose');
+  var pUnits = document.getElementById('dPanelUnits');
+  var pSame = document.getElementById('dPanelSame');
+  var search = document.getElementById('drawerSearch');
+  var GROUPS = ['化肥', '煤化工与油品', '焦化', '氯碱', '精细化工', '新材料'];
+
+  if (pUnits) {
+    var html = '';
+    GROUPS.forEach(function (g) {
+      var list = codes.filter(function (c) { return (units[c].group || '其他') === g; });
+      if (!list.length) return;
+      html += '<div class="dgroup"><div class="dgroup-title">' + g + '</div>' +
+        list.map(function (c) {
+          var u = units[c];
+          var capSum = (u.items || []).reduce(function (s, it) { return s + (it.cap || 0); }, 0);
+          var names = (u.items || []).map(function (i) { return i.n; }).join(' ');
+          return '<div class="dunit" data-code="' + c + '" data-search="' +
+                   (u.short + ' ' + names).toLowerCase() + '">' +
+                   '<span class="dunit-dot" style="background:' + (u.theme || '#1a3c6e') + '"></span>' +
+                   '<span class="dunit-main"><span class="dunit-name">' + u.short + '</span>' +
+                   '<span class="dunit-sub">' + (u.items || []).length + ' 个产品 · 原料 ' + (u.raws || []).join('/') + '</span></span>' +
+                   '<span class="dunit-cap">' + Math.round(capSum * 10) / 10 + ' 万吨</span>' +
+                 '</div>';
+        }).join('') + '</div>';
+    });
+    pUnits.innerHTML = html;
+  }
+
+  if (pSame) {
+    pSame.innerHTML = sameList.map(function (g) {
+      var rows = g.units.map(function (x) {
+        return '<div class="dsame-row" data-code="' + x.code + '">' +
+                 '<span>' + x.short + ' · ' + x.cap + ' 万吨</span>' +
+                 '<span style="color:rgba(255,255,255,.45)">' + x.p + '</span></div>';
+      }).join('');
+      return '<div class="dsame" data-name="' + g.name + '">' +
+               '<div class="dsame-head"><span class="dsame-name">' + g.name + '</span>' +
+               '<span class="dsame-meta">' + g.units.length + ' 家 · ' + g.total + ' 万吨</span></div>' +
+               '<div class="dsame-body">' + rows + '</div></div>';
+    }).join('');
+  }
+
+  function openDrawer() {
+    if (!drawer) return;
+    drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false');
+    if (mask) mask.classList.add('open');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+  function closeDrawer() {
+    if (!drawer) return;
+    drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true');
+    if (mask) mask.classList.remove('open');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+  if (btn) btn.addEventListener('click', openDrawer);
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  if (mask) mask.addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
+  if (location.hash === '#menu') openDrawer(); /* 支持 index.html#menu 直接展开菜单 */
+
+  var tabs = document.querySelectorAll('.dtab');
+  Array.prototype.forEach.call(tabs, function (t) {
+    t.addEventListener('click', function () {
+      Array.prototype.forEach.call(tabs, function (x) { x.classList.remove('active'); });
+      t.classList.add('active');
+      if (pUnits) pUnits.classList.toggle('active', t.dataset.dtab === 'units');
+      if (pSame) pSame.classList.toggle('active', t.dataset.dtab === 'same');
+    });
+  });
+
+  if (search) search.addEventListener('input', function () {
+    var q = this.value.trim().toLowerCase();
+    Array.prototype.forEach.call(document.querySelectorAll('#dPanelUnits .dunit'), function (el) {
+      el.style.display = (!q || (el.dataset.search || '').indexOf(q) >= 0) ? '' : 'none';
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#dPanelUnits .dgroup'), function (g) {
+      var any = Array.prototype.some.call(g.querySelectorAll('.dunit'), function (el) { return el.style.display !== 'none'; });
+      g.style.display = any ? '' : 'none';
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#dPanelSame .dsame'), function (el) {
+      el.style.display = (!q || (el.dataset.name || '').indexOf(q) >= 0) ? '' : 'none';
+    });
+  });
+
+  // 跳转与展开
+  document.addEventListener('click', function (e) {
+    var unit = e.target.closest('.dunit');
+    if (unit) { location.href = 'unit.html?u=' + encodeURIComponent(unit.dataset.code); return; }
+    var row = e.target.closest('.dsame-row');
+    if (row) { location.href = 'unit.html?u=' + encodeURIComponent(row.dataset.code); return; }
+    var head = e.target.closest('.dsame-head');
+    if (head) head.parentElement.classList.toggle('open');
   });
 })();
 </script>
