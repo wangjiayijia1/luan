@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-12 14:02:04",
+  "lastUpdate": "2026-12-13 12:06:28",
   "products": [
     {
       "name": "尿素",
@@ -381,17 +381,6 @@
       "url": "https://www.100ppi.com/news/detail-20261130-6560472.html",
       "commodity": "液氨",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-30",
-      "time": "10:43",
-      "category": "市场动态",
-      "title": "生意社：11月30日河北正元液氨报价调涨",
-      "url": "https://www.100ppi.com/news/detail-20261130-6560471.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     }
