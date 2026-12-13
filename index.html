@@ -91,6 +91,7 @@ header{padding:48px 0 24px}
 .unit-card:hover{transform:translateY(-4px);box-shadow:0 22px 56px rgba(0,0,0,.38)}
 .unit-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 .unit-name{font-size:18px;font-weight:800;letter-spacing:.5px}
+.unit-new{display:inline-block;margin-left:7px;padding:1px 6px;border-radius:4px;background:rgba(196,160,53,.20);color:#7a5c00;font-size:10px;font-weight:700;letter-spacing:0;vertical-align:middle}
 .unit-full{font-size:11px;color:#6b7a90;margin-top:4px}
 .unit-arrow{
   width:32px;height:32px;border-radius:50%;flex-shrink:0;
@@ -469,13 +470,16 @@ Object.keys(window.LUAN_UNITS).forEach(function (k) {
   var grid = document.getElementById('unitGrid');
   var meta = document.getElementById('unitMeta');
   var units = window.UNITS || {};
-  var codes = Object.keys(units);
+var codes = Object.keys(units);
+  /* 本轮按产能表新增的单位，卡片上打「新增」角标，便于核对是否已覆盖 */
+  var NEW_CODES = ['ty', 'jl', 'td', 'thl', 'ys', 'mjjx', 'mjhy', 'fxff', 'fxhg', 'xjgt'];
 
   if (!codes.length) {
     grid.innerHTML = '<div style="padding:40px;text-align:center;color:rgba(255,255,255,.5)">暂无单位配置</div>';
     return;
   }
-  meta.textContent = '共 ' + codes.length + ' 个单位';
+  var withPrice = codes.filter(function (c) { return (units[c].products || []).length > 0; }).length;
+  meta.textContent = '共 ' + codes.length + ' 个单位（' + withPrice + ' 家价格监测 · ' + (codes.length - withPrice) + ' 家产能已录）';
 
   grid.innerHTML = codes.map(function (code) {
     var u = units[code];
@@ -494,7 +498,7 @@ var products = u.products || [];
              'role="link" tabindex="0" aria-label="进入' + u.short + '看板">' +
              '<div class="unit-head">' +
                '<div>' +
-                 '<div class="unit-name">' + u.short + '</div>' +
+                 '<div class="unit-name">' + u.short + (NEW_CODES.indexOf(code) >= 0 ? '<span class="unit-new">新增</span>' : '') + '</div>' +
                  '<div class="unit-full">' + u.name + '</div>' +
                '</div>' +
                '<div class="unit-arrow">&#8594;</div>' +
