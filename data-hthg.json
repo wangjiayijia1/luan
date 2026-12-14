@@ -1,37 +1,37 @@
 {
-  "lastUpdate": "2026-12-11 22:31:30",
+  "lastUpdate": "2026-12-14 13:01:29",
   "products": [
     {
       "name": "烧碱",
       "formula": "NaOH",
       "price": 590.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": 0.36,
+      "change": 2.0,
+      "changePct": 0.34,
+      "weekPct": 4.98,
       "trend": "up",
       "tag": "product"
     },
     {
       "name": "PVC树脂SG5",
       "formula": "(C2H3Cl)n",
-      "price": 5009.0,
+      "price": 4982.0,
       "unit": "元/吨",
-      "change": -27.2,
-      "changePct": -0.54,
-      "weekPct": 1.18,
-      "trend": "up",
+      "change": -1.0,
+      "changePct": -0.02,
+      "weekPct": -1.35,
+      "trend": "down",
       "tag": "product"
     },
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 716.67,
+      "price": 723.33,
       "unit": "元/吨",
-      "change": 6.6,
-      "changePct": 0.93,
-      "weekPct": 0.0,
-      "trend": "flat",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.93,
+      "trend": "up",
       "tag": "product"
     }
   ],
@@ -39,22 +39,22 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3718.0,
+      "price": 3694.0,
       "unit": "元/吨",
-      "change": -24.33,
-      "changePct": -0.65,
-      "weekPct": 1.19,
-      "trend": "up",
+      "change": -75.39,
+      "changePct": -2.0,
+      "weekPct": -1.23,
+      "trend": "down",
       "tag": "raw"
     },
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1026.0,
+      "price": 1028.0,
       "unit": "元/吨",
-      "change": 1.95,
-      "changePct": 0.19,
-      "weekPct": 0.2,
+      "change": 3.99,
+      "changePct": 0.39,
+      "weekPct": 0.39,
       "trend": "up",
       "tag": "raw"
     }
@@ -140,6 +140,61 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-14",
+      "time": "15:37",
+      "category": "行业快讯",
+      "title": "生意社：12月14日淄博地区PVC市场弱势调整",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636715.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "15:36",
+      "category": "行业快讯",
+      "title": "生意社：12月14日临沂地区PVC行情小幅走低",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636712.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "15:20",
+      "category": "行业快讯",
+      "title": "甲醇双燃料油船“赋能北京”轮扬州启航赴韩",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636695.html",
+      "commodity": "甲醇",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "15:13",
+      "category": "装置检修",
+      "title": "生意社：12月14日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636703.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "10:21",
+      "category": "行业快讯",
+      "title": "12月14日金诚石化双氧水装置动态",
+      "url": "https://www.100ppi.com/news/detail-20261214-6630974.html",
+      "commodity": "双氧水",
+      "sourceTag": "企业动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-11",
       "time": "11:45",
@@ -324,28 +379,6 @@
       "url": "https://www.100ppi.com/news/detail-20261124-6538779.html",
       "commodity": "双氧水",
       "sourceTag": "装置动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-23",
-      "time": "15:13",
-      "category": "行业快讯",
-      "title": "滨化阳信电子化学品（含双氧水）项目月底中交",
-      "url": "https://www.100ppi.com/news/detail-20261123-6532854.html",
-      "commodity": "双氧水",
-      "sourceTag": "装置动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-20",
-      "time": "15:17",
-      "category": "市场动态",
-      "title": "PriceSeek提醒：11月20日山东金诚石化双氧水价格下跌",
-      "url": "https://www.100ppi.com/news/detail-20261120-6523695.html",
-      "commodity": "双氧水",
-      "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     }

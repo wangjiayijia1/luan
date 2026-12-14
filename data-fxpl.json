@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-11 22:31:04",
+  "lastUpdate": "2026-12-14 12:58:49",
   "products": [
     {
       "name": "三聚氰胺",
@@ -8,8 +8,8 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 1.21,
-      "trend": "up",
+      "weekPct": 0.0,
+      "trend": "flat",
       "tag": "product"
     },
     {
@@ -17,10 +17,10 @@
       "formula": "CH4N2O",
       "price": 1752.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -0.29,
-      "trend": "down",
+      "change": -2.46,
+      "changePct": -0.14,
+      "weekPct": 0.29,
+      "trend": "up",
       "tag": "product"
     }
   ],
@@ -28,11 +28,11 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1026.0,
+      "price": 1028.0,
       "unit": "元/吨",
-      "change": 1.95,
-      "changePct": 0.19,
-      "weekPct": 0.2,
+      "change": 3.99,
+      "changePct": 0.39,
+      "weekPct": 0.39,
       "trend": "up",
       "tag": "raw"
     }
@@ -114,6 +114,62 @@
       "note": "同城同业，价格策略通常与平陆协同避免内部竞争。"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-12-14",
+      "time": "15:44",
+      "category": "行业快讯",
+      "title": "生意社：12月14日华鲁恒升尿素价格平稳",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636723.html",
+      "commodity": "尿素",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "15:13",
+      "category": "装置检修",
+      "title": "生意社：12月14日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636703.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "14:25",
+      "category": "市场动态",
+      "title": "生意社：12月14日重庆建峰三聚氰胺价格上涨",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636650.html",
+      "commodity": "三聚氰胺",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "14:24",
+      "category": "市场动态",
+      "title": "生意社：12月14日四川玉龙三聚氰胺价格上涨",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636643.html",
+      "commodity": "三聚氰胺",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-14",
+      "time": "14:23",
+      "category": "市场动态",
+      "title": "生意社：12月14日湖北当阳华强三聚氰胺价格上涨",
+      "url": "https://www.100ppi.com/news/detail-20261214-6636641.html",
+      "commodity": "三聚氰胺",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    }
+  ],
   "aiAnalysis": null
 }
