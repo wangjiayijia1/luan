@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-14 12:54:01",
+  "lastUpdate": "2026-12-15 18:42:22",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
@@ -17,10 +17,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3694.0,
+      "price": 3620.0,
       "unit": "元/吨",
-      "change": -75.39,
-      "changePct": -2.0,
+      "change": 125.45,
+      "changePct": 3.59,
       "weekPct": -1.23,
       "trend": "down",
       "tag": "raw"
@@ -112,17 +112,6 @@
       "commodity": "甲醇",
       "sourceTag": "国际动态",
       "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-14",
-      "time": "15:13",
-      "category": "装置检修",
-      "title": "生意社：12月14日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261214-6636703.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
       "autoFetched": true
     },
     {
@@ -252,17 +241,6 @@
       "category": "市场动态",
       "title": "生意社：12月3日河南地区甲醇市场窄幅上涨",
       "url": "https://www.100ppi.com/news/detail-20261203-6583962.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "time": "15:07",
-      "category": "行业快讯",
-      "title": "生意社：12月3日山东地区甲醇企业出厂报价持稳",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583935.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": false,
