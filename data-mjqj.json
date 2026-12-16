@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-15 18:41:59",
+  "lastUpdate": "2026-12-16 11:17:38",
   "products": [
     {
       "name": "石脑油",
       "formula": "Naphtha",
-      "price": 7862.5,
+      "price": 7842.5,
       "unit": "元/吨",
-      "change": -19.71,
-      "changePct": -0.25,
+      "change": 20.34,
+      "changePct": 0.26,
       "weekPct": 1.12,
       "trend": "up",
       "tag": "product"
@@ -15,10 +15,10 @@
     {
       "name": "柴油",
       "formula": "0# Diesel",
-      "price": 7434.86,
+      "price": 7421.0,
       "unit": "元/吨",
-      "change": -14.15,
-      "changePct": -0.19,
+      "change": -53.07,
+      "changePct": -0.71,
       "weekPct": -6.31,
       "trend": "down",
       "tag": "product"
@@ -26,10 +26,10 @@
     {
       "name": "液化气",
       "formula": "LPG",
-      "price": 6182.5,
+      "price": 6057.5,
       "unit": "元/吨",
-      "change": -127.46,
-      "changePct": -2.02,
+      "change": 61.76,
+      "changePct": 1.03,
       "weekPct": 1.8,
       "trend": "up",
       "tag": "product"
@@ -39,9 +39,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1032.0,
+      "price": 1038.5,
       "unit": "元/吨",
-      "change": 6.46,
+      "change": 6.5,
       "changePct": 0.63,
       "weekPct": 0.39,
       "trend": "up",
@@ -52,10 +52,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 4026.75,
+      "price": 3726.75,
       "unit": "元/吨",
-      "change": -324.14,
-      "changePct": -7.45,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -12.9,
       "trend": "down",
       "tag": "mid"
@@ -63,10 +63,10 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1156.67,
+      "price": 1150.0,
       "unit": "元/吨",
-      "change": -6.75,
-      "changePct": -0.58,
+      "change": -3.34,
+      "changePct": -0.29,
       "weekPct": -1.12,
       "trend": "down",
       "tag": "mid"
@@ -155,6 +155,116 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-16",
+      "time": "19:03",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：内蒙古新奥甲醇竞拍成交及装置运行动态",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649814.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:03",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：山东明泉甲醇下调报价 装置运行正常",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649813.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "16:22",
+      "category": "行业快讯",
+      "title": "生意社：12月16日山东鲁西化工硫酸铵价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649692.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:46",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：开封九泓化工DOTP报价下跌 装置开工正常",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649566.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:37",
+      "category": "行业快讯",
+      "title": "广西石化HDPE装置完成国产主催化剂工业化试用",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649472.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:36",
+      "category": "行业快讯",
+      "title": "玉门炼化优化掺炼方案增产低凝柴油保供",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649463.html",
+      "commodity": "柴油",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:03",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：山东乙二醇/二甘醇装置停车检修",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649533.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月15日国内硫磺港口库存数据出炉",
+      "url": "https://www.100ppi.com/news/detail-20261216-6643930.html",
+      "commodity": "硫磺",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "13:54",
+      "category": "行业快讯",
+      "title": "12月15日中国硫磺港口库存数据统计",
+      "url": "https://www.100ppi.com/news/detail-20261216-6643929.html",
+      "commodity": "硫磺",
+      "sourceTag": "数据统计",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "08:39",
+      "category": "行业快讯",
+      "title": "ICE推出中东硫磺期货 每手100吨采用现金结算",
+      "url": "https://www.100ppi.com/news/detail-20261216-6643294.html",
+      "commodity": "硫磺",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-15",
       "time": "14:21",
@@ -581,17 +691,6 @@
       "url": "https://www.100ppi.com/news/detail-20261201-6567012.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-01",
-      "time": "10:11",
-      "category": "行业快讯",
-      "title": "11月30日中国硫磺港口库存数据统计",
-      "url": "https://www.100ppi.com/news/detail-20261201-6567010.html",
-      "commodity": "硫磺",
-      "sourceTag": "数据统计",
       "priority": false,
       "autoFetched": true
     },

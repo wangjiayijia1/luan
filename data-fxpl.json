@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-15 18:45:32",
+  "lastUpdate": "2026-12-16 11:23:08",
   "products": [
     {
       "name": "三聚氰胺",
       "formula": "C3H6N6",
       "price": 6287.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -25.25,
+      "changePct": -0.4,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "product"
@@ -15,10 +15,10 @@
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1750.0,
+      "price": 1755.0,
       "unit": "元/吨",
-      "change": 5.06,
-      "changePct": 0.29,
+      "change": 7.51,
+      "changePct": 0.43,
       "weekPct": 0.29,
       "trend": "up",
       "tag": "product"
@@ -28,9 +28,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1032.0,
+      "price": 1038.5,
       "unit": "元/吨",
-      "change": 6.46,
+      "change": 6.5,
       "changePct": 0.63,
       "weekPct": 0.39,
       "trend": "up",
@@ -116,25 +116,58 @@
   ],
   "news": [
     {
-      "date": "2026-12-15",
-      "time": "14:22",
+      "date": "2026-12-16",
+      "time": "19:03",
       "category": "行业快讯",
-      "title": "生意社：12月15日山东瑞星尿素价格动态",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643066.html",
-      "commodity": "尿素",
-      "sourceTag": "企业报价",
-      "priority": false,
+      "title": "PriceSeek提醒：内蒙古新奥甲醇竞拍成交及装置运行动态",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649814.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
       "autoFetched": true
     },
     {
-      "date": "2026-12-15",
-      "time": "14:20",
-      "category": "市场动态",
-      "title": "生意社：12月15日陕西龙华三聚氰胺价格上涨",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643064.html",
-      "commodity": "三聚氰胺",
+      "date": "2026-12-16",
+      "time": "19:03",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：山东明泉甲醇下调报价 装置运行正常",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649813.html",
+      "commodity": "",
       "sourceTag": "市场行情",
-      "priority": false,
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:46",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：开封九泓化工DOTP报价下跌 装置开工正常",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649566.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:37",
+      "category": "行业快讯",
+      "title": "广西石化HDPE装置完成国产主催化剂工业化试用",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649472.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-16",
+      "time": "15:03",
+      "category": "装置检修",
+      "title": "PriceSeek提醒：山东乙二醇/二甘醇装置停车检修",
+      "url": "https://www.100ppi.com/news/detail-20261216-6649533.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
       "autoFetched": true
     }
   ],
