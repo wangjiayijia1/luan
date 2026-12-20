@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-19 04:16:15",
+  "lastUpdate": "2026-12-20 04:03:32",
   "products": [
     {
       "name": "烧碱",
@@ -52,8 +52,8 @@
       "formula": "Coal",
       "price": 1055.0,
       "unit": "元/吨",
-      "change": 7.65,
-      "changePct": 0.73,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.39,
       "trend": "up",
       "tag": "raw"
@@ -140,17 +140,6 @@
     }
   ],
   "news": [
-    {
-      "date": "2026-12-18",
-      "time": "16:51",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月18日临沂地区PVC行情回落",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662909.html",
-      "commodity": "",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
     {
       "date": "2026-12-18",
       "time": "14:52",

@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-19 04:12:26",
+  "lastUpdate": "2026-12-20 03:59:06",
   "products": [
     {
       "name": "焦炭",
@@ -32,8 +32,8 @@
       "formula": "Coal tar",
       "price": 5477.14,
       "unit": "元/吨",
-      "change": 46.7,
-      "changePct": 0.86,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.44,
       "trend": "down",
       "tag": "mid"
@@ -43,8 +43,8 @@
       "formula": "(NH4)2SO4",
       "price": 1136.67,
       "unit": "元/吨",
-      "change": -30.82,
-      "changePct": -2.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.12,
       "trend": "down",
       "tag": "mid"

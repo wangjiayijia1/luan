@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-19 04:10:14",
+  "lastUpdate": "2026-12-20 03:56:56",
   "products": [
     {
       "name": "乙二醇",
       "formula": "C2H6O2",
       "price": 6000.0,
       "unit": "元/吨",
-      "change": -215.68,
-      "changePct": -3.47,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.86,
       "trend": "down",
       "tag": "product"
@@ -63,8 +63,8 @@
       "formula": "Coal",
       "price": 1055.0,
       "unit": "元/吨",
-      "change": 7.65,
-      "changePct": 0.73,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.39,
       "trend": "up",
       "tag": "raw"
@@ -76,8 +76,8 @@
       "formula": "(NH4)2SO4",
       "price": 1136.67,
       "unit": "元/吨",
-      "change": -30.82,
-      "changePct": -2.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.12,
       "trend": "down",
       "tag": "mid"

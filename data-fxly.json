@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-19 04:15:00",
+  "lastUpdate": "2026-12-20 04:02:08",
   "products": [
     {
       "name": "尿素",
@@ -41,8 +41,8 @@
       "formula": "Coal",
       "price": 1055.0,
       "unit": "元/吨",
-      "change": 7.65,
-      "changePct": 0.73,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.39,
       "trend": "up",
       "tag": "raw"
@@ -354,28 +354,6 @@
       "category": "行业快讯",
       "title": "生意社：12月10日山西地区甲醇市场行情平稳",
       "url": "https://www.100ppi.com/news/detail-20261210-6619557.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "17:01",
-      "category": "行业快讯",
-      "title": "生意社：12月10日河南地区甲醇市场窄幅走低",
-      "url": "https://www.100ppi.com/news/detail-20261210-6619554.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "16:55",
-      "category": "行业快讯",
-      "title": "生意社：12月10日山东地区甲醇企业出厂报价持稳",
-      "url": "https://www.100ppi.com/news/detail-20261210-6619552.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": false,

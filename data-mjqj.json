@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-19 04:11:04",
+  "lastUpdate": "2026-12-20 03:57:44",
   "products": [
     {
       "name": "石脑油",
       "formula": "Naphtha",
       "price": 7957.5,
       "unit": "元/吨",
-      "change": 74.1,
-      "changePct": 0.94,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 1.12,
       "trend": "up",
       "tag": "product"
@@ -28,8 +28,8 @@
       "formula": "LPG",
       "price": 6120.0,
       "unit": "元/吨",
-      "change": 134.67,
-      "changePct": 2.25,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 1.8,
       "trend": "up",
       "tag": "product"
@@ -41,8 +41,8 @@
       "formula": "Coal",
       "price": 1055.0,
       "unit": "元/吨",
-      "change": 7.65,
-      "changePct": 0.73,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.39,
       "trend": "up",
       "tag": "raw"
@@ -65,8 +65,8 @@
       "formula": "(NH4)2SO4",
       "price": 1136.67,
       "unit": "元/吨",
-      "change": -30.82,
-      "changePct": -2.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.12,
       "trend": "down",
       "tag": "mid"

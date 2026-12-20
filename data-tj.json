@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-19 04:13:18",
+  "lastUpdate": "2026-12-20 04:00:20",
   "products": [
     {
       "name": "硝酸",
       "formula": "HNO3",
       "price": 1466.67,
       "unit": "元/吨",
-      "change": -6.63,
-      "changePct": -0.45,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "product"
@@ -63,8 +63,8 @@
       "formula": "H3PO4",
       "price": 7616.67,
       "unit": "元/吨",
-      "change": -22.92,
-      "changePct": -0.3,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.15,
       "trend": "down",
       "tag": "raw"
@@ -167,28 +167,6 @@
     }
   ],
   "news": [
-    {
-      "date": "2026-12-18",
-      "time": "16:13",
-      "category": "行业快讯",
-      "title": "生意社：12月18日河南地区磷酸一铵行情平稳",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662890.html",
-      "commodity": "磷酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "16:10",
-      "category": "行业快讯",
-      "title": "生意社：12月18日华鲁恒升硫酸铵价格动态",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662887.html",
-      "commodity": "硫酸",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
     {
       "date": "2026-12-18",
       "time": "14:02",
@@ -822,6 +800,28 @@
       "category": "行业快讯",
       "title": "11月25日江苏硝酸市场行情动态",
       "url": "https://www.100ppi.com/news/detail-20261125-6540218.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-24",
+      "time": "14:34",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：山东硝酸市场供应充足 价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261124-6538543.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-24",
+      "time": "14:17",
+      "category": "行业快讯",
+      "title": "11月24日山东硝酸市场行情动态",
+      "url": "https://www.100ppi.com/news/detail-20261124-6538519.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,
