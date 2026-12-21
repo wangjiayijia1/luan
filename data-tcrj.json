@@ -1,15 +1,15 @@
 {
-  "lastUpdate": "2026-12-20 03:58:08",
+  "lastUpdate": "2026-12-21 04:24:34",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
       "formula": "C5H9NO",
-      "price": 12533.33,
+      "price": 12466.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.0,
-      "trend": "flat",
+      "weekPct": -0.53,
+      "trend": "down",
       "tag": "product"
     }
   ],
@@ -17,12 +17,12 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3800.0,
+      "price": 3754.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -1.23,
-      "trend": "down",
+      "change": -4.13,
+      "changePct": -0.11,
+      "weekPct": 3.7,
+      "trend": "up",
       "tag": "raw"
     }
   ],
@@ -103,6 +103,39 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "time": "09:34",
+      "category": "安全事故",
+      "title": "法国赛峰集团一工厂火灾  3 至 4 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667859.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:10",
+      "category": "装置检修",
+      "title": "山东一套90万吨/年的乙二醇装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667861.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:37",
+      "category": "行业快讯",
+      "title": "去库周期下沿海甲醇市场供应收紧",
+      "url": "https://www.100ppi.com/news/detail-20261220-6667314.html",
+      "commodity": "甲醇",
+      "sourceTag": "国内动态",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-18",
       "time": "16:20",
@@ -310,28 +343,6 @@
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "17:03",
-      "category": "行业快讯",
-      "title": "生意社：12月10日安徽地区甲醇市场行情波动",
-      "url": "https://www.100ppi.com/news/detail-20261210-6619559.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "17:02",
-      "category": "行业快讯",
-      "title": "生意社：12月10日山西地区甲醇市场行情平稳",
-      "url": "https://www.100ppi.com/news/detail-20261210-6619557.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
       "autoFetched": true
     }
   ],

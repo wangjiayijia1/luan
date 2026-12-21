@@ -1,14 +1,14 @@
 {
-  "lastUpdate": "2026-12-20 03:56:56",
+  "lastUpdate": "2026-12-21 04:22:23",
   "products": [
     {
       "name": "乙二醇",
       "formula": "C2H6O2",
-      "price": 6000.0,
+      "price": 5791.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -5.86,
+      "weekPct": -4.4,
       "trend": "down",
       "tag": "product"
     }
@@ -17,23 +17,23 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3800.0,
+      "price": 3754.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -1.23,
-      "trend": "down",
+      "change": -4.13,
+      "changePct": -0.11,
+      "weekPct": 3.7,
+      "trend": "up",
       "tag": "raw"
     },
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2753.33,
+      "price": 2653.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": 1.39,
-      "trend": "up",
+      "change": -47.54,
+      "changePct": -1.76,
+      "weekPct": -5.13,
+      "trend": "down",
       "tag": "raw"
     },
     {
@@ -54,18 +54,18 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 4.98,
+      "weekPct": 1.35,
       "trend": "up",
       "tag": "raw"
     },
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1055.0,
+      "price": 1062.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.39,
+      "weekPct": 2.98,
       "trend": "up",
       "tag": "raw"
     }
@@ -74,22 +74,22 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1136.67,
+      "price": 1106.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -1.12,
+      "weekPct": -4.32,
       "trend": "down",
       "tag": "mid"
     },
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3701.75,
+      "price": 3714.25,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -12.9,
+      "weekPct": -7.76,
       "trend": "down",
       "tag": "mid"
     },
@@ -183,6 +183,83 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "time": "10:46",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月21日山东华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667924.html",
+      "commodity": "液氨",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "10:41",
+      "category": "行业快讯",
+      "title": "生意社：12月21日山东舜天液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667922.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "10:40",
+      "category": "行业快讯",
+      "title": "生意社：12月21日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667921.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:45",
+      "category": "市场动态",
+      "title": "生意社：2026年12月21日港口乙二醇现货合约基差小幅上涨",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667887.html",
+      "commodity": "乙二醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:34",
+      "category": "安全事故",
+      "title": "法国赛峰集团一工厂火灾  3 至 4 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667859.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:10",
+      "category": "装置检修",
+      "title": "山东一套90万吨/年的乙二醇装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667861.html",
+      "commodity": "乙二醇",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:37",
+      "category": "行业快讯",
+      "title": "去库周期下沿海甲醇市场供应收紧",
+      "url": "https://www.100ppi.com/news/detail-20261220-6667314.html",
+      "commodity": "甲醇",
+      "sourceTag": "国内动态",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-18",
       "time": "16:20",
@@ -719,83 +796,6 @@
       "url": "https://www.100ppi.com/news/detail-20261216-6643930.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "13:54",
-      "category": "行业快讯",
-      "title": "12月15日中国硫磺港口库存数据统计",
-      "url": "https://www.100ppi.com/news/detail-20261216-6643929.html",
-      "commodity": "硫磺",
-      "sourceTag": "数据统计",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "12:15",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月16日山东联盟甲醇报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261216-6643890.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "08:41",
-      "category": "行业快讯",
-      "title": "Greenlyte在德国马尔化工园区安装LiquidSolar甲醇工业模块",
-      "url": "https://www.100ppi.com/news/detail-20261216-6643301.html",
-      "commodity": "甲醇",
-      "sourceTag": "国际动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "08:39",
-      "category": "行业快讯",
-      "title": "ICE推出中东硫磺期货 每手100吨采用现金结算",
-      "url": "https://www.100ppi.com/news/detail-20261216-6643294.html",
-      "commodity": "硫磺",
-      "sourceTag": "国际动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-15",
-      "time": "17:01",
-      "category": "行业快讯",
-      "title": "生意社：2026年12月15日卫星化学乙二醇报价5550元/吨",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643234.html",
-      "commodity": "乙二醇",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-15",
-      "time": "14:21",
-      "category": "行业快讯",
-      "title": "生意社：12月15日华鲁恒升硫酸铵价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643065.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-15",
-      "time": "14:09",
-      "category": "行业快讯",
-      "title": "12月14日中国硫磺港口库存数据统计",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643050.html",
-      "commodity": "硫磺",
-      "sourceTag": "数据统计",
       "priority": false,
       "autoFetched": true
     },

@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20 03:59:06",
+  "lastUpdate": "2026-12-21 04:25:51",
   "products": [
     {
       "name": "焦炭",
@@ -21,7 +21,7 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 1.22,
+      "weekPct": 0.72,
       "trend": "up",
       "tag": "raw"
     }
@@ -30,45 +30,45 @@
     {
       "name": "煤焦油",
       "formula": "Coal tar",
-      "price": 5477.14,
+      "price": 5524.29,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -0.44,
-      "trend": "down",
+      "weekPct": 0.57,
+      "trend": "up",
       "tag": "mid"
     },
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1136.67,
+      "price": 1106.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -1.12,
+      "weekPct": -4.32,
       "trend": "down",
       "tag": "mid"
     },
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3701.75,
+      "price": 3714.25,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -12.9,
+      "weekPct": -7.76,
       "trend": "down",
       "tag": "mid"
     },
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3800.0,
+      "price": 3754.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -1.23,
-      "trend": "down",
+      "change": -4.13,
+      "changePct": -0.11,
+      "weekPct": 3.7,
+      "trend": "up",
       "tag": "mid"
     }
   ],
@@ -155,6 +155,28 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "time": "09:34",
+      "category": "安全事故",
+      "title": "法国赛峰集团一工厂火灾  3 至 4 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667859.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:10",
+      "category": "装置检修",
+      "title": "山东一套90万吨/年的乙二醇装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667861.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-18",
       "time": "16:10",
@@ -651,17 +673,6 @@
       "autoFetched": true
     },
     {
-      "date": "2026-12-07",
-      "time": "09:51",
-      "category": "行业快讯",
-      "title": "生意社：12月7日山东利华益硫磺价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261207-6594816.html",
-      "commodity": "硫磺",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
       "date": "2026-12-04",
       "time": "15:22",
       "category": "行业快讯",
@@ -689,17 +700,6 @@
       "category": "行业快讯",
       "title": "生意社：12月2日华鲁恒升硫酸铵价格平稳",
       "url": "https://www.100ppi.com/news/detail-20261202-6577928.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-01",
-      "time": "16:34",
-      "category": "行业快讯",
-      "title": "生意社：12月1日山东鲁西化工硫酸铵价格平稳",
-      "url": "https://www.100ppi.com/news/detail-20261201-6571685.html",
       "commodity": "硫酸铵",
       "sourceTag": "企业报价",
       "priority": false,

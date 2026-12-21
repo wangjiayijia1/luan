@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-20 04:03:32",
+  "lastUpdate": "2026-12-21 04:31:06",
   "products": [
     {
       "name": "烧碱",
@@ -8,19 +8,19 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 4.98,
+      "weekPct": 1.35,
       "trend": "up",
       "tag": "product"
     },
     {
       "name": "PVC树脂SG5",
       "formula": "(C2H3Cl)n",
-      "price": 5107.0,
+      "price": 5020.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -1.35,
-      "trend": "down",
+      "change": 10.02,
+      "changePct": 0.2,
+      "weekPct": 0.78,
+      "trend": "up",
       "tag": "product"
     },
     {
@@ -30,8 +30,8 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.93,
-      "trend": "up",
+      "weekPct": 0.0,
+      "trend": "flat",
       "tag": "product"
     }
   ],
@@ -39,22 +39,22 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3800.0,
+      "price": 3754.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -1.23,
-      "trend": "down",
+      "change": -4.13,
+      "changePct": -0.11,
+      "weekPct": 3.7,
+      "trend": "up",
       "tag": "raw"
     },
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1055.0,
+      "price": 1062.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.39,
+      "weekPct": 2.98,
       "trend": "up",
       "tag": "raw"
     }
@@ -140,6 +140,28 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "time": "09:34",
+      "category": "安全事故",
+      "title": "法国赛峰集团一工厂火灾  3 至 4 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667859.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:10",
+      "category": "装置检修",
+      "title": "山东一套90万吨/年的乙二醇装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667861.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-18",
       "time": "14:52",
@@ -324,28 +346,6 @@
       "url": "https://www.100ppi.com/news/detail-20261202-6577569.html",
       "commodity": "双氧水",
       "sourceTag": "装置动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-30",
-      "time": "17:32",
-      "category": "市场动态",
-      "title": "PriceSeek提醒：11月双氧水行情上涨 月度涨幅5.85%",
-      "url": "https://www.100ppi.com/news/detail-20261130-6566238.html",
-      "commodity": "双氧水",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-30",
-      "time": "15:47",
-      "category": "市场动态",
-      "title": "11月双氧水行情上涨",
-      "url": "https://www.100ppi.com/news/detail-20261130-6565431.html",
-      "commodity": "双氧水",
-      "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     }

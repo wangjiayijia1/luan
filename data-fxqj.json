@@ -1,37 +1,37 @@
 {
-  "lastUpdate": "2026-12-20 04:01:02",
+  "lastUpdate": "2026-12-21 04:28:12",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1762.5,
+      "price": 1767.5,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.29,
+      "weekPct": 1.0,
       "trend": "up",
       "tag": "product"
     },
     {
       "name": "液化天然气",
       "formula": "LNG",
-      "price": 5658.0,
+      "price": 5664.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -4.51,
+      "weekPct": -1.01,
       "trend": "down",
       "tag": "product"
     },
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2753.33,
+      "price": 2653.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": 1.39,
-      "trend": "up",
+      "change": -47.54,
+      "changePct": -1.76,
+      "weekPct": -5.13,
+      "trend": "down",
       "tag": "product"
     }
   ],
@@ -39,11 +39,11 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1055.0,
+      "price": 1062.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.39,
+      "weekPct": 2.98,
       "trend": "up",
       "tag": "raw"
     }
@@ -52,11 +52,11 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1136.67,
+      "price": 1106.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": -1.12,
+      "weekPct": -4.32,
       "trend": "down",
       "tag": "mid"
     }
@@ -142,6 +142,61 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "time": "10:46",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月21日山东华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667924.html",
+      "commodity": "液氨",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "10:41",
+      "category": "行业快讯",
+      "title": "生意社：12月21日山东舜天液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667922.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "10:40",
+      "category": "行业快讯",
+      "title": "生意社：12月21日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667921.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:34",
+      "category": "安全事故",
+      "title": "法国赛峰集团一工厂火灾  3 至 4 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667859.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:10",
+      "category": "装置检修",
+      "title": "山东一套90万吨/年的乙二醇装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667861.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-18",
       "time": "14:02",
@@ -359,50 +414,6 @@
       "url": "https://www.100ppi.com/news/detail-20261207-6595673.html",
       "commodity": "液氨",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-07",
-      "time": "13:46",
-      "category": "行业快讯",
-      "title": "生意社：12月7日华鲁恒升液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261207-6594853.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:00",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月7日河北正元液氨报价下调190元",
-      "url": "https://www.100ppi.com/news/detail-20261207-6594838.html",
-      "commodity": "液氨",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:46",
-      "category": "行业快讯",
-      "title": "生意社：12月7日河北正元液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261207-6594832.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:45",
-      "category": "行业快讯",
-      "title": "生意社：12月7日山东舜天液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261207-6594831.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     }
