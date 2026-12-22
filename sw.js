@@ -1,7 +1,8 @@
 // Service Worker - 太化价格看板 PWA
-// Cache strategy: stale-while-revalidate for data, cache-first for static assets
+// Cache strategy: network-first（有网时始终取最新，离线回退缓存）
+// v4：静态资源由 cache-first 改为 network-first，避免上传新页面后仍看到旧版
 
-const CACHE_VERSION = 'th-priceboard-v3';
+const CACHE_VERSION = 'th-priceboard-v4';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -71,27 +72,22 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // For everything else: cache-first, then network
+  // HTML / JS / CSS / 图标：network-first（保证更新后立刻可见），离线回退缓存
   event.respondWith(
-    caches.match(request).then(cached => {
-      if (cached) {
-        // Revalidate in background
-        fetch(request).then(response => {
-          if (response.ok) {
-            const cloned = response.clone();
-            caches.open(CACHE_VERSION).then(cache => cache.put(request, cloned));
-          }
-        }).catch(() => {});
-        return cached;
-      }
-      return fetch(request).then(response => {
+    fetch(request)
+      .then(response => {
         if (response.ok && response.type === 'basic') {
           const cloned = response.clone();
           caches.open(CACHE_VERSION).then(cache => cache.put(request, cloned));
         }
         return response;
-      });
-    })
+      })
+      .catch(() =>
+        caches.match(request, { ignoreSearch: true }).then(cached => {
+          if (cached) return cached;
+          return new Response('', { status: 504, statusText: 'offline' });
+        })
+      )
   );
 });
 
