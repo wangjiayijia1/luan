@@ -2551,7 +2551,7 @@ function renderCapacityView(){
   }
   var note=document.createElement('div');
   note.className='cap-note';
-  note.innerHTML='<b>价格数据待接入</b>：该单位已按《潞安化工-产能表》录入产品、产能与工艺路线，原料、辅料、中间体与副产按工艺路线整理；生意社等公开源暂无对应基准价，价格接入后会自动显示。';
+  note.innerHTML='<b>价格数据待接入</b>：生意社等公开源暂无对应基准价，价格接入后会自动显示。';
   if(ob&&ob.parentNode) ob.parentNode.insertBefore(note,ob);
   var dt=document.getElementById('topDate');
   if(dt) dt.textContent='产能与工艺数据 · 价格待接入';
