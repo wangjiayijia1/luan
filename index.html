@@ -373,6 +373,62 @@ header{position:relative}
 @media (prefers-reduced-motion:reduce){
   .unit-card::after{animation:none;opacity:.4}
 }
+
+/* ==================== r73 蜂窝鳞片球面背景 ==================== */
+#hexCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-2;display:block;opacity:0;transition:opacity 1.4s ease-out}
+#hexCanvas.is-live{opacity:1}
+.hex-outro{position:relative;height:78vh;min-height:420px;pointer-events:none;
+  display:flex;align-items:center;justify-content:center}
+.outro-mark{position:relative;width:300px;height:300px;display:flex;align-items:center;justify-content:center;
+  opacity:0;transform:scale(.94);transition:opacity 1.4s ease-out,transform 1.6s ease-out}
+.hex-outro.in .outro-mark{opacity:1;transform:scale(1)}
+body.hex-on.hex-far .hex-logo{opacity:0;transition:none}
+body.hex-on.hex-end .hex-logo{opacity:0;transition:none}
+body.hex-on.hex-end .outro-mark{opacity:1;transform:scale(1);transition:none}
+.outro-ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(236,246,255,.30);
+  box-shadow:0 0 76px rgba(200,228,255,.24),inset 0 0 54px rgba(200,228,255,.15)}
+.outro-ring::after{content:'';position:absolute;inset:-20px;border-radius:50%;border:1px solid rgba(226,240,255,.11)}
+.outro-logo{width:88px;height:88px;background:url('assets/luan-icon.png') no-repeat center/contain;
+  filter:brightness(0) invert(1) drop-shadow(0 0 22px rgba(196,228,255,.9))}
+@media(max-width:640px){
+  .hex-outro{height:62vh;min-height:340px}
+  .outro-mark{width:220px;height:220px}
+  .outro-logo{width:64px;height:64px;background-size:auto 64px}
+}
+body.hex-on .aurora{opacity:.16}
+body.hex-on .bg{background:radial-gradient(130% 125% at 50% -10%,#0a1226 0%,#060c18 42%,#03060d 100%);z-index:-3}
+body.hex-on .veil{background:
+    radial-gradient(66% 58% at 50% 44%,rgba(3,7,14,0) 0%,rgba(3,7,14,.38) 64%,rgba(2,5,10,.78) 100%),
+    linear-gradient(180deg,rgba(2,6,12,.50) 0%,rgba(2,6,12,.12) 20%,rgba(2,6,12,.20) 60%,rgba(2,6,12,.72) 100%)}
+.hex-veil{position:fixed;top:0;left:0;right:0;bottom:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(66% 58% at 50% 44%,rgba(3,7,14,0) 0%,rgba(3,7,14,.40) 64%,rgba(2,5,10,.80) 100%),
+    linear-gradient(180deg,rgba(2,6,12,.52) 0%,rgba(2,6,12,.14) 20%,rgba(2,6,12,.22) 60%,rgba(2,6,12,.74) 100%)}
+.hex-logo{position:fixed;left:50%;top:20%;width:280px;height:280px;transform:translate(-50%,-50%);
+  z-index:-1;pointer-events:none;display:flex;align-items:center;justify-content:center;opacity:1;
+  transition:opacity 1.6s ease-out .35s;will-change:transform}
+body.hex-on .hex-logo{opacity:1}
+.hex-logo-ring{position:absolute;inset:0;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,240,255,.09) 0%,rgba(226,240,255,.03) 54%,rgba(226,240,255,0) 74%);
+  border:1px solid rgba(236,246,255,.34);
+  box-shadow:0 0 60px rgba(200,228,255,.22),inset 0 0 44px rgba(200,228,255,.16)}
+.hex-logo-ring::after{content:'';position:absolute;inset:-18px;border-radius:50%;
+  border:1px solid rgba(226,240,255,.12)}
+.hex-logo-img{width:76px;height:76px;
+  background:url('assets/luan-icon.png') no-repeat center/contain;
+  filter:brightness(0) invert(1) drop-shadow(0 0 20px rgba(196,228,255,.95));
+  position:relative;z-index:1}
+@media(max-width:640px){
+  .hex-logo{width:190px;height:190px;top:17%}
+  .hex-logo-img{width:52px;height:52px;background-size:auto 52px}
+  body.hex-on .veil{background:
+    radial-gradient(78% 62% at 50% 42%,rgba(3,7,14,0) 0%,rgba(3,7,14,.44) 66%,rgba(2,5,10,.82) 100%),
+    linear-gradient(180deg,rgba(2,6,12,.56) 0%,rgba(2,6,12,.16) 20%,rgba(2,6,12,.24) 58%,rgba(2,6,12,.76) 100%)}
+}
+@media (prefers-reduced-motion:reduce){
+  #hexCanvas{transition:none}
+}
+
 </style>
 </head>
 <body>
@@ -381,7 +437,9 @@ header{position:relative}
   <span class="aurora aurora-2"></span>
   <span class="aurora aurora-3"></span>
 </div>
+<canvas id="hexCanvas" aria-hidden="true"></canvas>
 <div class="veil" aria-hidden="true"></div>
+<div class="hex-logo" aria-hidden="true"><span class="hex-logo-ring"></span><span class="hex-logo-img"></span></div>
 
 <div class="wrap">
 <header>
@@ -415,6 +473,10 @@ header{position:relative}
   </div>
 
   </div>
+
+<section class="hex-outro" aria-hidden="true">
+  <div class="outro-mark"><span class="outro-ring"></span><span class="outro-logo"></span></div>
+</section>
 
 <footer class="page-footer">
     数据来源：生意社（100ppi.com）· 我的钢铁网（mysteel.com）<br>
@@ -850,6 +912,316 @@ var products = u.products || [];
     var head = e.target.closest('.dsame-head');
     if (head) head.parentElement.classList.toggle('open');
   });
+})();
+</script>
+<script>
+/* ==================== r73 首页蜂窝鳞片球面背景（Canvas 2D，无外部依赖） ====================
+ * 参考 activetheory.net「The Lab」：巨大六边形鳞片球面内壁，金属/玻璃质感，绿橙蓝彩色光斑。
+ * 实现：Fibonacci 球面均匀采样六边形面片，从球心透视投影；三组彩色移动光源算亮度；
+ *      球体缓慢自转 + 鼠标视差 + 呼吸；中心由 CSS 叠加潞安 LOGO。
+ * 性能：片数按设备自适应（桌面 1150 / 移动 520），DPR 上限 1.5，掉帧自动降片。
+ */
+(function () {
+  var canvas = document.getElementById('hexCanvas');
+  if (!canvas || !canvas.getContext) return;
+
+  var ctx = canvas.getContext('2d', { alpha: true });
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var isMobile = Math.min(window.innerWidth, window.innerHeight) < 720;
+  var N = isMobile ? 520 : 1150;
+  var DPR = Math.min(window.devicePixelRatio || 1, 1.5);
+  var W = 0, H = 0, CX = 0, CY = 0, FOCAL = 0;
+  var R = 1.0; // 球半径（归一化）
+
+  // —— 预渲染六边形面片（12 个变体：4 亮度 × 3 色相） ——
+  var VARIANTS = 4, HUES = ['green', 'amber', 'blue'];
+  var HUE_RGB = {
+    green: [148, 236, 176],
+    amber: [252, 198, 118],
+    blue: [142, 196, 255]
+  };
+  var sprites = [];   // sprites[hi][vi]
+  var SPRITE_SIZE = 96; // 单张贴图边长（px），绘制时缩放
+
+  function buildSprites() {
+    sprites = [];
+    for (var h = 0; h < HUES.length; h++) {
+      sprites[h] = [];
+      for (var v = 0; v < VARIANTS; v++) {
+        var c = document.createElement('canvas');
+        c.width = c.height = SPRITE_SIZE;
+        var g = c.getContext('2d');
+        var cx = SPRITE_SIZE / 2, cy = SPRITE_SIZE / 2;
+        var rad = SPRITE_SIZE * 0.46;
+        var rgb = HUE_RGB[HUES[h]];
+        var lum = 0.16 + v * 0.22; // 0.16 / 0.38 / 0.60 / 0.82
+
+        // 六边形路径（尖顶朝上）
+        function hexPath(inset) {
+          var r = rad - inset;
+          g.beginPath();
+          for (var i = 0; i < 6; i++) {
+            var a = Math.PI / 2 + i * Math.PI / 3;
+            var x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r;
+            i ? g.lineTo(x, y) : g.moveTo(x, y);
+          }
+          g.closePath();
+        }
+
+        // 面片主体：中心亮、边缘暗（模拟弧面反光）
+        var gr = g.createRadialGradient(cx - rad * 0.18, cy - rad * 0.22, rad * 0.06, cx, cy, rad * 1.02);
+        gr.addColorStop(0, 'rgba(' + rgb[0] + ',' + rgb[1] + ',' + rgb[2] + ',' + Math.min(1, lum * 1.35) + ')');
+        gr.addColorStop(0.5, 'rgba(' + Math.round(rgb[0] * 0.72) + ',' + Math.round(rgb[1] * 0.72) + ',' + Math.round(rgb[2] * 0.72) + ',' + (lum * 0.72) + ')');
+        gr.addColorStop(1, 'rgba(10,15,22,' + (0.22 + lum * 0.18) + ')');
+        hexPath(2);
+        g.fillStyle = gr;
+        g.fill();
+
+        // 内侧高光圈（玻璃厚度）
+        g.lineWidth = 2.2;
+        g.strokeStyle = 'rgba(255,255,255,' + (0.10 + lum * 0.48) + ')';
+        hexPath(3.2);
+        g.stroke();
+
+        // 外侧暗缝，产生鳞片分离感
+        g.lineWidth = 2;
+        g.strokeStyle = 'rgba(2,6,12,0.85)';
+        hexPath(0.5);
+        g.stroke();
+
+        // 顶部斜向高光带
+        g.save();
+        hexPath(2);
+        g.clip();
+        var lg = g.createLinearGradient(cx - rad, cy - rad, cx + rad * 0.4, cy + rad * 0.6);
+        lg.addColorStop(0, 'rgba(255,255,255,' + (0.05 + lum * 0.28) + ')');
+        lg.addColorStop(0.45, 'rgba(255,255,255,0)');
+        g.fillStyle = lg;
+        g.fillRect(0, 0, SPRITE_SIZE, SPRITE_SIZE);
+        g.restore();
+
+        sprites[h][v] = c;
+      }
+    }
+  }
+
+  // —— 球面点（Fibonacci 采样） ——
+  var pts = [];
+  function buildPoints() {
+    pts = [];
+    var GA = Math.PI * (3 - Math.sqrt(5));
+    for (var i = 0; i < N; i++) {
+      var y = 1 - (i / (N - 1)) * 2;
+      var r = Math.sqrt(Math.max(0, 1 - y * y));
+      var th = GA * i;
+      pts.push({ x: Math.cos(th) * r, y: y, z: Math.sin(th) * r });
+    }
+  }
+
+  // —— 光源：3 组彩色光斑沿球面不同轨迹移动 ——
+  var lights = [
+    { rgb: 'green', az: 0.0, el: 0.15, sp: 0.13, r: 0.55, k: 1.00 },
+    { rgb: 'amber', az: 2.1, el: -0.25, sp: -0.09, r: 0.48, k: 0.85 },
+    { rgb: 'blue', az: 4.2, el: 0.45, sp: 0.07, r: 0.42, k: 0.80 }
+  ];
+
+  var t0 = performance.now();
+  var rot = 0, mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+  var frames = 0, acc = 0, lastT = 0, degraded = false;
+  var logoEl = document.querySelector('.hex-logo');
+  var outroEl = document.querySelector('.hex-outro');
+  var scrollP = 0, scrollTarget = 0;  // 滚动进度 0..1，驱动首页转场
+
+  function readScroll() {
+    var doc = document.documentElement;
+    var max = (doc.scrollHeight || 0) - window.innerHeight;
+    var outro = document.querySelector('.hex-outro');
+    if (outro) {
+      // 以「结尾专屏」中部为终点：滚到那里即播完转场，继续下滚保持定格
+      var endY = outro.offsetTop + outro.offsetHeight * 0.55 - window.innerHeight;
+      if (endY > 60) max = Math.min(max, endY);
+    }
+    var y = window.scrollY || doc.scrollTop || 0;
+    scrollTarget = max > 40 ? Math.min(1, Math.max(0, y / max)) : 0;
+    // 末段用类切换控制「背景 LOGO 淡出 / 结尾专屏 LOGO 定格」，不依赖动画帧
+    if (document.body) {
+      // 离开首屏后收起背景 LOGO，避免滚动中与单位卡重叠
+      document.body.classList.toggle('hex-far', scrollTarget > 0.10);
+      document.body.classList.toggle('hex-end', scrollTarget > 0.78);
+    }
+  }
+  function smoothStep(a, b, x) {
+    x = (x - a) / (b - a);
+    x = x < 0 ? 0 : (x > 1 ? 1 : x);
+    return x * x * (3 - 2 * x);
+  }
+
+  function resize() {
+    W = canvas.clientWidth || window.innerWidth;
+    H = canvas.clientHeight || window.innerHeight;
+    canvas.width = Math.floor(W * DPR);
+    canvas.height = Math.floor(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    CX = W / 2;
+    CY = H * 0.30;
+    FOCAL = Math.max(W, H) * 0.62;
+    readScroll();
+  }
+
+  function frame(now) {
+    if (!lastT) lastT = now;
+    var dt = Math.min((now - lastT) / 1000, 0.05);
+    lastT = now;
+    var t = (now - t0) / 1000;
+
+    // 帧率自适应降级
+    acc += dt; frames++;
+    if (frames >= 45) {
+      var avg = acc / frames;
+      if (avg > 0.030 && !degraded && pts.length > 400) {
+        degraded = true;
+        N = Math.max(420, Math.floor(pts.length * 0.55));
+        buildPoints();
+      }
+      acc = 0; frames = 0;
+    }
+
+    rot += dt * 0.052;
+    mouseX += (targetX - mouseX) * Math.min(1, dt * 3.2);
+    mouseY += (targetY - mouseY) * Math.min(1, dt * 3.2);
+
+    var breathe = 1 + Math.sin(t * 0.22) * 0.012;
+
+    // —— 滚动转场：镜头推进 → 鳞片散开 → 末尾定格 LOGO ——
+    scrollP += (scrollTarget - scrollP) * Math.min(1, dt * 5.0);
+    if (scrollP < 0.0004) scrollP = 0;
+    var push = smoothStep(0.25, 0.95, scrollP);     // 中后段相机向隧道深处推进
+    var spread = smoothStep(0.74, 0.96, scrollP);  // 末段鳞片沿径向被甩开
+    var fade = 1 - smoothStep(0.86, 1, scrollP);   // 结尾专屏里鳞片淡出
+    var logoP = smoothStep(0.78, 1, scrollP);      // LOGO 下移居中并放大定格
+    var focal = FOCAL * (1 + push * 1.05);
+
+    ctx.clearRect(0, 0, W, H);
+
+    // 球体整体旋转（绕 y）+ 微倾斜（鼠标视差）
+    var cosY = Math.cos(rot + mouseX * 0.28), sinY = Math.sin(rot + mouseX * 0.28);
+    var tilt = 0.16 + mouseY * 0.22;
+    var cosX = Math.cos(tilt), sinX = Math.sin(tilt);
+
+    // 光源方位
+    for (var li = 0; li < lights.length; li++) {
+      var L = lights[li];
+      L._az = L.az + t * L.sp;
+      L._n = {
+        x: Math.cos(L.el) * Math.cos(L._az),
+        y: Math.sin(L.el),
+        z: Math.cos(L.el) * Math.sin(L._az)
+      };
+    }
+
+    var visible = 0;
+    for (var i = 0; i < pts.length; i++) {
+      var p = pts[i];
+      // 绕 y 旋转
+      var x1 = p.x * cosY - p.z * sinY;
+      var z1 = p.x * sinY + p.z * cosY;
+      // 绕 x 倾斜
+      var y2 = p.y * cosX - z1 * sinX;
+      var z2 = p.y * sinX + z1 * cosX;
+
+      if (z2 <= 0.06) continue; // 只画朝向相机的半球
+
+      var invZ = 1 / z2;
+      var sx = CX + (x1 * R * focal * invZ) * breathe;
+      var sy = CY + (y2 * R * focal * invZ) * breathe;
+      if (sx < -120 || sx > W + 120 || sy < -120 || sy > H + 120) continue;
+
+      // 面法线 = 点本身（球面）
+      var nx = p.x, ny = p.y, nz = p.z;
+      var bestHue = 0, wsum = 0, acc2 = [0, 0, 0], maxDot = 0;
+      for (var k = 0; k < lights.length; k++) {
+        var Lk = lights[k];
+        var d = nx * Lk._n.x + ny * Lk._n.y + nz * Lk._n.z;
+        if (d <= 0) continue;
+        var w = Math.pow(d, 1.9) * Lk.k;
+        wsum += w;
+        if (w > maxDot) { maxDot = w; bestHue = k; }
+      }
+
+      // 深度衰减：球心方向更亮（z2 越大越靠近视点 → 越亮，形成隧道纵深）
+      var depth = 0.30 + z2 * 0.70;
+      var lum = Math.min(1, (0.10 + wsum * 0.95) * depth);
+      var vi = Math.min(VARIANTS - 1, Math.max(0, Math.round(lum * (VARIANTS - 1))));
+      var alpha = 0.26 + Math.min(0.56, wsum * 0.86) * (0.58 + depth * 0.42);
+
+      // 六边形外接半径：控制在相邻点间距量级（否则会糊成一团）
+      var size = R * focal * invZ * 0.052 * breathe;
+      if (size < 1.2) continue;
+
+      // 散开：每片沿自身径向向外推，个体幅度不同，形成穿隧时被甩开的感觉
+      if (spread > 0) {
+        var ddx = sx - CX, ddy = sy - CY;
+        var off = spread * (0.60 + (i % 23) / 23 * 0.85);
+        sx += ddx * off;
+        sy += ddy * off;
+        size *= 1 - spread * 0.34;
+      }
+      if (sx < -160 || sx > W + 160 || sy < -160 || sy > H + 160) { visible++; continue; }
+
+      ctx.globalAlpha = Math.max(0, Math.min(0.95, alpha * fade));
+      ctx.drawImage(sprites[bestHue][vi], sx - size, sy - size, size * 2, size * 2);
+      visible++;
+    }
+    ctx.globalAlpha = 1;
+
+    // 隧道中心柔光：增强纵深与参考图的“核心发光”，末尾随 LOGO 定格一起增强
+    var glowR = Math.max(W, H) * (0.34 + logoP * 0.22);
+    var glow = ctx.createRadialGradient(CX, CY, 0, CX, CY, glowR);
+    glow.addColorStop(0, 'rgba(186,214,255,' + (0.13 + logoP * 0.11).toFixed(3) + ')');
+    glow.addColorStop(0.45, 'rgba(120,170,235,' + (0.05 + logoP * 0.04).toFixed(3) + ')');
+    glow.addColorStop(1, 'rgba(120,170,235,0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, W, H);
+
+    // 背景 LOGO 与结尾专屏 LOGO 的切换由 body.hex-end 类控制（见 readScroll），此处只留中心光晕
+
+    if (!reduce) requestAnimationFrame(frame);
+  }
+
+  function init() {
+    buildSprites();
+    buildPoints();
+    resize();
+    window.addEventListener('resize', function () {
+      clearTimeout(window._hexResize);
+      window._hexResize = setTimeout(resize, 160);
+    });
+    window.addEventListener('mousemove', function (e) {
+      targetX = (e.clientX / window.innerWidth - 0.5) * 2;
+      targetY = (e.clientY / window.innerHeight - 0.5) * 2;
+    }, { passive: true });
+    window.addEventListener('scroll', readScroll, { passive: true });
+    readScroll();
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) lastT = 0;
+    });
+    if (reduce) {
+      // 静态一帧即可
+      frame(performance.now());
+      canvas.classList.add('is-static');
+    } else {
+      requestAnimationFrame(frame);
+    }
+    canvas.classList.add('is-live');
+    document.body.classList.add('hex-on');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
 </script>
 </body>

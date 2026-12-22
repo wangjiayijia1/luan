@@ -1,15 +1,15 @@
 {
-  "lastUpdate": "2026-12-22 14:02:41",
+  "lastUpdate": "2026-12-11 22:31:31",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1770.0,
+      "price": 1752.5,
       "unit": "元/吨",
-      "change": 4.94,
-      "changePct": 0.28,
-      "weekPct": 1.0,
-      "trend": "up",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.29,
+      "trend": "down",
       "tag": "product"
     }
   ],
@@ -17,11 +17,11 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1026.0,
       "unit": "元/吨",
-      "change": 9.88,
-      "changePct": 0.93,
-      "weekPct": 2.98,
+      "change": 1.95,
+      "changePct": 0.19,
+      "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
     }
@@ -107,29 +107,6 @@
       "note": "华东同业，港口下水价与山东出厂价的价差是其竞争力来源。"
     }
   ],
-  "news": [
-    {
-      "date": "2026-12-22",
-      "time": "13:19",
-      "category": "行业快讯",
-      "title": "生意社：12月22日山东瑞星尿素价格动态",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673567.html",
-      "commodity": "尿素",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "09:33",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：江昕科技轮胎扩产 提振炭黑需求预期",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673509.html",
-      "commodity": "",
-      "sourceTag": "市场行情",
-      "priority": true,
-      "autoFetched": true
-    }
-  ],
+  "news": [],
   "aiAnalysis": null
 }
