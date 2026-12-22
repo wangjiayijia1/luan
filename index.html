@@ -929,8 +929,8 @@ var products = u.products || [];
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var isMobile = Math.min(window.innerWidth, window.innerHeight) < 720;
-  var N = isMobile ? 520 : 1150;
-  var DPR = Math.min(window.devicePixelRatio || 1, 1.5);
+  var N = isMobile ? 420 : 900;
+  var DPR = Math.min(window.devicePixelRatio || 1, 1.25);
   var W = 0, H = 0, CX = 0, CY = 0, FOCAL = 0;
   var R = 1.0; // 球半径（归一化）
 
