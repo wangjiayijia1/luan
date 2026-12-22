@@ -1,0 +1,73 @@
+{
+  "lastUpdate": "2026-12-22 13:17:50",
+  "products": [],
+  "rawMaterials": [
+    {
+      "name": "尿素",
+      "formula": "CO(NH2)2",
+      "price": 1770.0,
+      "unit": "元/吨",
+      "change": 4.94,
+      "changePct": 0.28,
+      "weekPct": 1.0,
+      "trend": "up",
+      "tag": "raw"
+    },
+    {
+      "name": "磷酸一铵",
+      "formula": "NH4H2PO4",
+      "price": 3593.33,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": -0.83,
+      "trend": "down",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "史丹利农业集团",
+      "location": "山东临沂",
+      "products": [
+        "复合肥",
+        "缓控释肥"
+      ],
+      "capacity": "高塔造粒规模化产能",
+      "status": "以高塔硝基与硫基复合肥为主，随原料跟调。",
+      "note": "华北复合肥价格主要参照方之一。"
+    },
+    {
+      "name": "新洋丰农业科技",
+      "location": "湖北荆门",
+      "products": [
+        "复合肥",
+        "磷酸一铵"
+      ],
+      "capacity": "磷复肥一体化",
+      "status": "磷铵自供，成本端抗波动能力强。",
+      "note": "华中复合肥主力，与丰喜复肥在华北渠道竞争。"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-22",
+      "time": "09:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：江昕科技轮胎扩产 提振炭黑需求预期",
+      "url": "https://www.100ppi.com/news/detail-20261222-6673509.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
+  "aiAnalysis": null
+}

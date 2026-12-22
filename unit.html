@@ -584,6 +584,11 @@ a.news-item-title:hover{color:var(--c-primary)}
 .modal-price span{font-size:14px;font-weight:400;color:var(--c-text-dim)}
 .modal-change{font-size:13px;margin-top:4px}
 .modal-chart-wrap{background:var(--c-bg);border-radius:8px;padding:16px;margin-bottom:16px}
+.modal-process{background:linear-gradient(180deg,#fbfcff,#f6f9ff);border-radius:14px;padding:14px 16px;margin:14px 0 4px;border:1px solid #e8eefb}
+.modal-process-title{font-size:13px;font-weight:700;color:#2b3a55;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.modal-process-title::before{content:'';width:3px;height:13px;border-radius:2px;background:#3457a6}
+.modal-process-body{font-size:13px;color:#43536d;line-height:1.6}
+.modal-process-meta{font-size:11px;color:#8b96ab;margin-top:6px}
 .modal-chart{width:100%;height:280px;display:block;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}
 .modal-chart.dragging{cursor:grabbing}
 /* 打开弹窗时趋势线自下而上“升起” */
@@ -1310,6 +1315,25 @@ function appendProcessChips(gridId,list,priced){
   return rest.length;
 }
 
+/* 产能卡：data 中没有价格的品种（含全部产能品种）在产品区以产能卡补齐 */
+function appendCapacityCards(gridId,items,priced){
+  var g=document.getElementById(gridId);
+  if(!g||!items||!items.length) return 0;
+  var names=(priced||[]).map(function(x){return x.name||x.n||"";});
+  var rest=items.filter(function(it){return names.indexOf(it.n)<0;});
+  if(!rest.length) return 0;
+  rest.forEach(function(it){
+    var d=document.createElement("div");
+    d.className="price-card flat cap-only";
+    d.innerHTML='<div class="pc-head"><div class="pc-name">'+it.n+'</div><div class="pc-tag pc-tag-product">产品</div></div>'+
+      '<div class="pc-price">'+it.cap+'<span>万吨/年</span></div>'+
+      '<div class="pc-formula">'+it.p+'</div>'+
+      '<div class="pc-hint">产能数据 · 价格待接入</div>';
+    g.appendChild(d);
+  });
+  return rest.length;
+}
+
 function renderAllPriceCards(){
   document.getElementById("productGrid").innerHTML=products.map(renderPriceCard).join("");
   document.getElementById("rawGrid").innerHTML=rawMaterials.map(renderPriceCard).join("");
@@ -1317,7 +1341,10 @@ function renderAllPriceCards(){
   var _pu=window.UNIT||{};
   var _exR=appendProcessChips("rawGrid",_pu.raws,rawMaterials);
   var _exM=appendProcessChips("midGrid",_pu.aux,intermediates);
-  document.getElementById("productCount").textContent="("+products.length+"\u79cd)";
+  var _cap=appendCapacityCards("productGrid",_pu.items,products);
+  var _pcTxt=products.length?products.length+"\u79cd":"";
+  if(_cap>0) _pcTxt+=(_pcTxt?" · ":"")+_cap+"\u79cd产能";
+  document.getElementById("productCount").textContent="("+_pcTxt+")";
   document.getElementById("rawCount").textContent="("+(rawMaterials.length+_exR)+"\u79cd)";
   document.getElementById("midCount").textContent="("+(intermediates.length+_exM)+"\u79cd)";
 const allItems=[...products,...rawMaterials,...intermediates];
@@ -1743,6 +1770,27 @@ function showTrendModal(item){
       '<div class="modal-alert-head"><span class="modal-alert-icon">'+icon+'</span><span class="modal-alert-title">'+a.title+'</span></div>'+
       '<div class="modal-alert-body">'+a.body+'</div>'+tagsHTML+'</div>';
   }
+  // 工艺流程：按产品名匹配本单位产能表品种（含别名），无匹配则不显示
+  let processHTML="";
+  (function(){
+    const u0=window.UNIT||{}, list=u0.items||[];
+    const alias={"尼龙6切片":"聚酰胺6","液氨":"合成氨","60%硝酸":"硝酸","硝酸铵":"硝酸","硝铵":"硝酸铵"};
+    let hit=null;
+    for(let i=0;i<list.length;i++){ if(list[i].n===item.name){ hit=list[i]; break; } }
+    if(!hit){
+      const k=alias[item.name];
+      if(k){ for(let i=0;i<list.length;i++){ if(list[i].n===k){ hit=list[i]; break; } } }
+    }
+    if(hit){
+      const cap=hit.cap||hit.capacity||"—";
+      processHTML='<div class="modal-process">'+
+        '<div class="modal-process-title">该产品工艺流程</div>'+
+        '<div class="modal-process-body">'+hit.p+'</div>'+
+        '<div class="modal-process-meta">本单位产能 '+cap+' 万吨/年</div>'+
+      '</div>';
+    }
+  })();
+
   document.getElementById("modalContent").innerHTML=
     '<div class="modal-head"><div><div class="modal-title">'+item.name+'</div><div class="modal-formula">'+item.formula+'</div></div>'+
     '<div style="text-align:right"><div class="modal-price">'+item.price.toLocaleString()+'<span>'+item.unit+'</span></div>'+
@@ -1753,6 +1801,7 @@ function showTrendModal(item){
     '<div class="modal-chart-wrap"><canvas class="modal-chart" id="trendCanvas"></canvas></div>'+
     '<div class="modal-chart-label" style="text-align:center;font-size:11px;color:var(--c-text-dim);margin-top:4px">'+(isReal?'\u25cf \u771f\u5b9e\u5386\u53f2\u6570\u636e':'\u25cb \u6a21\u62df\u8d8b\u52bf\uff08\u5f85\u5386\u53f2\u6570\u636e\u79ef\u7d2f\uff09')+' \u00b7 \u865a\u7ebf\u4e3a\u7ebf\u6027\u56de\u5f52\u9884\u6d4b\uff0c\u4ec5\u4f9b\u53c2\u8003</div>'+
     '<div class="modal-stats" id="trendStats"></div>'+
+    processHTML+
     '<div class="modal-ai-analysis">'+
       '<div class="modal-ai-title"><span class="ai-icon">\u26a1</span><span class="ai-label">AI \u4ef7\u683c\u6ce2\u52a8\u5206\u6790</span></div>'+
       '<div class="modal-ai-content" id="trendAIContent"></div>'+
@@ -2389,7 +2438,7 @@ function checkDataDelay(){
     const last=new Date(priceData.lastUpdate.replace(/-/g,'/'));
     const now=new Date();
     const diffHours=(now-last)/(1000*60*60);
-    if(diffHours>24){
+    if(diffHours>36){
       const existing=document.getElementById('delayBanner');
       if(existing) return;
       const banner=document.createElement('div');

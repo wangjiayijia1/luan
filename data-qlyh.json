@@ -1,15 +1,15 @@
 {
-  "lastUpdate": "2026-12-21 04:31:30",
+  "lastUpdate": "2026-12-11 22:31:31",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1767.5,
+      "price": 1752.5,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 1.0,
-      "trend": "up",
+      "weekPct": -0.29,
+      "trend": "down",
       "tag": "product"
     }
   ],
@@ -17,11 +17,11 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1062.75,
+      "price": 1026.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": 2.98,
+      "change": 1.95,
+      "changePct": 0.19,
+      "weekPct": 0.2,
       "trend": "up",
       "tag": "raw"
     }
@@ -107,29 +107,6 @@
       "note": "华东同业，港口下水价与山东出厂价的价差是其竞争力来源。"
     }
   ],
-  "news": [
-    {
-      "date": "2026-12-21",
-      "time": "09:34",
-      "category": "安全事故",
-      "title": "法国赛峰集团一工厂火灾  3 至 4 人轻伤",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667859.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "09:10",
-      "category": "装置检修",
-      "title": "山东一套90万吨/年的乙二醇装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667861.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    }
-  ],
+  "news": [],
   "aiAnalysis": null
 }

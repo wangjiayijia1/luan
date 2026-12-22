@@ -1,0 +1,62 @@
+{
+  "lastUpdate": "2026-12-22 13:17:33",
+  "products": [
+    {
+      "name": "氯化石蜡",
+      "formula": "C15H26Cl6·近似",
+      "price": 4500.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "山东隆汇化工",
+      "location": "山东济南",
+      "products": [
+        "氯化石蜡",
+        "石蜡"
+      ],
+      "capacity": "氯化石蜡常规产能",
+      "status": "行业报价中心常驻报价商，价格随液氯波动。",
+      "note": "华东氯化石蜡主要供应方之一，出厂价是区域参考。"
+    },
+    {
+      "name": "济宁铭优化工",
+      "location": "山东济宁",
+      "products": [
+        "氯化石蜡",
+        "全精炼石蜡"
+      ],
+      "capacity": "蜡类深加工",
+      "status": "以蜡类深加工为主，氯化石蜡随行就市。",
+      "note": "与精蜡公司在华北蜡类客户上重叠。"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-22",
+      "time": "09:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：江昕科技轮胎扩产 提振炭黑需求预期",
+      "url": "https://www.100ppi.com/news/detail-20261222-6673509.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
+  "aiAnalysis": null
+}

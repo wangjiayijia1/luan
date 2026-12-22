@@ -1,0 +1,62 @@
+{
+  "lastUpdate": "2026-12-22 13:17:46",
+  "products": [],
+  "rawMaterials": [
+    {
+      "name": "基础油",
+      "formula": "Base Oil",
+      "price": 7900.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "raw"
+    }
+  ],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "中国石化长城润滑油",
+      "location": "北京",
+      "products": [
+        "润滑油",
+        "基础油"
+      ],
+      "capacity": "国内头部调和产能",
+      "status": "车用与工业油全覆盖，基础油外采比例高。",
+      "note": "国产润滑油价格标杆，调价带动行业跟涨跟跌。"
+    },
+    {
+      "name": "中国石油昆仑润滑油",
+      "location": "辽宁大连",
+      "products": [
+        "润滑油",
+        "基础油"
+      ],
+      "capacity": "大型调和基地",
+      "status": "依托炼厂基础油自供，成本优势明显。",
+      "note": "与太行润滑油在工业油渠道上竞争。"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-22",
+      "time": "09:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：江昕科技轮胎扩产 提振炭黑需求预期",
+      "url": "https://www.100ppi.com/news/detail-20261222-6673509.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
+  "aiAnalysis": null
+}

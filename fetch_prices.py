@@ -22,7 +22,7 @@ import re
 import signal
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from urllib.request import urlopen, Request
 from urllib.error import URLError, HTTPError
 
@@ -284,6 +284,7 @@ VANE_SOURCES = {
         "vid": 758,
     },
     "\u786b\u94f5": {"url": "https://www.100ppi.com/vane/detail-741.html", "vid": 741},
+    "\u785d\u9178\u94f5": {"url": "https://www.100ppi.com/vane/detail-967.html", "vid": 967},
     "\u786b\u9178": {"url": "https://www.100ppi.com/vane/detail-236.html", "vid": 236},
     "\u786b\u78fa": {"url": "https://www.100ppi.com/vane/detail-427.html", "vid": 427},
     "\u52a8\u529b\u7164": {
@@ -343,6 +344,7 @@ PRODUCT_META = {
     },
     "\u5408\u6210\u6c28": {"formula": "NH3", "unit": "\u5143/\u5428", "tag": "product"},
     "\u785d\u9178": {"formula": "HNO3", "unit": "\u5143/\u5428", "tag": "product"},
+    "\u785d\u9178\u94f5": {"formula": "NH4NO3", "unit": "\u5143/\u5428", "tag": "product"},
     "60%\u785d\u9178": {
         "formula": "HNO3 60%\u00b7\u6298\u7b97",
         "unit": "\u5143/\u5428",
@@ -372,6 +374,7 @@ PRODUCTS_ORDER = [
     "\u5c3c\u9f996\u5207\u7247",
     "\u5408\u6210\u6c28",
 "\u785d\u9178",
+    "\u785d\u9178\u94f5",
     "60%\u785d\u9178",
     "\u53cc\u6c27\u6c34",
     "\u786b\u9178",
@@ -1247,6 +1250,79 @@ def _fetch_page_with_cookie(url):
         return ""
 
 
+def parse_mprice_list(html):
+    """解析报价中心(plist)页面：取最新交易日全部厂家报价的中位数作为参考价。"""
+    import statistics as _st
+
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S)
+    samples = []
+    for r in rows:
+        m = re.search(r"([\d,]+(?:\.\d+)?)\s*元/吨", r)
+        d = re.search(r"(20\d{2}-\d{2}-\d{2})", r)
+        if m and d:
+            samples.append((d.group(1), float(m.group(1).replace(",", ""))))
+    if not samples:
+        return None
+    latest = max(x[0] for x in samples)
+    vals = [v for dd, v in samples if dd == latest]
+    return {
+        "date": latest,
+        "samples": len(vals),
+        "median": round(_st.median(vals), 2),
+        "min": min(vals),
+        "max": max(vals),
+    }
+
+
+def fetch_mprice_prices(cfg_map, existing=None):
+    """按报价中心(plist)抓厂家挂牌价，取当日中位价。
+
+    参数 cfg_map: {品种名: plist 品类 id}
+    返回 {品种名: price dict}，与 vane 抓取结果同结构。
+    """
+    existing_map = {}
+    if existing:
+        for it in (
+            existing.get("products", [])
+            + existing.get("rawMaterials", [])
+            + existing.get("intermediates", [])
+        ):
+            if it.get("name"):
+                existing_map[it["name"]] = it.get("price")
+
+    out = {}
+    for name, pid in (cfg_map or {}).items():
+        try:
+            url = "https://www.100ppi.com/mprice/plist-1-%s-1.html" % pid
+            html = _fetch_page_with_cookie(url)
+            if not html:
+                print("    [SKIP] %s (mprice): empty page" % name)
+                continue
+            r = parse_mprice_list(html)
+            if not r:
+                print("    [SKIP] %s (mprice): no quote rows" % name)
+                continue
+            price = r["median"]
+            prev = existing_map.get(name)
+            change = round(price - prev, 2) if prev else 0.0
+            pct = round(change / prev * 100, 2) if prev else 0.0
+            out[name] = {
+                "price": price,
+                "change": change,
+                "changePct": pct,
+                "weekPct": 0.0,
+                "trend": "up" if change > 0 else ("down" if change < 0 else "flat"),
+            }
+            print(
+                "    [OK] %s(mprice): %s 中位价 / %d 条报价 %s / 区间 %s-%s"
+                % (name, price, r["samples"], r["date"], r["min"], r["max"])
+            )
+        except Exception as e:
+            print("    %s (mprice): ERROR %s" % (name, e))
+        time.sleep(0.2)
+    return out
+
+
 def _classify_news(title):
     """Classify a news title into a category."""
     for category, keywords in NEWS_CATEGORY_KEYWORDS.items():
@@ -1571,7 +1647,7 @@ def build_data(prices, existing, news_items=None):
     ai_analysis = generate_ai_analysis(prices, data_for_ai)
 
     return {
-        "lastUpdate": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "lastUpdate": datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S"),
         "products": products,
         "rawMaterials": rawMaterials,
         "intermediates": intermediates,
@@ -2071,6 +2147,82 @@ UNIT_CONFIGS = {
         "data_file": "data-fxhg.json",
         "history_file": "price_history_fxhg.json",
     },
+    "jl": {
+        "meta": {
+            "氯化石蜡": {"formula": "C15H26Cl6·近似", "unit": "元/吨", "tag": "product"},
+        },
+        "products": ["氯化石蜡"],
+        "raw": [],
+        "mid": [],
+        "vane": {},
+        "mprice": {"氯化石蜡": 1273},
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "山东隆汇化工", "location": "山东济南", "products": ["氯化石蜡", "石蜡"], "capacity": "氯化石蜡常规产能", "status": "行业报价中心常驻报价商，价格随液氯波动。", "note": "华东氯化石蜡主要供应方之一，出厂价是区域参考。"},
+            {"name": "济宁铭优化工", "location": "山东济宁", "products": ["氯化石蜡", "全精炼石蜡"], "capacity": "蜡类深加工", "status": "以蜡类深加工为主，氯化石蜡随行就市。", "note": "与精蜡公司在华北蜡类客户上重叠。"}
+        ],
+        "data_file": "data-jl.json",
+        "history_file": "price_history_jl.json",
+    },
+    "td": {
+        "meta": {
+            "航空煤油": {"formula": "Jet A-1 / 3号喷气燃料", "unit": "元/吨", "tag": "product"},
+        },
+        "products": ["航空煤油"],
+        "raw": [],
+        "mid": [],
+        "vane": {},
+        "mprice": {"航空煤油": 10151},
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "中石化镇海炼化", "location": "浙江宁波", "products": ["航空煤油", "柴油"], "capacity": "大型炼化一体化", "status": "喷气燃料主力生产商，出口与内销并行。", "note": "华东航空煤油主要供应方，出厂价影响全国基准。"},
+            {"name": "中石油兰州石化", "location": "甘肃兰州", "products": ["航空煤油", "润滑油"], "capacity": "西北炼化基地", "status": "西北喷气燃料主力，配套机场供油。", "note": "西北区域航空煤油价格参照之一。"}
+        ],
+        "data_file": "data-td.json",
+        "history_file": "price_history_td.json",
+    },
+    "thl": {
+        "meta": {
+            "基础油": {"formula": "Base Oil", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": [],
+        "raw": ["基础油"],
+        "mid": [],
+        "vane": {},
+        "mprice": {"基础油": 1781},
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "中国石化长城润滑油", "location": "北京", "products": ["润滑油", "基础油"], "capacity": "国内头部调和产能", "status": "车用与工业油全覆盖，基础油外采比例高。", "note": "国产润滑油价格标杆，调价带动行业跟涨跟跌。"},
+            {"name": "中国石油昆仑润滑油", "location": "辽宁大连", "products": ["润滑油", "基础油"], "capacity": "大型调和基地", "status": "依托炼厂基础油自供，成本优势明显。", "note": "与太行润滑油在工业油渠道上竞争。"}
+        ],
+        "data_file": "data-thl.json",
+        "history_file": "price_history_thl.json",
+    },
+    "fxff": {
+        "meta": {
+            "尿素": {"formula": "CO(NH2)2", "unit": "元/吨", "tag": "raw"},
+            "磷酸一铵": {"formula": "NH4H2PO4", "unit": "元/吨", "tag": "raw"},
+        },
+        "products": [],
+        "raw": ["尿素", "磷酸一铵"],
+        "mid": [],
+        "vane": {
+            "尿素": {"url": "https://www.100ppi.com/vane/detail-89.html", "vid": 89},
+            "磷酸一铵": {"url": "https://www.100ppi.com/vane/detail-785.html", "vid": 785},
+        },
+        "mprice": {},
+        "subsite": {},
+        "news": {},
+        "peer_plants": [
+            {"name": "史丹利农业集团", "location": "山东临沂", "products": ["复合肥", "缓控释肥"], "capacity": "高塔造粒规模化产能", "status": "以高塔硝基与硫基复合肥为主，随原料跟调。", "note": "华北复合肥价格主要参照方之一。"},
+            {"name": "新洋丰农业科技", "location": "湖北荆门", "products": ["复合肥", "磷酸一铵"], "capacity": "磷复肥一体化", "status": "磷铵自供，成本端抗波动能力强。", "note": "华中复合肥主力，与丰喜复肥在华北渠道竞争。"}
+        ],
+        "data_file": "data-fxff.json",
+        "history_file": "price_history_fxff.json",
+    },
     "xjgt": {
         "meta": {
             "甲醇": {"formula": "CH4O", "unit": "元/吨", "tag": "product"},
@@ -2160,6 +2312,14 @@ def main():
     if gas_prices:
         prices.update(gas_prices)
         print(f"  Merged gas prices: {', '.join(gas_prices.keys())}")
+
+    # 合并报价中心(mprice)厂家挂牌价（无生意社基准价的品种）
+    mp_cfg = (UNIT_CONFIGS.get(unit) or {}).get("mprice", {})
+    if mp_cfg:
+        print("  Fetching mprice quotes...")
+        mp_prices = fetch_mprice_prices(mp_cfg, existing)
+        if mp_prices:
+            prices.update(mp_prices)
 
     print(f"\nResult: {len(prices)} fetched, {len(failed)} failed")
     if failed:

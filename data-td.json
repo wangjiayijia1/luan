@@ -1,0 +1,62 @@
+{
+  "lastUpdate": "2026-12-22 13:17:46",
+  "products": [
+    {
+      "name": "航空煤油",
+      "formula": "Jet A-1 / 3号喷气燃料",
+      "price": 8000.0,
+      "unit": "元/吨",
+      "change": 0.0,
+      "changePct": 0.0,
+      "weekPct": 0.0,
+      "trend": "flat",
+      "tag": "product"
+    }
+  ],
+  "rawMaterials": [],
+  "intermediates": [],
+  "defaultCosts": {
+    "h2": 1.5,
+    "steam": 220,
+    "power": 0.55
+  },
+  "profitLines": [],
+  "peerPlants": [
+    {
+      "name": "中石化镇海炼化",
+      "location": "浙江宁波",
+      "products": [
+        "航空煤油",
+        "柴油"
+      ],
+      "capacity": "大型炼化一体化",
+      "status": "喷气燃料主力生产商，出口与内销并行。",
+      "note": "华东航空煤油主要供应方，出厂价影响全国基准。"
+    },
+    {
+      "name": "中石油兰州石化",
+      "location": "甘肃兰州",
+      "products": [
+        "航空煤油",
+        "润滑油"
+      ],
+      "capacity": "西北炼化基地",
+      "status": "西北喷气燃料主力，配套机场供油。",
+      "note": "西北区域航空煤油价格参照之一。"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-22",
+      "time": "09:33",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：江昕科技轮胎扩产 提振炭黑需求预期",
+      "url": "https://www.100ppi.com/news/detail-20261222-6673509.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
+  "aiAnalysis": null
+}
