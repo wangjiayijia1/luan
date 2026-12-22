@@ -1,15 +1,15 @@
 {
-  "lastUpdate": "2026-12-11 22:31:31",
+  "lastUpdate": "2026-12-22 17:31:48",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1752.5,
+      "price": 1770.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": -0.29,
-      "trend": "down",
+      "change": 9.86,
+      "changePct": 0.56,
+      "weekPct": 1.0,
+      "trend": "up",
       "tag": "product"
     }
   ],
@@ -17,11 +17,11 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1026.0,
+      "price": 1072.75,
       "unit": "元/吨",
-      "change": 1.95,
-      "changePct": 0.19,
-      "weekPct": 0.2,
+      "change": 9.88,
+      "changePct": 0.93,
+      "weekPct": 2.98,
       "trend": "up",
       "tag": "raw"
     }

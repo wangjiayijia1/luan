@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-22 13:36:58",
+  "lastUpdate": "2026-12-22 17:26:56",
   "products": [
     {
       "name": "硝酸",
@@ -28,8 +28,8 @@
       "formula": "CH4N2O",
       "price": 1770.0,
       "unit": "元/吨",
-      "change": 4.94,
-      "changePct": 0.28,
+      "change": 9.86,
+      "changePct": 0.56,
       "weekPct": 1.0,
       "trend": "up",
       "tag": "product"
@@ -41,8 +41,8 @@
       "formula": "NH3(l)",
       "price": 2606.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 16.58,
+      "changePct": 0.64,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "raw"
@@ -52,8 +52,8 @@
       "formula": "H2SO4",
       "price": 1077.5,
       "unit": "元/吨",
-      "change": -35.05,
-      "changePct": -3.15,
+      "change": -12.65,
+      "changePct": -1.16,
       "weekPct": -3.26,
       "trend": "down",
       "tag": "raw"
@@ -169,12 +169,45 @@
   "news": [
     {
       "date": "2026-12-22",
-      "time": "13:19",
+      "time": "16:46",
       "category": "行业快讯",
-      "title": "生意社：12月22日山东瑞星尿素价格动态",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673567.html",
-      "commodity": "尿素",
-      "sourceTag": "企业报价",
+      "title": "PriceSeek提醒：恒轩新能源磷酸铁产能满负荷超额完成年目标",
+      "url": "https://www.100ppi.com/news/detail-20261222-6679224.html",
+      "commodity": "磷酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-22",
+      "time": "16:37",
+      "category": "行业快讯",
+      "title": "恒轩新能源磷酸铁年产能10万吨生产线满负荷",
+      "url": "https://www.100ppi.com/news/detail-20261222-6679219.html",
+      "commodity": "磷酸",
+      "sourceTag": "装置动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-22",
+      "time": "14:45",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月22日安徽硝酸市场弱势整理价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261222-6678830.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-22",
+      "time": "14:35",
+      "category": "行业快讯",
+      "title": "12月22日安徽硝酸市场行情动态",
+      "url": "https://www.100ppi.com/news/detail-20261222-6678821.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     },
@@ -285,50 +318,6 @@
       "url": "https://www.100ppi.com/news/detail-20261222-6673549.html",
       "commodity": "液氨",
       "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "09:33",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：江昕科技轮胎扩产 提振炭黑需求预期",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673509.html",
-      "commodity": "",
-      "sourceTag": "市场行情",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "09:26",
-      "category": "行业快讯",
-      "title": "生意社：12月22日河北地区硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673506.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "09:25",
-      "category": "行业快讯",
-      "title": "生意社：12月22日兴化集团硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673504.html",
-      "commodity": "硝酸",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "09:24",
-      "category": "行业快讯",
-      "title": "生意社：12月22日中冀正元硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673503.html",
-      "commodity": "硝酸",
-      "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
     },
@@ -822,6 +811,17 @@
       "category": "行业快讯",
       "title": "12月1日安徽硝酸市场行情动态",
       "url": "https://www.100ppi.com/news/detail-20261201-6571528.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-11-30",
+      "time": "14:47",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：江苏硝酸供应偏紧 价格上调50元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261130-6565371.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,
