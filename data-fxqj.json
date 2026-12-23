@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22 17:28:04",
+  "lastUpdate": "2026-12-23 13:10:08",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1770.0,
+      "price": 1780.0,
       "unit": "元/吨",
-      "change": 9.86,
+      "change": 9.91,
       "changePct": 0.56,
       "weekPct": 1.0,
       "trend": "up",
@@ -15,9 +15,9 @@
     {
       "name": "液化天然气",
       "formula": "LNG",
-      "price": 6198.0,
+      "price": 6422.0,
       "unit": "元/吨",
-      "change": 215.95,
+      "change": 223.76,
       "changePct": 3.61,
       "weekPct": -1.01,
       "trend": "down",
@@ -26,10 +26,10 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2606.67,
+      "price": 2623.33,
       "unit": "元/吨",
-      "change": 16.58,
-      "changePct": 0.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "product"
@@ -39,9 +39,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -52,9 +52,9 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1090.0,
+      "price": 1076.67,
       "unit": "元/吨",
-      "change": -13.46,
+      "change": -13.3,
       "changePct": -1.22,
       "weekPct": -4.32,
       "trend": "down",
@@ -142,6 +142,17 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-22",
       "time": "10:43",

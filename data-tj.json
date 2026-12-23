@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-22 17:26:56",
+  "lastUpdate": "2026-12-23 13:09:09",
   "products": [
     {
       "name": "硝酸",
@@ -26,9 +26,9 @@
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1770.0,
+      "price": 1780.0,
       "unit": "元/吨",
-      "change": 9.86,
+      "change": 9.91,
       "changePct": 0.56,
       "weekPct": 1.0,
       "trend": "up",
@@ -39,10 +39,10 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2606.67,
+      "price": 2623.33,
       "unit": "元/吨",
-      "change": 16.58,
-      "changePct": 0.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "raw"
@@ -50,9 +50,9 @@
     {
       "name": "硫酸",
       "formula": "H2SO4",
-      "price": 1077.5,
+      "price": 1065.0,
       "unit": "元/吨",
-      "change": -12.65,
+      "change": -12.5,
       "changePct": -1.16,
       "weekPct": -3.26,
       "trend": "down",
@@ -63,8 +63,8 @@
       "formula": "H3PO4",
       "price": 7616.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -35.2,
+      "changePct": -0.46,
       "weekPct": -0.61,
       "trend": "down",
       "tag": "raw"
@@ -76,8 +76,8 @@
       "formula": "NH4H2PO4",
       "price": 3593.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -26.79,
+      "changePct": -0.74,
       "weekPct": -0.83,
       "trend": "down",
       "tag": "mid"
@@ -168,24 +168,46 @@
   ],
   "news": [
     {
-      "date": "2026-12-22",
-      "time": "16:46",
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:47",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：恒轩新能源磷酸铁产能满负荷超额完成年目标",
-      "url": "https://www.100ppi.com/news/detail-20261222-6679224.html",
-      "commodity": "磷酸",
+      "title": "生意社：12月23日山东地区硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680006.html",
+      "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     },
     {
-      "date": "2026-12-22",
-      "time": "16:37",
+      "date": "2026-12-23",
+      "time": "09:46",
       "category": "行业快讯",
-      "title": "恒轩新能源磷酸铁年产能10万吨生产线满负荷",
-      "url": "https://www.100ppi.com/news/detail-20261222-6679219.html",
-      "commodity": "磷酸",
-      "sourceTag": "装置动态",
+      "title": "生意社：12月23日兴化集团硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680005.html",
+      "commodity": "硝酸",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:46",
+      "category": "行业快讯",
+      "title": "生意社：12月23日中冀正元硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680003.html",
+      "commodity": "硝酸",
+      "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
     },
@@ -800,28 +822,6 @@
       "category": "行业快讯",
       "title": "12月2日山东硝酸市场行情动态",
       "url": "https://www.100ppi.com/news/detail-20261202-6577474.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-01",
-      "time": "14:45",
-      "category": "行业快讯",
-      "title": "12月1日安徽硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261201-6571528.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-11-30",
-      "time": "14:47",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：江苏硝酸供应偏紧 价格上调50元/吨",
-      "url": "https://www.100ppi.com/news/detail-20261130-6565371.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,

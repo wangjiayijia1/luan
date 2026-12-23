@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22 17:21:56",
+  "lastUpdate": "2026-12-23 13:04:38",
   "products": [
     {
       "name": "乙二醇",
       "formula": "C2H6O2",
-      "price": 5791.67,
+      "price": 5766.67,
       "unit": "元/吨",
-      "change": -25.01,
+      "change": -24.9,
       "changePct": -0.43,
       "weekPct": -4.4,
       "trend": "down",
@@ -17,10 +17,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3744.0,
+      "price": 3756.0,
       "unit": "元/吨",
-      "change": 11.94,
-      "changePct": 0.32,
+      "change": -12.06,
+      "changePct": -0.32,
       "weekPct": 3.7,
       "trend": "up",
       "tag": "raw"
@@ -28,10 +28,10 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2606.67,
+      "price": 2623.33,
       "unit": "元/吨",
-      "change": 16.58,
-      "changePct": 0.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "raw"
@@ -61,9 +61,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -74,9 +74,9 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1090.0,
+      "price": 1076.67,
       "unit": "元/吨",
-      "change": -13.46,
+      "change": -13.3,
       "changePct": -1.22,
       "weekPct": -4.32,
       "trend": "down",
@@ -85,10 +85,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3701.75,
+      "price": 3694.25,
       "unit": "元/吨",
-      "change": -7.42,
-      "changePct": -0.2,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -7.76,
       "trend": "down",
       "tag": "mid"
@@ -183,6 +183,17 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-22",
       "time": "15:45",
@@ -761,17 +772,6 @@
       "category": "行业快讯",
       "title": "PriceSeek提醒：12月15日山东利华益硫磺报价下调",
       "url": "https://www.100ppi.com/news/detail-20261216-6649831.html",
-      "commodity": "硫磺",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "19:49",
-      "category": "市场动态",
-      "title": "PriceSeek提醒：12月14日硫磺港口库存环比上升",
-      "url": "https://www.100ppi.com/news/detail-20261216-6649828.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
       "priority": false,

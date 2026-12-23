@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22 17:31:48",
+  "lastUpdate": "2026-12-23 13:14:57",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1770.0,
+      "price": 1780.0,
       "unit": "元/吨",
-      "change": 9.86,
+      "change": 9.91,
       "changePct": 0.56,
       "weekPct": 1.0,
       "trend": "up",
@@ -17,9 +17,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -107,6 +107,18 @@
       "note": "华东同业，港口下水价与山东出厂价的价差是其竞争力来源。"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
   "aiAnalysis": null
 }

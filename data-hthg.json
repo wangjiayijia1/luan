@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-22 17:31:20",
+  "lastUpdate": "2026-12-23 13:14:05",
   "products": [
     {
       "name": "烧碱",
@@ -15,10 +15,10 @@
     {
       "name": "PVC树脂SG5",
       "formula": "(C2H3Cl)n",
-      "price": 5020.0,
+      "price": 5067.0,
       "unit": "元/吨",
-      "change": 46.75,
-      "changePct": 0.94,
+      "change": 11.12,
+      "changePct": 0.22,
       "weekPct": 0.78,
       "trend": "up",
       "tag": "product"
@@ -26,10 +26,10 @@
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 706.67,
+      "price": 676.67,
       "unit": "元/吨",
-      "change": -31.37,
-      "changePct": -4.25,
+      "change": -10.17,
+      "changePct": -1.48,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "product"
@@ -39,10 +39,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3744.0,
+      "price": 3756.0,
       "unit": "元/吨",
-      "change": 11.94,
-      "changePct": 0.32,
+      "change": -12.06,
+      "changePct": -0.32,
       "weekPct": 3.7,
       "trend": "up",
       "tag": "raw"
@@ -50,9 +50,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -140,6 +140,17 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-22",
       "time": "16:00",
@@ -313,17 +324,6 @@
       "url": "https://www.100ppi.com/news/detail-20261203-6584152.html",
       "commodity": "双氧水",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "time": "17:16",
-      "category": "行业快讯",
-      "title": "晶瑞微电子产出10万吨/年G5级高纯双氧水",
-      "url": "https://www.100ppi.com/news/detail-20261203-6584138.html",
-      "commodity": "双氧水",
-      "sourceTag": "企业动态",
       "priority": false,
       "autoFetched": true
     }

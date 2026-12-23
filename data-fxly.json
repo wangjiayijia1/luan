@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22 17:29:50",
+  "lastUpdate": "2026-12-23 13:11:42",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1770.0,
+      "price": 1780.0,
       "unit": "元/吨",
-      "change": 9.86,
+      "change": 9.91,
       "changePct": 0.56,
       "weekPct": 1.0,
       "trend": "up",
@@ -15,10 +15,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3744.0,
+      "price": 3756.0,
       "unit": "元/吨",
-      "change": 11.94,
-      "changePct": 0.32,
+      "change": -12.06,
+      "changePct": -0.32,
       "weekPct": 3.7,
       "trend": "up",
       "tag": "product"
@@ -26,10 +26,10 @@
     {
       "name": "三聚氰胺",
       "formula": "C3H6N6",
-      "price": 6262.5,
+      "price": 6287.5,
       "unit": "元/吨",
-      "change": 24.95,
-      "changePct": 0.4,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.4,
       "trend": "down",
       "tag": "product"
@@ -39,9 +39,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -128,6 +128,17 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-22",
       "time": "11:00",
@@ -324,17 +335,6 @@
       "commodity": "甲醇",
       "sourceTag": "国内动态",
       "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-14",
-      "time": "15:20",
-      "category": "行业快讯",
-      "title": "甲醇双燃料油船“赋能北京”轮扬州启航赴韩",
-      "url": "https://www.100ppi.com/news/detail-20261214-6636695.html",
-      "commodity": "甲醇",
-      "sourceTag": "国际动态",
-      "priority": false,
       "autoFetched": true
     }
   ],

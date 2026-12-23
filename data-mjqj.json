@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-22 17:23:28",
+  "lastUpdate": "2026-12-23 13:05:46",
   "products": [
     {
       "name": "石脑油",
       "formula": "Naphtha",
-      "price": 7965.0,
+      "price": 8100.0,
       "unit": "元/吨",
-      "change": 132.37,
+      "change": 134.62,
       "changePct": 1.69,
       "weekPct": 2.16,
       "trend": "up",
@@ -15,9 +15,9 @@
     {
       "name": "柴油",
       "formula": "0# Diesel",
-      "price": 7331.0,
+      "price": 7362.43,
       "unit": "元/吨",
-      "change": 31.39,
+      "change": 31.52,
       "changePct": 0.43,
       "weekPct": 1.01,
       "trend": "up",
@@ -39,9 +39,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -52,10 +52,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3701.75,
+      "price": 3694.25,
       "unit": "元/吨",
-      "change": -7.42,
-      "changePct": -0.2,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -7.76,
       "trend": "down",
       "tag": "mid"
@@ -63,9 +63,9 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1090.0,
+      "price": 1076.67,
       "unit": "元/吨",
-      "change": -13.46,
+      "change": -13.3,
       "changePct": -1.22,
       "weekPct": -4.32,
       "trend": "down",
@@ -155,6 +155,17 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-22",
       "time": "15:45",
@@ -662,33 +673,11 @@
       "autoFetched": true
     },
     {
-      "date": "2026-12-08",
-      "time": "13:35",
-      "category": "行业快讯",
-      "title": "生意社：12月8日东明石化硫磺价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261208-6601418.html",
-      "commodity": "硫磺",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
       "date": "2026-12-07",
       "time": "16:39",
       "category": "行业快讯",
       "title": "生意社：12月7日山东鲁西化工硫酸铵价格平稳",
       "url": "https://www.100ppi.com/news/detail-20261207-6600556.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-04",
-      "time": "15:22",
-      "category": "行业快讯",
-      "title": "生意社：12月4日山东鲁西化工硫酸铵价格平稳",
-      "url": "https://www.100ppi.com/news/detail-20261204-6590526.html",
       "commodity": "硫酸铵",
       "sourceTag": "企业报价",
       "priority": false,

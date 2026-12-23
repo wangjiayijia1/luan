@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-22 17:20:17",
+  "lastUpdate": "2026-12-23 13:02:43",
   "products": [
     {
       "name": "己内酰胺",
       "formula": "C6H11NO",
-      "price": 12583.33,
+      "price": 12700.0,
       "unit": "元/吨",
-      "change": 17.33,
-      "changePct": 0.14,
+      "change": 116.67,
+      "changePct": 0.93,
       "weekPct": -0.53,
       "trend": "down",
       "tag": "product"
@@ -26,10 +26,10 @@
     {
       "name": "尼龙6切片",
       "formula": "(C6H11NO)n",
-      "price": 13283.33,
+      "price": 13500.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 216.67,
+      "changePct": 1.63,
       "weekPct": -1.6,
       "trend": "down",
       "tag": "product"
@@ -37,10 +37,10 @@
     {
       "name": "合成氨",
       "formula": "NH3",
-      "price": 2606.67,
+      "price": 2623.33,
       "unit": "元/吨",
-      "change": 16.58,
-      "changePct": 0.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "product"
@@ -81,10 +81,10 @@
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 706.67,
+      "price": 676.67,
       "unit": "元/吨",
-      "change": -31.37,
-      "changePct": -4.25,
+      "change": -10.17,
+      "changePct": -1.48,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "product"
@@ -92,9 +92,9 @@
     {
       "name": "硫酸",
       "formula": "H2SO4",
-      "price": 1077.5,
+      "price": 1065.0,
       "unit": "元/吨",
-      "change": -12.65,
+      "change": -12.5,
       "changePct": -1.16,
       "weekPct": -3.26,
       "trend": "down",
@@ -103,10 +103,10 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2606.67,
+      "price": 2623.33,
       "unit": "元/吨",
-      "change": 16.58,
-      "changePct": 0.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "product"
@@ -114,9 +114,9 @@
     {
       "name": "硫铵",
       "formula": "(NH4)2SO4",
-      "price": 1090.0,
+      "price": 1076.67,
       "unit": "元/吨",
-      "change": -13.46,
+      "change": -13.3,
       "changePct": -1.22,
       "weekPct": -4.32,
       "trend": "down",
@@ -149,10 +149,10 @@
     {
       "name": "纯苯",
       "formula": "C6H6",
-      "price": 7915.0,
+      "price": 7845.0,
       "unit": "元/吨",
-      "change": -70.27,
-      "changePct": -0.88,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 5.46,
       "trend": "up",
       "tag": "raw"
@@ -160,10 +160,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3701.75,
+      "price": 3694.25,
       "unit": "元/吨",
-      "change": -7.42,
-      "changePct": -0.2,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -7.76,
       "trend": "down",
       "tag": "raw"
@@ -171,9 +171,9 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1072.75,
+      "price": 1082.75,
       "unit": "元/吨",
-      "change": 9.88,
+      "change": 9.98,
       "changePct": 0.93,
       "weekPct": 2.98,
       "trend": "up",
@@ -195,12 +195,12 @@
     {
       "name": "环己烷",
       "formula": "C6H12",
-      "price": 7833.33,
+      "price": 7666.67,
       "unit": "元/吨",
-      "change": -170.48,
-      "changePct": -2.13,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.0,
-      "trend": "down",
+      "trend": "flat",
       "tag": "mid"
     }
   ],
@@ -212,14 +212,14 @@
   "profitLines": [
     {
       "name": "己内酰胺",
-      "productPrice": 12583.33,
+      "productPrice": 12700.0,
       "threshold": 2000,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 1.0,
           "unit": "吨",
-          "price": 7915.0
+          "price": 7845.0
         }
       ],
       "h2Qty": 250,
@@ -245,7 +245,7 @@
           "label": "纯苯",
           "qty": 0.7,
           "unit": "吨",
-          "price": 7915.0
+          "price": 7845.0
         },
         {
           "label": "硝酸",
@@ -269,14 +269,14 @@
     },
     {
       "name": "尼龙6切片",
-      "productPrice": 13283.33,
+      "productPrice": 13500.0,
       "threshold": 500,
       "rawMaterials": [
         {
           "label": "己内酰胺",
           "qty": 1.01,
           "unit": "吨",
-          "price": 12583.33
+          "price": 12700.0
         }
       ],
       "h2Qty": 0,
@@ -301,7 +301,7 @@
           "label": "纯苯",
           "qty": 0.95,
           "unit": "吨",
-          "price": 7915.0
+          "price": 7845.0
         }
       ],
       "h2Qty": 350,
@@ -319,7 +319,7 @@
     },
     {
       "name": "合成氨",
-      "productPrice": 2606.67,
+      "productPrice": 2623.33,
       "threshold": 400,
       "rawMaterials": [
         {
@@ -345,7 +345,7 @@
     },
     {
       "name": "双氧水",
-      "productPrice": 706.67,
+      "productPrice": 676.67,
       "threshold": 100,
       "rawMaterials": [],
       "h2Qty": 70,
@@ -370,7 +370,7 @@
           "label": "液氨",
           "qty": 0.29,
           "unit": "吨",
-          "price": 2606.67
+          "price": 2623.33
         }
       ],
       "h2Qty": 0,
@@ -584,6 +584,50 @@
       "title": "中国平煤神马集团己二腈一期投产，尼龙66产业链完善",
       "summary": "平煤神马集团20万吨/年己二腈一期项目正式投产，产品纯度达99.9%。作为国内唯一同时掌握己内酰胺法和丁二烯法两条己二腈路线的企业，其尼龙产业链一体化程度进一步提升。",
       "source": "中国化工报"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "category": "装置检修",
+      "title": "生意社：12月23日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:47",
+      "category": "行业快讯",
+      "title": "生意社：12月23日山东地区硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680006.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:46",
+      "category": "行业快讯",
+      "title": "生意社：12月23日兴化集团硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680005.html",
+      "commodity": "硝酸",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:46",
+      "category": "行业快讯",
+      "title": "生意社：12月23日中冀正元硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680003.html",
+      "commodity": "硝酸",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
     },
     {
       "date": "2026-12-22",
@@ -1141,50 +1185,6 @@
       "category": "行业快讯",
       "title": "生意社：12月18日东明石化纯苯最新报价",
       "url": "https://www.100ppi.com/news/detail-20261218-6662492.html",
-      "commodity": "纯苯",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:35",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月18日山东万通纯苯价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662487.html",
-      "commodity": "纯苯",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:18",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月17日国内硫磺港口库存数据发布",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662466.html",
-      "commodity": "硫磺",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:16",
-      "category": "行业快讯",
-      "title": "生意社：12月18日万通石化纯苯最新报价",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662464.html",
-      "commodity": "纯苯",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:15",
-      "category": "行业快讯",
-      "title": "生意社：12月18日齐成石化纯苯最新报价",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662463.html",
       "commodity": "纯苯",
       "sourceTag": "企业报价",
       "priority": false,
