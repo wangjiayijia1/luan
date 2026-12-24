@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-23 13:14:57",
+  "lastUpdate": "2026-12-24 13:17:32",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1780.0,
+      "price": 1807.5,
       "unit": "元/吨",
-      "change": 9.91,
-      "changePct": 0.56,
+      "change": 9.89,
+      "changePct": 0.55,
       "weekPct": 1.0,
       "trend": "up",
       "tag": "product"
@@ -17,10 +17,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1082.75,
+      "price": 1095.25,
       "unit": "元/吨",
-      "change": 9.98,
-      "changePct": 0.93,
+      "change": 12.45,
+      "changePct": 1.15,
       "weekPct": 2.98,
       "trend": "up",
       "tag": "raw"
@@ -109,13 +109,112 @@
   ],
   "news": [
     {
-      "date": "2026-12-23",
-      "time": "10:17",
+      "date": "2026-12-24",
+      "time": "11:05",
       "category": "装置检修",
-      "title": "生意社：12月23日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "title": "生意社：12月24日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686529.html",
       "commodity": "",
       "sourceTag": "装置动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:56",
+      "category": "行业快讯",
+      "title": "埃及 MICH 签 2.35 亿埃及镑升级合同，含一套盐酸装置",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686509.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:55",
+      "category": "装置检修",
+      "title": "盛虹石化 14.5 亿元开工建 12 座 10 万立方米原油储罐",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686503.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:47",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月24日山东瑞星尿素报价上调",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686522.html",
+      "commodity": "尿素",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:30",
+      "category": "行业快讯",
+      "title": "生意社：12月24日山东瑞星尿素价格上调",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686516.html",
+      "commodity": "尿素",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:26",
+      "category": "安全事故",
+      "title": "山西新绛德鑫化工爆炸 俄罗斯硫磺出口禁令延至2027年3月底：12月24日大宗商品情报",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686515.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:26",
+      "category": "装置检修",
+      "title": "万华化学、兴发集团宜昌新能源材料一体化项目开工",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686474.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:25",
+      "category": "安全事故",
+      "title": "山西新绛一化工企业发生爆炸，5 人失联、1 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686473.html",
+      "commodity": "",
+      "sourceTag": "国内动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:24",
+      "category": "装置检修",
+      "title": "特朗普称近期无意重启对伊打击 布伦特原油回落至91美元附近",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686461.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:21",
+      "category": "行业快讯",
+      "title": "大庆石化POE示范装置投产近三个月产出5个新牌号",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686466.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
       "priority": true,
       "autoFetched": true
     }

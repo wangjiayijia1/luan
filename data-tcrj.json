@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-23 13:06:26",
+  "lastUpdate": "2026-12-24 13:11:22",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
@@ -17,10 +17,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3756.0,
+      "price": 3730.0,
       "unit": "元/吨",
-      "change": -12.06,
-      "changePct": -0.32,
+      "change": -5.98,
+      "changePct": -0.16,
       "weekPct": 3.7,
       "trend": "up",
       "tag": "raw"
@@ -104,14 +104,135 @@
   ],
   "news": [
     {
-      "date": "2026-12-23",
-      "time": "10:17",
+      "date": "2026-12-24",
+      "time": "11:05",
       "category": "装置检修",
-      "title": "生意社：12月23日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "title": "生意社：12月24日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686529.html",
       "commodity": "",
       "sourceTag": "装置动态",
       "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:56",
+      "category": "行业快讯",
+      "title": "埃及 MICH 签 2.35 亿埃及镑升级合同，含一套盐酸装置",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686509.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:55",
+      "category": "装置检修",
+      "title": "盛虹石化 14.5 亿元开工建 12 座 10 万立方米原油储罐",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686503.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:26",
+      "category": "安全事故",
+      "title": "山西新绛德鑫化工爆炸 俄罗斯硫磺出口禁令延至2027年3月底：12月24日大宗商品情报",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686515.html",
+      "commodity": "",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:26",
+      "category": "装置检修",
+      "title": "万华化学、兴发集团宜昌新能源材料一体化项目开工",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686474.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:25",
+      "category": "安全事故",
+      "title": "山西新绛一化工企业发生爆炸，5 人失联、1 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686473.html",
+      "commodity": "",
+      "sourceTag": "国内动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:24",
+      "category": "装置检修",
+      "title": "特朗普称近期无意重启对伊打击 布伦特原油回落至91美元附近",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686461.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:21",
+      "category": "行业快讯",
+      "title": "大庆石化POE示范装置投产近三个月产出5个新牌号",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686466.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "16:31",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：甲醇供应增量预期抬升 需求支撑偏弱",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685844.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:22",
+      "category": "行业快讯",
+      "title": "生意社：12月23日山西地区甲醇市场窄幅波动",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685712.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:21",
+      "category": "市场动态",
+      "title": "生意社：12月23日河南地区甲醇市场窄幅上涨",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685711.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:15",
+      "category": "行业快讯",
+      "title": "生意社：12月23日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685701.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
       "autoFetched": true
     },
     {
@@ -277,39 +398,6 @@
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "12:15",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月16日山东联盟甲醇报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261216-6643890.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-16",
-      "time": "08:41",
-      "category": "行业快讯",
-      "title": "Greenlyte在德国马尔化工园区安装LiquidSolar甲醇工业模块",
-      "url": "https://www.100ppi.com/news/detail-20261216-6643301.html",
-      "commodity": "甲醇",
-      "sourceTag": "国际动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-15",
-      "time": "08:38",
-      "category": "行业快讯",
-      "title": "中煤鄂能化液态阳光项目甲醇装置中交",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643101.html",
-      "commodity": "甲醇",
-      "sourceTag": "国内动态",
-      "priority": true,
       "autoFetched": true
     }
   ],

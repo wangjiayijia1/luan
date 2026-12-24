@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-23 13:02:43",
+  "lastUpdate": "2026-12-24 13:08:39",
   "products": [
     {
       "name": "己内酰胺",
       "formula": "C6H11NO",
       "price": 12700.0,
       "unit": "元/吨",
-      "change": 116.67,
-      "changePct": 0.93,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.53,
       "trend": "down",
       "tag": "product"
@@ -28,8 +28,8 @@
       "formula": "(C6H11NO)n",
       "price": 13500.0,
       "unit": "元/吨",
-      "change": 216.67,
-      "changePct": 1.63,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.6,
       "trend": "down",
       "tag": "product"
@@ -39,8 +39,8 @@
       "formula": "NH3",
       "price": 2623.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 19.79,
+      "changePct": 0.76,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "product"
@@ -48,10 +48,10 @@
     {
       "name": "硝酸",
       "formula": "HNO3",
-      "price": 1460.0,
+      "price": 1456.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -3.36,
+      "changePct": -0.23,
       "weekPct": -1.13,
       "trend": "down",
       "tag": "product"
@@ -70,10 +70,10 @@
     {
       "name": "60%硝酸",
       "formula": "HNO3 60%·折算",
-      "price": 893.88,
+      "price": 891.84,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -2.06,
+      "changePct": -0.23,
       "weekPct": -1.13,
       "trend": "down",
       "tag": "product"
@@ -81,9 +81,9 @@
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 676.67,
+      "price": 666.67,
       "unit": "元/吨",
-      "change": -10.17,
+      "change": -10.01,
       "changePct": -1.48,
       "weekPct": 0.0,
       "trend": "flat",
@@ -94,8 +94,8 @@
       "formula": "H2SO4",
       "price": 1065.0,
       "unit": "元/吨",
-      "change": -12.5,
-      "changePct": -1.16,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -3.26,
       "trend": "down",
       "tag": "product"
@@ -105,8 +105,8 @@
       "formula": "NH3(l)",
       "price": 2623.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 19.79,
+      "changePct": 0.76,
       "weekPct": -5.13,
       "trend": "down",
       "tag": "product"
@@ -116,8 +116,8 @@
       "formula": "(NH4)2SO4",
       "price": 1076.67,
       "unit": "元/吨",
-      "change": -13.3,
-      "changePct": -1.22,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -4.32,
       "trend": "down",
       "tag": "product"
@@ -149,7 +149,7 @@
     {
       "name": "纯苯",
       "formula": "C6H6",
-      "price": 7845.0,
+      "price": 7860.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -160,7 +160,7 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3694.25,
+      "price": 3756.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -171,10 +171,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1082.75,
+      "price": 1095.25,
       "unit": "元/吨",
-      "change": 9.98,
-      "changePct": 0.93,
+      "change": 12.45,
+      "changePct": 1.15,
       "weekPct": 2.98,
       "trend": "up",
       "tag": "raw"
@@ -184,10 +184,10 @@
     {
       "name": "环己酮",
       "formula": "C6H10O",
-      "price": 10300.0,
+      "price": 10400.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 99.91,
+      "changePct": 0.97,
       "weekPct": 0.0,
       "trend": "flat",
       "tag": "mid"
@@ -219,7 +219,7 @@
           "label": "纯苯",
           "qty": 1.0,
           "unit": "吨",
-          "price": 7845.0
+          "price": 7860.0
         }
       ],
       "h2Qty": 250,
@@ -245,13 +245,13 @@
           "label": "纯苯",
           "qty": 0.7,
           "unit": "吨",
-          "price": 7845.0
+          "price": 7860.0
         },
         {
           "label": "硝酸",
           "qty": 0.65,
           "unit": "吨",
-          "price": 1460.0
+          "price": 1456.67
         }
       ],
       "h2Qty": 60,
@@ -294,14 +294,14 @@
     },
     {
       "name": "环己酮(外售)",
-      "productPrice": 10300.0,
+      "productPrice": 10400.0,
       "threshold": 500,
       "rawMaterials": [
         {
           "label": "纯苯",
           "qty": 0.95,
           "unit": "吨",
-          "price": 7845.0
+          "price": 7860.0
         }
       ],
       "h2Qty": 350,
@@ -345,7 +345,7 @@
     },
     {
       "name": "双氧水",
-      "productPrice": 676.67,
+      "productPrice": 666.67,
       "threshold": 100,
       "rawMaterials": [],
       "h2Qty": 70,
@@ -363,7 +363,7 @@
     },
     {
       "name": "硝酸",
-      "productPrice": 1460.0,
+      "productPrice": 1456.67,
       "threshold": 150,
       "rawMaterials": [
         {
@@ -586,33 +586,165 @@
       "source": "中国化工报"
     },
     {
-      "date": "2026-12-23",
-      "time": "10:17",
+      "date": "2026-12-24",
+      "time": "11:05",
       "category": "装置检修",
-      "title": "生意社：12月23日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261223-6680026.html",
+      "title": "生意社：12月24日国内BDO部分装置计划检修",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686529.html",
       "commodity": "",
       "sourceTag": "装置动态",
       "priority": true,
       "autoFetched": true
     },
     {
-      "date": "2026-12-23",
-      "time": "09:47",
+      "date": "2026-12-24",
+      "time": "11:02",
+      "category": "市场动态",
+      "title": "生意社：12月24日华鲁恒升液氨报价调涨",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686527.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:56",
       "category": "行业快讯",
-      "title": "生意社：12月23日山东地区硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261223-6680006.html",
+      "title": "埃及 MICH 签 2.35 亿埃及镑升级合同，含一套盐酸装置",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686509.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:56",
+      "category": "行业快讯",
+      "title": "巴基斯坦修订月桂醇硫酸酯钠等进口海关估价，分中国与其他来源定价",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686508.html",
+      "commodity": "硫酸",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:55",
+      "category": "装置检修",
+      "title": "盛虹石化 14.5 亿元开工建 12 座 10 万立方米原油储罐",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686503.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:43",
+      "category": "市场动态",
+      "title": "生意社：12月24日河北正元液氨报价调涨",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686520.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:26",
+      "category": "安全事故",
+      "title": "山西新绛德鑫化工爆炸 俄罗斯硫磺出口禁令延至2027年3月底：12月24日大宗商品情报",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686515.html",
+      "commodity": "硫磺",
+      "sourceTag": "市场行情",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:58",
+      "category": "行业快讯",
+      "title": "生意社：12月24日常州清红化工硫酸最新价格",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686500.html",
+      "commodity": "硫酸",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:26",
+      "category": "装置检修",
+      "title": "万华化学、兴发集团宜昌新能源材料一体化项目开工",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686474.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:25",
+      "category": "安全事故",
+      "title": "山西新绛一化工企业发生爆炸，5 人失联、1 人轻伤",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686473.html",
+      "commodity": "",
+      "sourceTag": "国内动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:24",
+      "category": "装置检修",
+      "title": "特朗普称近期无意重启对伊打击 布伦特原油回落至91美元附近",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686461.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:21",
+      "category": "行业快讯",
+      "title": "大庆石化POE示范装置投产近三个月产出5个新牌号",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686466.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:10",
+      "category": "行业快讯",
+      "title": "生意社：12月24日河北地区硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686476.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     },
     {
-      "date": "2026-12-23",
-      "time": "09:46",
+      "date": "2026-12-24",
+      "time": "09:10",
       "category": "行业快讯",
-      "title": "生意社：12月23日兴化集团硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261223-6680005.html",
+      "title": "生意社：12月24日兴化集团硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686475.html",
+      "commodity": "硝酸",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:10",
+      "category": "行业快讯",
+      "title": "生意社：12月24日中冀正元硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261224-6686459.html",
       "commodity": "硝酸",
       "sourceTag": "企业报价",
       "priority": false,
@@ -620,11 +752,110 @@
     },
     {
       "date": "2026-12-23",
-      "time": "09:46",
+      "time": "16:01",
       "category": "行业快讯",
-      "title": "生意社：12月23日中冀正元硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261223-6680003.html",
-      "commodity": "硝酸",
+      "title": "PriceSeek提醒：12月23日华鲁恒升环己酮报价上调",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685763.html",
+      "commodity": "环己酮",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:54",
+      "category": "行业快讯",
+      "title": "2026年11月我国双氧水进口量1135吨",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685732.html",
+      "commodity": "双氧水",
+      "sourceTag": "进出口",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:52",
+      "category": "行业快讯",
+      "title": "生意社：12月23日华鲁恒升环己酮价格行情",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685731.html",
+      "commodity": "环己酮",
+      "sourceTag": "企业动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:47",
+      "category": "市场动态",
+      "title": "PriceSeek提醒：2026年11月己二酸出口环比上涨13%",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685725.html",
+      "commodity": "己二酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:36",
+      "category": "行业快讯",
+      "title": "2026年11月中国己二酸及盐和酯出口40022吨",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685721.html",
+      "commodity": "己二酸",
+      "sourceTag": "进出口",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "15:09",
+      "category": "行业快讯",
+      "title": "生意社：12月23日富海威联纯苯最新报价",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685692.html",
+      "commodity": "纯苯",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "14:48",
+      "category": "行业快讯",
+      "title": "生意社：12月23日华鲁恒升硫酸铵价格平稳",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685678.html",
+      "commodity": "硫铵",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "14:05",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月23日山东东明石化硫磺报价上调",
+      "url": "https://www.100ppi.com/news/detail-20261223-6685622.html",
+      "commodity": "硫磺",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "13:58",
+      "category": "行业快讯",
+      "title": "12月22日中国硫磺港口库存数据统计",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680096.html",
+      "commodity": "硫磺",
+      "sourceTag": "数据统计",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-23",
+      "time": "13:54",
+      "category": "行业快讯",
+      "title": "生意社：12月23日东明石化硫磺价格上调",
+      "url": "https://www.100ppi.com/news/detail-20261223-6680087.html",
+      "commodity": "硫磺",
       "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
@@ -955,237 +1186,6 @@
       "title": "生意社：12月22日邹平县天鹿化工硫酸最新价格",
       "url": "https://www.100ppi.com/news/detail-20261222-6673559.html",
       "commodity": "硫酸",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "12:20",
-      "category": "行业快讯",
-      "title": "生意社：12月22日河北纵横集团硫酸最新价格",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673558.html",
-      "commodity": "硫酸",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "10:43",
-      "category": "市场动态",
-      "title": "生意社：12月22日山东舜天液氨报价调涨",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673549.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "17:33",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：2026年国内己二酸产能扩张供需宽松",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672727.html",
-      "commodity": "己二酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "16:30",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：硫酸出口窗口将重开 无配额消息发酵",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672691.html",
-      "commodity": "硫酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "15:17",
-      "category": "行业快讯",
-      "title": "2026年国内己二酸总产能预计约445.5万吨/年‌",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672549.html",
-      "commodity": "己二酸",
-      "sourceTag": "企业动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "15:10",
-      "category": "行业快讯",
-      "title": "2026年1-10月双氧水累计出口19722吨",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672541.html",
-      "commodity": "双氧水",
-      "sourceTag": "进出口",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "15:00",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：10月中国硫酸铵出口量环比同比双降",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672539.html",
-      "commodity": "硫铵",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "14:16",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月21日江苏硝酸供应偏紧价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672488.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "14:13",
-      "category": "行业快讯",
-      "title": "12月21日江苏硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672482.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "10:46",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月21日山东华鲁恒升液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667924.html",
-      "commodity": "液氨",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "10:41",
-      "category": "行业快讯",
-      "title": "生意社：12月21日山东舜天液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667922.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "10:40",
-      "category": "行业快讯",
-      "title": "生意社：12月21日华鲁恒升液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667921.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "16:17",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：华鲁恒升上调华东地区己内酰胺送到价",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662893.html",
-      "commodity": "己内酰胺",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "16:10",
-      "category": "行业快讯",
-      "title": "生意社：12月18日华鲁恒升硫酸铵价格动态",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662887.html",
-      "commodity": "硫铵",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "16:09",
-      "category": "行业快讯",
-      "title": "生意社：12月18日华鲁恒升己内酰胺价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662886.html",
-      "commodity": "己内酰胺",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "15:05",
-      "category": "行业快讯",
-      "title": "2026年中国己二酸总产能预计约446万吨/年‌",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662525.html",
-      "commodity": "己二酸",
-      "sourceTag": "产能产量",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "15:00",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月18日东营富海威联石化纯苯出厂价上调",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662518.html",
-      "commodity": "纯苯",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:54",
-      "category": "行业快讯",
-      "title": "生意社：12月18日富海威联纯苯最新报价",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662510.html",
-      "commodity": "纯苯",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:52",
-      "category": "行业快讯",
-      "title": "兰花新材料分公司双氧水项目技改进度",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662508.html",
-      "commodity": "双氧水",
-      "sourceTag": "装置动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:45",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月18日东明石化纯苯价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662497.html",
-      "commodity": "纯苯",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:42",
-      "category": "行业快讯",
-      "title": "生意社：12月18日东明石化纯苯最新报价",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662492.html",
-      "commodity": "纯苯",
       "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
