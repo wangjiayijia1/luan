@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-25 13:00:10",
+  "lastUpdate": "2026-12-26 12:57:58",
   "products": [
     {
       "name": "焦炭",
@@ -32,8 +32,8 @@
       "formula": "Coal tar",
       "price": 5591.43,
       "unit": "元/吨",
-      "change": 10.05,
-      "changePct": 0.18,
+      "change": -7.28,
+      "changePct": -0.13,
       "weekPct": 0.57,
       "trend": "up",
       "tag": "mid"
@@ -43,8 +43,8 @@
       "formula": "(NH4)2SO4",
       "price": 1076.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -3.35,
+      "changePct": -0.31,
       "weekPct": -4.32,
       "trend": "down",
       "tag": "mid"
@@ -65,8 +65,8 @@
       "formula": "CH4O",
       "price": 3708.0,
       "unit": "元/吨",
-      "change": 9.98,
-      "changePct": 0.27,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.7,
       "trend": "up",
       "tag": "mid"
@@ -156,14 +156,168 @@
   ],
   "news": [
     {
-      "date": "2026-12-25",
-      "time": "11:12",
-      "category": "装置检修",
-      "title": "生意社：12月25日国内BDO部分装置计划检修",
-      "url": "https://www.100ppi.com/news/detail-20261225-6693073.html",
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "安泽低硫主焦煤累降90元，灵石新增4座复产煤矿",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698922.html",
       "commodity": "",
-      "sourceTag": "装置动态",
+      "sourceTag": "国际动态",
       "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "中复神鹰3万吨碳纤维项目部分产线投产",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698913.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "中复神鹰碳化4号线投产，总产能将达4.82万吨",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698912.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "TCL光伏科技广州南沙工厂投产，主攻逆变器与储能组装",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698873.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "价格预警",
+      "title": "美环保署修订TSCA化学品风险评估规则，恢复按用途逐项判定",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698863.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "牛粪变绿色甲醇，金山农业废弃物为远洋巨轮供燃料",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698882.html",
+      "commodity": "甲醇",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-26",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "CRI牵头LARCH项目，探索甲醇制可持续航空燃料",
+      "url": "https://www.100ppi.com/news/detail-20261226-6698875.html",
+      "commodity": "甲醇",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:20",
+      "category": "行业快讯",
+      "title": "壳牌Manatee气田有望提前至2027年三季度投产",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698759.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:20",
+      "category": "行业快讯",
+      "title": "2027年5月底停产、39个岗位清零：三菱化学关闭鹿特丹 PMMA 工厂",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698737.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:20",
+      "category": "行业快讯",
+      "title": "万华化学公告：烟台 120 万吨 / 年乙烯二期装置复产",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698732.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:20",
+      "category": "装置检修",
+      "title": "万华化学烟台产业园120万吨/年乙烯二期装置检修结束，恢复正常生产",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698731.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:20",
+      "category": "行业快讯",
+      "title": "金山牧场牛粪制生物天然气并生产绿色甲醇 服务远洋船舶",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698767.html",
+      "commodity": "甲醇",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "16:20",
+      "category": "行业快讯",
+      "title": "俄罗斯第四次延长硫磺临时出口禁令至2027年3月31日",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698733.html",
+      "commodity": "硫磺",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:48",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月25日华鲁恒升硫酸铵价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698528.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:32",
+      "category": "行业快讯",
+      "title": "生意社：12月25日华鲁恒升硫酸铵价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261225-6698519.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "大厂调价",
+      "priority": false,
       "autoFetched": true
     },
     {
@@ -658,50 +812,6 @@
       "url": "https://www.100ppi.com/news/detail-20261210-6614128.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "13:53",
-      "category": "行业快讯",
-      "title": "生意社：12月10日山东利华益硫磺价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261210-6613798.html",
-      "commodity": "硫磺",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-10",
-      "time": "13:53",
-      "category": "行业快讯",
-      "title": "生意社：12月10日东明石化硫磺价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261210-6613797.html",
-      "commodity": "硫磺",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "time": "14:38",
-      "category": "行业快讯",
-      "title": "生意社：12月9日华鲁恒升硫酸铵价格平稳",
-      "url": "https://www.100ppi.com/news/detail-20261209-6612915.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "time": "14:35",
-      "category": "行业快讯",
-      "title": "生意社：12月8日华鲁恒升硫酸铵价格平稳",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606713.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "企业报价",
       "priority": false,
       "autoFetched": true
     }
