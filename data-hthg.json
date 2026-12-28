@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-27 12:48:49",
+  "lastUpdate": "2026-12-28 13:13:02",
   "products": [
     {
       "name": "烧碱",
@@ -8,30 +8,30 @@
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 1.35,
-      "trend": "up",
+      "weekPct": -0.33,
+      "trend": "down",
       "tag": "product"
     },
     {
       "name": "PVC树脂SG5",
       "formula": "(C2H3Cl)n",
-      "price": 5101.0,
+      "price": 5041.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
-      "weekPct": 0.78,
+      "change": 85.73,
+      "changePct": 1.73,
+      "weekPct": 0.42,
       "trend": "up",
       "tag": "product"
     },
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 666.67,
+      "price": 660.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 0.0,
-      "trend": "flat",
+      "weekPct": -6.6,
+      "trend": "down",
       "tag": "product"
     }
   ],
@@ -39,22 +39,22 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3708.0,
+      "price": 3730.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 3.7,
-      "trend": "up",
+      "weekPct": -0.37,
+      "trend": "down",
       "tag": "raw"
     },
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1103.25,
+      "price": 1110.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
-      "weekPct": 2.98,
+      "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
     }
@@ -141,36 +141,36 @@
   ],
   "news": [
     {
-      "date": "2026-12-27",
-      "time": "08:10",
+      "date": "2026-12-28",
+      "time": "12:07",
       "category": "装置检修",
-      "title": "惠州LNG接收站二期开工，总投资约32亿元",
-      "url": "https://www.100ppi.com/news/detail-20261227-6701365.html",
+      "title": "生意社：12月28日国内BDO部分装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261228-6703107.html",
       "commodity": "",
-      "sourceTag": "国际动态",
+      "sourceTag": "装置动态",
       "priority": true,
       "autoFetched": true
     },
     {
-      "date": "2026-12-27",
-      "time": "08:10",
-      "category": "装置检修",
-      "title": "遵义至吉安天然气管道首段在湖南开工，设计年输气90亿立方米",
-      "url": "https://www.100ppi.com/news/detail-20261227-6701362.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-27",
-      "time": "08:10",
+      "date": "2026-12-28",
+      "time": "11:08",
       "category": "行业快讯",
-      "title": "尼日利亚NNPC与因多拉玛签约推进16.5亿美元甲醇项目",
-      "url": "https://www.100ppi.com/news/detail-20261227-6701368.html",
-      "commodity": "甲醇",
+      "title": "智利法院下令延长英美资源集团矿山停产期",
+      "url": "https://www.100ppi.com/news/detail-20261228-6703091.html",
+      "commodity": "",
       "sourceTag": "国际动态",
-      "priority": false,
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:05",
+      "category": "行业快讯",
+      "title": "福建荣创40万吨/年己二酸装置进展",
+      "url": "https://www.100ppi.com/news/detail-20261228-6703086.html",
+      "commodity": "",
+      "sourceTag": "装置动态",
+      "priority": true,
       "autoFetched": true
     },
     {
