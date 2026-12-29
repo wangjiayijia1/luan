@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-28 13:10:22",
+  "lastUpdate": "2026-12-29 14:16:08",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1827.5,
+      "price": 1820.0,
       "unit": "元/吨",
-      "change": -7.52,
-      "changePct": -0.41,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.25,
       "trend": "up",
       "tag": "product"
@@ -15,10 +15,10 @@
     {
       "name": "液化天然气",
       "formula": "LNG",
-      "price": 6914.0,
+      "price": 7730.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 162.7,
+      "changePct": 2.15,
       "weekPct": 11.55,
       "trend": "up",
       "tag": "product"
@@ -26,7 +26,7 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2693.33,
+      "price": 2743.33,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -39,7 +39,7 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1110.75,
+      "price": 1122.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -52,7 +52,7 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1073.33,
+      "price": 1066.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -144,28 +144,6 @@
   "news": [
     {
       "date": "2026-12-28",
-      "time": "12:07",
-      "category": "装置检修",
-      "title": "生意社：12月28日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703107.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:08",
-      "category": "行业快讯",
-      "title": "智利法院下令延长英美资源集团矿山停产期",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703091.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
       "time": "11:00",
       "category": "市场动态",
       "title": "生意社：12月26日华鲁恒升液氨报价调涨",
@@ -195,17 +173,6 @@
       "commodity": "液氨",
       "sourceTag": "大厂调价",
       "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "10:05",
-      "category": "行业快讯",
-      "title": "福建荣创40万吨/年己二酸装置进展",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703086.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
       "autoFetched": true
     },
     {

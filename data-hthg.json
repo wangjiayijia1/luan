@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-28 13:13:02",
+  "lastUpdate": "2026-12-29 14:19:00",
   "products": [
     {
       "name": "烧碱",
@@ -15,10 +15,10 @@
     {
       "name": "PVC树脂SG5",
       "formula": "(C2H3Cl)n",
-      "price": 5041.0,
+      "price": 5170.0,
       "unit": "元/吨",
-      "change": 85.73,
-      "changePct": 1.73,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.42,
       "trend": "up",
       "tag": "product"
@@ -26,7 +26,7 @@
     {
       "name": "双氧水",
       "formula": "H2O2",
-      "price": 660.0,
+      "price": 676.67,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -39,10 +39,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3730.0,
+      "price": 3734.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -13.87,
+      "changePct": -0.37,
       "weekPct": -0.37,
       "trend": "down",
       "tag": "raw"
@@ -50,7 +50,7 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1110.75,
+      "price": 1122.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -140,39 +140,6 @@
     }
   ],
   "news": [
-    {
-      "date": "2026-12-28",
-      "time": "12:07",
-      "category": "装置检修",
-      "title": "生意社：12月28日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703107.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:08",
-      "category": "行业快讯",
-      "title": "智利法院下令延长英美资源集团矿山停产期",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703091.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "10:05",
-      "category": "行业快讯",
-      "title": "福建荣创40万吨/年己二酸装置进展",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703086.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    },
     {
       "date": "2026-12-25",
       "time": "15:01",
@@ -366,17 +333,6 @@
       "category": "行业快讯",
       "title": "2026年10月我国双氧水出口量在2307吨",
       "url": "https://www.100ppi.com/news/detail-20261209-6613176.html",
-      "commodity": "双氧水",
-      "sourceTag": "进出口",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "time": "14:44",
-      "category": "行业快讯",
-      "title": "2026年10月我国双氧水进口量1296.2吨",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606724.html",
       "commodity": "双氧水",
       "sourceTag": "进出口",
       "priority": false,

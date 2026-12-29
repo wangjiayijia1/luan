@@ -1,10 +1,10 @@
 {
-  "lastUpdate": "2026-12-28 13:06:16",
+  "lastUpdate": "2026-12-29 14:13:20",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
       "formula": "C5H9NO",
-      "price": 12400.0,
+      "price": 12000.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -17,10 +17,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3730.0,
+      "price": 3734.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -13.87,
+      "changePct": -0.37,
       "weekPct": -0.37,
       "trend": "down",
       "tag": "raw"
@@ -105,35 +105,24 @@
   "news": [
     {
       "date": "2026-12-28",
-      "time": "12:07",
-      "category": "装置检修",
-      "title": "生意社：12月28日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703107.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
+      "time": "19:46",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月28日山东联盟甲醇报价下调80元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261228-6709030.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
       "autoFetched": true
     },
     {
       "date": "2026-12-28",
-      "time": "11:08",
+      "time": "17:50",
       "category": "行业快讯",
-      "title": "智利法院下令延长英美资源集团矿山停产期",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703091.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "10:05",
-      "category": "行业快讯",
-      "title": "福建荣创40万吨/年己二酸装置进展",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703086.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
+      "title": "PriceSeek提醒：12月28日山东明泉甲醇报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261228-6708924.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
       "autoFetched": true
     },
     {
@@ -270,17 +259,6 @@
     },
     {
       "date": "2026-12-18",
-      "time": "16:20",
-      "category": "行业快讯",
-      "title": "345.6 亿石化项目主动 “瘦身”：富海曹妃甸项目砍掉 5 套装置",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662456.html",
-      "commodity": "甲醇",
-      "sourceTag": "国内动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
       "time": "14:49",
       "category": "行业快讯",
       "title": "生意社：12月18日山西地区甲醇市场平稳运行",
@@ -309,39 +287,6 @@
       "url": "https://www.100ppi.com/news/detail-20261218-6662498.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "10:49",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月18日山东联盟甲醇报价上调100元/吨",
-      "url": "https://www.100ppi.com/news/detail-20261218-6657118.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "10:47",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月18日山东明泉甲醇报价上调",
-      "url": "https://www.100ppi.com/news/detail-20261218-6657116.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "08:52",
-      "category": "行业快讯",
-      "title": "风帆加甲醇双燃料矿砂船“山东智海”轮在青岛交付",
-      "url": "https://www.100ppi.com/news/detail-20261218-6656529.html",
-      "commodity": "甲醇",
-      "sourceTag": "国内动态",
       "priority": false,
       "autoFetched": true
     }

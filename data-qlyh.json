@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-28 13:13:30",
+  "lastUpdate": "2026-12-29 14:19:23",
   "products": [
     {
       "name": "尿素",
       "formula": "CH4N2O",
-      "price": 1827.5,
+      "price": 1820.0,
       "unit": "元/吨",
-      "change": -7.52,
-      "changePct": -0.41,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.25,
       "trend": "up",
       "tag": "product"
@@ -17,7 +17,7 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1110.75,
+      "price": 1122.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -107,40 +107,6 @@
       "note": "华东同业，港口下水价与山东出厂价的价差是其竞争力来源。"
     }
   ],
-  "news": [
-    {
-      "date": "2026-12-28",
-      "time": "12:07",
-      "category": "装置检修",
-      "title": "生意社：12月28日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703107.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "11:08",
-      "category": "行业快讯",
-      "title": "智利法院下令延长英美资源集团矿山停产期",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703091.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-28",
-      "time": "10:05",
-      "category": "行业快讯",
-      "title": "福建荣创40万吨/年己二酸装置进展",
-      "url": "https://www.100ppi.com/news/detail-20261228-6703086.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    }
-  ],
+  "news": [],
   "aiAnalysis": null
 }
