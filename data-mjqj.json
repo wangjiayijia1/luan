@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-29 14:12:53",
+  "lastUpdate": "2026-12-30 13:17:32",
   "products": [
     {
       "name": "石脑油",
       "formula": "Naphtha",
-      "price": 8275.0,
+      "price": 8505.0,
       "unit": "元/吨",
-      "change": 159.07,
-      "changePct": 1.96,
+      "change": 230.04,
+      "changePct": 2.78,
       "weekPct": 3.11,
       "trend": "up",
       "tag": "product"
@@ -15,10 +15,10 @@
     {
       "name": "柴油",
       "formula": "0# Diesel",
-      "price": 7332.14,
+      "price": 7372.14,
       "unit": "元/吨",
-      "change": 15.37,
-      "changePct": 0.21,
+      "change": 27.18,
+      "changePct": 0.37,
       "weekPct": -1.03,
       "trend": "down",
       "tag": "product"
@@ -26,9 +26,9 @@
     {
       "name": "液化气",
       "formula": "LPG",
-      "price": 6312.5,
+      "price": 6337.5,
       "unit": "元/吨",
-      "change": 25.15,
+      "change": 25.25,
       "changePct": 0.4,
       "weekPct": 0.0,
       "trend": "flat",
@@ -39,10 +39,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1122.75,
+      "price": 1130.25,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 7.52,
+      "changePct": 0.67,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -52,10 +52,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3726.75,
+      "price": 3739.25,
       "unit": "元/吨",
-      "change": 12.63,
-      "changePct": 0.34,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.17,
       "trend": "up",
       "tag": "mid"
@@ -63,10 +63,10 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1066.67,
+      "price": 1063.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -3.31,
+      "changePct": -0.31,
       "weekPct": -1.53,
       "trend": "down",
       "tag": "mid"
@@ -155,6 +155,50 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "category": "行业快讯",
+      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "commodity": "",
+      "sourceTag": "海外企业",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:50",
+      "category": "行业快讯",
+      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-29",
+      "time": "16:02",
+      "category": "行业快讯",
+      "title": "12月29日中国硫磺港口库存数据统计",
+      "url": "https://www.100ppi.com/news/detail-20261229-6715432.html",
+      "commodity": "硫磺",
+      "sourceTag": "数据统计",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-29",
+      "time": "15:33",
+      "category": "行业快讯",
+      "title": "生意社：12月29日华鲁恒升硫酸铵价格平稳",
+      "url": "https://www.100ppi.com/news/detail-20261229-6715365.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-28",
       "time": "20:35",
@@ -680,28 +724,6 @@
       "url": "https://www.100ppi.com/news/detail-20261214-6636642.html",
       "commodity": "硫磺",
       "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-11",
-      "time": "14:02",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月10日国内硫磺港口库存数据出炉",
-      "url": "https://www.100ppi.com/news/detail-20261211-6622342.html",
-      "commodity": "硫磺",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-11",
-      "time": "13:53",
-      "category": "行业快讯",
-      "title": "12月10日中国硫磺港口库存数据统计",
-      "url": "https://www.100ppi.com/news/detail-20261211-6620181.html",
-      "commodity": "硫磺",
-      "sourceTag": "数据统计",
       "priority": false,
       "autoFetched": true
     }

@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-29 14:13:20",
+  "lastUpdate": "2026-12-30 13:18:00",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
@@ -17,10 +17,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3734.0,
+      "price": 3718.0,
       "unit": "元/吨",
-      "change": -13.87,
-      "changePct": -0.37,
+      "change": -17.93,
+      "changePct": -0.48,
       "weekPct": -0.37,
       "trend": "down",
       "tag": "raw"
@@ -103,6 +103,39 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "category": "行业快讯",
+      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "commodity": "",
+      "sourceTag": "海外企业",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:50",
+      "category": "行业快讯",
+      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-29",
+      "time": "15:42",
+      "category": "行业快讯",
+      "title": "生意社：12月29日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261229-6715370.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-28",
       "time": "19:46",
@@ -263,28 +296,6 @@
       "category": "行业快讯",
       "title": "生意社：12月18日山西地区甲醇市场平稳运行",
       "url": "https://www.100ppi.com/news/detail-20261218-6662506.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:48",
-      "category": "行业快讯",
-      "title": "生意社：12月18日河南地区甲醇市场窄幅整理",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662502.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:46",
-      "category": "行业快讯",
-      "title": "生意社：12月18日山东地区甲醇企业出厂报价持稳",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662498.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
       "priority": false,

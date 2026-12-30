@@ -1,10 +1,10 @@
 {
-  "lastUpdate": "2026-12-29 14:16:40",
+  "lastUpdate": "2026-12-30 13:20:49",
   "products": [
     {
       "name": "三聚氰胺",
       "formula": "C3H6N6",
-      "price": 6312.5,
+      "price": 6325.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -28,10 +28,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1122.75,
+      "price": 1130.25,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 7.52,
+      "changePct": 0.67,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -114,6 +114,29 @@
       "note": "同城同业，价格策略通常与平陆协同避免内部竞争。"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "category": "行业快讯",
+      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "commodity": "",
+      "sourceTag": "海外企业",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:50",
+      "category": "行业快讯",
+      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    }
+  ],
   "aiAnalysis": null
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-29 14:15:28",
+  "lastUpdate": "2026-12-30 13:19:35",
   "products": [
     {
       "name": "硝酸",
@@ -41,8 +41,8 @@
       "formula": "NH3(l)",
       "price": 2743.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -23.52,
+      "changePct": -0.85,
       "weekPct": 3.32,
       "trend": "up",
       "tag": "raw"
@@ -76,8 +76,8 @@
       "formula": "NH4H2PO4",
       "price": 3566.67,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -33.48,
+      "changePct": -0.93,
       "weekPct": -0.74,
       "trend": "down",
       "tag": "mid"
@@ -167,6 +167,94 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-30",
+      "time": "10:51",
+      "category": "行业快讯",
+      "title": "生意社：12月30日河北正元液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716235.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:50",
+      "category": "行业快讯",
+      "title": "生意社：12月30日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716234.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:35",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：贵州胜洋40万吨电池级磷酸铁项目环评公示",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716228.html",
+      "commodity": "磷酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:02",
+      "category": "行业快讯",
+      "title": "贵州胜洋40万吨/年电池级磷酸铁项目环评公示",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716198.html",
+      "commodity": "磷酸",
+      "sourceTag": "装置动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "category": "行业快讯",
+      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "commodity": "",
+      "sourceTag": "海外企业",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:50",
+      "category": "行业快讯",
+      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
+      "commodity": "硫酸",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:09",
+      "category": "行业快讯",
+      "title": "生意社：12月30日山东地区硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716164.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "08:56",
+      "category": "行业快讯",
+      "title": "生意社：12月30日河北地区硝酸铵价格暂稳",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716159.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-28",
       "time": "11:00",
@@ -630,17 +718,6 @@
       "autoFetched": true
     },
     {
-      "date": "2026-12-17",
-      "time": "03:50",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月14日河北正元液氨报价上调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6649978.html",
-      "commodity": "液氨",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
       "date": "2026-12-16",
       "time": "18:06",
       "category": "行业快讯",
@@ -707,17 +784,6 @@
       "autoFetched": true
     },
     {
-      "date": "2026-12-11",
-      "time": "10:06",
-      "category": "行业快讯",
-      "title": "生意社：12月11日邹平县天鹿化工硫酸最新价格",
-      "url": "https://www.100ppi.com/news/detail-20261211-6620122.html",
-      "commodity": "硫酸",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
       "date": "2026-12-10",
       "time": "15:18",
       "category": "行业快讯",
@@ -756,72 +822,6 @@
       "category": "行业快讯",
       "title": "12月9日安徽硝酸市场行情动态",
       "url": "https://www.100ppi.com/news/detail-20261209-6612904.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:15",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月8日江苏硝酸市场供应偏紧价格上调",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606956.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:14",
-      "category": "行业快讯",
-      "title": "12月8日江苏硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261208-6606955.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-07",
-      "time": "15:46",
-      "category": "行业快讯",
-      "title": "12月7日山东硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261207-6600449.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-04",
-      "time": "10:26",
-      "category": "行业快讯",
-      "title": "12月4日安徽硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261204-6584979.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-03",
-      "time": "15:11",
-      "category": "行业快讯",
-      "title": "12月3日江苏硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261203-6583940.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-02",
-      "time": "14:18",
-      "category": "行业快讯",
-      "title": "12月2日山东硝酸市场行情动态",
-      "url": "https://www.100ppi.com/news/detail-20261202-6577474.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,

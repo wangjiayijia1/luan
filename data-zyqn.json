@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-29 14:18:10",
+  "lastUpdate": "2026-12-30 13:21:53",
   "products": [
     {
       "name": "液氨",
       "formula": "NH3(l)",
       "price": 2743.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -23.52,
+      "changePct": -0.85,
       "weekPct": 3.32,
       "trend": "up",
       "tag": "product"
@@ -28,10 +28,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1122.75,
+      "price": 1130.25,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 7.52,
+      "changePct": 0.67,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -41,10 +41,10 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3726.75,
+      "price": 3739.25,
       "unit": "元/吨",
-      "change": 12.63,
-      "changePct": 0.34,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.17,
       "trend": "up",
       "tag": "mid"
@@ -130,6 +130,50 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-30",
+      "time": "10:51",
+      "category": "行业快讯",
+      "title": "生意社：12月30日河北正元液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716235.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:50",
+      "category": "行业快讯",
+      "title": "生意社：12月30日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716234.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "category": "行业快讯",
+      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "commodity": "",
+      "sourceTag": "海外企业",
+      "priority": true,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:50",
+      "category": "行业快讯",
+      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
+      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": true,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-28",
       "time": "11:00",
@@ -378,17 +422,6 @@
       "category": "行业快讯",
       "title": "PriceSeek提醒：12月14日山东华鲁恒升上调液氨报价",
       "url": "https://www.100ppi.com/news/detail-20261217-6649979.html",
-      "commodity": "液氨",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "03:50",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月14日河北正元液氨报价上调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6649978.html",
       "commodity": "液氨",
       "sourceTag": "市场行情",
       "priority": false,
