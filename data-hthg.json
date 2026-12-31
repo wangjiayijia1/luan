@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-30 13:22:31",
+  "lastUpdate": "2026-12-31 13:39:42",
   "products": [
     {
       "name": "烧碱",
       "formula": "NaOH",
-      "price": 588.0,
+      "price": 584.0,
       "unit": "元/吨",
-      "change": -9.99,
-      "changePct": -1.67,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.33,
       "trend": "down",
       "tag": "product"
@@ -15,10 +15,10 @@
     {
       "name": "PVC树脂SG5",
       "formula": "(C2H3Cl)n",
-      "price": 5180.0,
+      "price": 5241.0,
       "unit": "元/吨",
-      "change": 32.94,
-      "changePct": 0.64,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 0.42,
       "trend": "up",
       "tag": "product"
@@ -39,10 +39,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3718.0,
+      "price": 3700.0,
       "unit": "元/吨",
-      "change": -17.93,
-      "changePct": -0.48,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.37,
       "trend": "down",
       "tag": "raw"
@@ -50,10 +50,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1130.25,
+      "price": 1138.0,
       "unit": "元/吨",
-      "change": 7.52,
-      "changePct": 0.67,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -141,24 +141,13 @@
   ],
   "news": [
     {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "category": "行业快讯",
-      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
-      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "date": "2026-12-31",
+      "time": "13:26",
+      "category": "装置检修",
+      "title": "生意社：12月31日国内BDO部分装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722766.html",
       "commodity": "",
-      "sourceTag": "海外企业",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:50",
-      "category": "行业快讯",
-      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
-      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
+      "sourceTag": "装置动态",
       "priority": true,
       "autoFetched": true
     },
@@ -335,28 +324,6 @@
       "url": "https://www.100ppi.com/news/detail-20261211-6620169.html",
       "commodity": "双氧水",
       "sourceTag": "装置动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "time": "16:31",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：2026年10月我国双氧水出口环比下滑",
-      "url": "https://www.100ppi.com/news/detail-20261209-6613181.html",
-      "commodity": "双氧水",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-09",
-      "time": "16:23",
-      "category": "行业快讯",
-      "title": "2026年10月我国双氧水出口量在2307吨",
-      "url": "https://www.100ppi.com/news/detail-20261209-6613176.html",
-      "commodity": "双氧水",
-      "sourceTag": "进出口",
       "priority": false,
       "autoFetched": true
     }

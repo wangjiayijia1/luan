@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-30 13:16:50",
+  "lastUpdate": "2026-12-31 13:24:02",
   "products": [
     {
       "name": "乙二醇",
@@ -17,10 +17,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3718.0,
+      "price": 3700.0,
       "unit": "元/吨",
-      "change": -17.93,
-      "changePct": -0.48,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.37,
       "trend": "down",
       "tag": "raw"
@@ -28,10 +28,10 @@
     {
       "name": "液氨",
       "formula": "NH3(l)",
-      "price": 2743.33,
+      "price": 2720.0,
       "unit": "元/吨",
-      "change": -23.52,
-      "changePct": -0.85,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.32,
       "trend": "up",
       "tag": "raw"
@@ -50,7 +50,7 @@
     {
       "name": "32%氢氧化钠",
       "formula": "NaOH 32%·近似",
-      "price": 588.0,
+      "price": 584.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -61,10 +61,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1130.25,
+      "price": 1138.0,
       "unit": "元/吨",
-      "change": 7.52,
-      "changePct": 0.67,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -76,8 +76,8 @@
       "formula": "(NH4)2SO4",
       "price": 1063.33,
       "unit": "元/吨",
-      "change": -3.31,
-      "changePct": -0.31,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.53,
       "trend": "down",
       "tag": "mid"
@@ -85,7 +85,7 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3739.25,
+      "price": 3751.75,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -185,6 +185,17 @@
   "news": [
     {
       "date": "2026-12-30",
+      "time": "15:03",
+      "category": "行业快讯",
+      "title": "生意社：12月30日山东鲁西化工硫酸铵价格平稳",
+      "url": "https://www.100ppi.com/news/detail-20261230-6721884.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "企业报价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-30",
       "time": "10:51",
       "category": "行业快讯",
       "title": "生意社：12月30日河北正元液氨报价下调",
@@ -203,28 +214,6 @@
       "commodity": "液氨",
       "sourceTag": "大厂调价",
       "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "category": "行业快讯",
-      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
-      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
-      "commodity": "",
-      "sourceTag": "海外企业",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:50",
-      "category": "行业快讯",
-      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
-      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
-      "priority": true,
       "autoFetched": true
     },
     {
@@ -829,6 +818,17 @@
       "url": "https://www.100ppi.com/news/detail-20261221-6667924.html",
       "commodity": "液氨",
       "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-21",
+      "time": "10:41",
+      "category": "行业快讯",
+      "title": "生意社：12月21日山东舜天液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261221-6667922.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     },

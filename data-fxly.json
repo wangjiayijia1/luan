@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-30 13:21:22",
+  "lastUpdate": "2026-12-31 13:36:18",
   "products": [
     {
       "name": "尿素",
@@ -15,10 +15,10 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3718.0,
+      "price": 3700.0,
       "unit": "元/吨",
-      "change": -17.93,
-      "changePct": -0.48,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -0.37,
       "trend": "down",
       "tag": "product"
@@ -39,10 +39,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1130.25,
+      "price": 1138.0,
       "unit": "元/吨",
-      "change": 7.52,
-      "changePct": 0.67,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -129,24 +129,13 @@
   ],
   "news": [
     {
-      "date": "2026-12-30",
-      "time": "10:00",
-      "category": "行业快讯",
-      "title": "富士山电力系统在拉特拉姆投产 2GWh 锂电产能",
-      "url": "https://www.100ppi.com/news/detail-20261230-6716192.html",
+      "date": "2026-12-31",
+      "time": "13:26",
+      "category": "装置检修",
+      "title": "生意社：12月31日国内BDO部分装置重启",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722766.html",
       "commodity": "",
-      "sourceTag": "海外企业",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:50",
-      "category": "行业快讯",
-      "title": "中亚最大硫酸装置投产 年产80万吨硫酸 + 26万吨硫酸钾",
-      "url": "https://www.100ppi.com/news/detail-20261230-6716165.html",
-      "commodity": "",
-      "sourceTag": "国际动态",
+      "sourceTag": "装置动态",
       "priority": true,
       "autoFetched": true
     },
@@ -312,17 +301,6 @@
       "url": "https://www.100ppi.com/news/detail-20261220-6667314.html",
       "commodity": "甲醇",
       "sourceTag": "国内动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-18",
-      "time": "14:49",
-      "category": "行业快讯",
-      "title": "生意社：12月18日山西地区甲醇市场平稳运行",
-      "url": "https://www.100ppi.com/news/detail-20261218-6662506.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
       "priority": false,
       "autoFetched": true
     }
