@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31 13:40:17",
+  "lastUpdate": "2027-01-01 13:48:59",
   "products": [
     {
       "name": "尿素",
@@ -17,10 +17,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1138.0,
+      "price": 1140.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 2.5,
+      "changePct": 0.22,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -107,18 +107,6 @@
       "note": "华东同业，港口下水价与山东出厂价的价差是其竞争力来源。"
     }
   ],
-  "news": [
-    {
-      "date": "2026-12-31",
-      "time": "13:26",
-      "category": "装置检修",
-      "title": "生意社：12月31日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261231-6722766.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    }
-  ],
+  "news": [],
   "aiAnalysis": null
 }

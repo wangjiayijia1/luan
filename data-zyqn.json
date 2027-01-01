@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31 13:38:04",
+  "lastUpdate": "2027-01-01 13:47:57",
   "products": [
     {
       "name": "液氨",
@@ -28,10 +28,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1138.0,
+      "price": 1140.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 2.5,
+      "changePct": 0.22,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -41,7 +41,7 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3751.75,
+      "price": 3739.25,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -132,13 +132,24 @@
   "news": [
     {
       "date": "2026-12-31",
-      "time": "13:26",
-      "category": "装置检修",
-      "title": "生意社：12月31日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261231-6722766.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
+      "time": "13:59",
+      "category": "行业快讯",
+      "title": "生意社：12月31日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722783.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "13:58",
+      "category": "行业快讯",
+      "title": "生意社：12月31日河北正元液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722780.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
       "autoFetched": true
     },
     {
@@ -367,39 +378,6 @@
       "category": "行业快讯",
       "title": "生意社：12月18日山东舜天液氨报价下调",
       "url": "https://www.100ppi.com/news/detail-20261218-6657161.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:59",
-      "category": "行业快讯",
-      "title": "生意社：12月17日山东舜天液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6650649.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:58",
-      "category": "行业快讯",
-      "title": "生意社：12月17日河北正元液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6650647.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:57",
-      "category": "行业快讯",
-      "title": "生意社：12月17日华鲁恒升液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6650645.html",
       "commodity": "液氨",
       "sourceTag": "大厂调价",
       "priority": false,

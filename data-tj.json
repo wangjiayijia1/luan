@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31 13:31:23",
+  "lastUpdate": "2027-01-01 13:45:54",
   "products": [
     {
       "name": "硝酸",
@@ -169,21 +169,10 @@
   "news": [
     {
       "date": "2026-12-31",
-      "time": "13:26",
-      "category": "装置检修",
-      "title": "生意社：12月31日国内BDO部分装置重启",
-      "url": "https://www.100ppi.com/news/detail-20261231-6722766.html",
-      "commodity": "",
-      "sourceTag": "装置动态",
-      "priority": true,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-31",
-      "time": "10:23",
+      "time": "15:27",
       "category": "行业快讯",
-      "title": "生意社：12月31日山东地区硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261231-6722729.html",
+      "title": "12月31日江苏华昌硝酸价格行情动态",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728335.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,
@@ -191,23 +180,23 @@
     },
     {
       "date": "2026-12-31",
-      "time": "10:23",
+      "time": "13:59",
       "category": "行业快讯",
-      "title": "生意社：12月31日河北地区硝酸铵价格暂稳",
-      "url": "https://www.100ppi.com/news/detail-20261231-6722728.html",
-      "commodity": "硝酸",
-      "sourceTag": "市场行情",
+      "title": "生意社：12月31日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722783.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     },
     {
       "date": "2026-12-31",
-      "time": "09:17",
+      "time": "13:58",
       "category": "行业快讯",
-      "title": "PriceSeek提醒：龙蟠科技与宁德时代签磷酸铁锂采购框架协议",
-      "url": "https://www.100ppi.com/news/detail-20261231-6722637.html",
-      "commodity": "磷酸",
-      "sourceTag": "市场行情",
+      "title": "生意社：12月31日河北正元液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722780.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     },
@@ -652,39 +641,6 @@
       "autoFetched": true
     },
     {
-      "date": "2026-12-17",
-      "time": "10:59",
-      "category": "行业快讯",
-      "title": "生意社：12月17日山东舜天液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6650649.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:58",
-      "category": "行业快讯",
-      "title": "生意社：12月17日河北正元液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6650647.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:57",
-      "category": "行业快讯",
-      "title": "生意社：12月17日华鲁恒升液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261217-6650645.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
       "date": "2026-12-16",
       "time": "18:06",
       "category": "行业快讯",
@@ -822,6 +778,39 @@
       "category": "行业快讯",
       "title": "12月7日山东硝酸市场行情动态",
       "url": "https://www.100ppi.com/news/detail-20261207-6600449.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-04",
+      "time": "10:26",
+      "category": "行业快讯",
+      "title": "12月4日安徽硝酸市场行情动态",
+      "url": "https://www.100ppi.com/news/detail-20261204-6584979.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-03",
+      "time": "15:11",
+      "category": "行业快讯",
+      "title": "12月3日江苏硝酸市场行情动态",
+      "url": "https://www.100ppi.com/news/detail-20261203-6583940.html",
+      "commodity": "硝酸",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-02",
+      "time": "14:18",
+      "category": "行业快讯",
+      "title": "12月2日山东硝酸市场行情动态",
+      "url": "https://www.100ppi.com/news/detail-20261202-6577474.html",
       "commodity": "硝酸",
       "sourceTag": "市场行情",
       "priority": false,

@@ -1,13 +1,13 @@
 {
-  "lastUpdate": "2026-12-31 13:24:02",
+  "lastUpdate": "2027-01-01 13:43:05",
   "products": [
     {
       "name": "乙二醇",
       "formula": "C2H6O2",
-      "price": 5803.33,
+      "price": 5625.0,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -178.16,
+      "changePct": -3.07,
       "weekPct": 0.49,
       "trend": "up",
       "tag": "product"
@@ -17,7 +17,7 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3700.0,
+      "price": 3724.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -61,10 +61,10 @@
     {
       "name": "动力煤",
       "formula": "Coal",
-      "price": 1138.0,
+      "price": 1140.5,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 2.5,
+      "changePct": 0.22,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -74,10 +74,10 @@
     {
       "name": "硫酸铵",
       "formula": "(NH4)2SO4",
-      "price": 1063.33,
+      "price": 1033.33,
       "unit": "元/吨",
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -29.99,
+      "changePct": -2.82,
       "weekPct": -1.53,
       "trend": "down",
       "tag": "mid"
@@ -85,7 +85,7 @@
     {
       "name": "硫磺",
       "formula": "S",
-      "price": 3751.75,
+      "price": 3739.25,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -183,6 +183,83 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-31",
+      "time": "18:01",
+      "category": "行业快讯",
+      "title": "生意社：2026年12月31日卫星化学乙二醇报价5300元/吨",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728474.html",
+      "commodity": "乙二醇",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:16",
+      "category": "行业快讯",
+      "title": "PriceSeek提醒：12月31日华鲁恒升硫酸铵价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728446.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "16:04",
+      "category": "行业快讯",
+      "title": "生意社：12月31日华鲁恒升硫酸铵价格下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728442.html",
+      "commodity": "硫酸铵",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "15:46",
+      "category": "行业快讯",
+      "title": "生意社：12月31日河南地区甲醇市场窄幅整理",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728353.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "15:44",
+      "category": "行业快讯",
+      "title": "生意社：12月31日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728351.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "13:59",
+      "category": "行业快讯",
+      "title": "生意社：12月31日华鲁恒升液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722783.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "13:58",
+      "category": "行业快讯",
+      "title": "生意社：12月31日河北正元液氨报价下调",
+      "url": "https://www.100ppi.com/news/detail-20261231-6722780.html",
+      "commodity": "液氨",
+      "sourceTag": "大厂调价",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-30",
       "time": "15:03",
@@ -752,83 +829,6 @@
       "url": "https://www.100ppi.com/news/detail-20261222-6678794.html",
       "commodity": "硫磺",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "14:08",
-      "category": "行业快讯",
-      "title": "2026年11月硫磺进口数据统计",
-      "url": "https://www.100ppi.com/news/detail-20261222-6678781.html",
-      "commodity": "硫磺",
-      "sourceTag": "进出口",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "14:04",
-      "category": "行业快讯",
-      "title": "12月21日中国硫磺港口库存数据统计",
-      "url": "https://www.100ppi.com/news/detail-20261222-6678780.html",
-      "commodity": "硫磺",
-      "sourceTag": "数据统计",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "11:00",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月22日山东联盟甲醇报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673550.html",
-      "commodity": "甲醇",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-22",
-      "time": "10:43",
-      "category": "市场动态",
-      "title": "生意社：12月22日山东舜天液氨报价调涨",
-      "url": "https://www.100ppi.com/news/detail-20261222-6673549.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "15:00",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：10月中国硫酸铵出口量环比同比双降",
-      "url": "https://www.100ppi.com/news/detail-20261221-6672539.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "10:46",
-      "category": "行业快讯",
-      "title": "PriceSeek提醒：12月21日山东华鲁恒升液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667924.html",
-      "commodity": "液氨",
-      "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-21",
-      "time": "10:41",
-      "category": "行业快讯",
-      "title": "生意社：12月21日山东舜天液氨报价下调",
-      "url": "https://www.100ppi.com/news/detail-20261221-6667922.html",
-      "commodity": "液氨",
-      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     },

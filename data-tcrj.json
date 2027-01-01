@@ -1,10 +1,10 @@
 {
-  "lastUpdate": "2026-12-31 13:26:56",
+  "lastUpdate": "2027-01-01 13:44:20",
   "products": [
     {
       "name": "N-甲基吡咯烷酮",
       "formula": "C5H9NO",
-      "price": 12000.0,
+      "price": 11800.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -17,7 +17,7 @@
     {
       "name": "甲醇",
       "formula": "CH4O",
-      "price": 3700.0,
+      "price": 3724.0,
       "unit": "元/吨",
       "change": 0.0,
       "changePct": 0.0,
@@ -103,6 +103,28 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-31",
+      "time": "15:46",
+      "category": "行业快讯",
+      "title": "生意社：12月31日河南地区甲醇市场窄幅整理",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728353.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2026-12-31",
+      "time": "15:44",
+      "category": "行业快讯",
+      "title": "生意社：12月31日山东地区甲醇企业出厂报价持稳",
+      "url": "https://www.100ppi.com/news/detail-20261231-6728351.html",
+      "commodity": "甲醇",
+      "sourceTag": "市场行情",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-29",
       "time": "15:42",
@@ -254,17 +276,6 @@
       "url": "https://www.100ppi.com/news/detail-20261222-6673550.html",
       "commodity": "甲醇",
       "sourceTag": "市场行情",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-20",
-      "time": "09:37",
-      "category": "行业快讯",
-      "title": "去库周期下沿海甲醇市场供应收紧",
-      "url": "https://www.100ppi.com/news/detail-20261220-6667314.html",
-      "commodity": "甲醇",
-      "sourceTag": "国内动态",
       "priority": false,
       "autoFetched": true
     }
