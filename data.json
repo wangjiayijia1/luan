@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2027-01-01 13:42:05",
+  "lastUpdate": "2027-01-02 13:07:37",
   "products": [
     {
       "name": "己内酰胺",
@@ -116,8 +116,8 @@
       "formula": "(NH4)2SO4",
       "price": 1033.33,
       "unit": "元/吨",
-      "change": -29.99,
-      "changePct": -2.82,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.53,
       "trend": "down",
       "tag": "product"
@@ -173,8 +173,8 @@
       "formula": "Coal",
       "price": 1140.5,
       "unit": "元/吨",
-      "change": 2.5,
-      "changePct": 0.22,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -584,6 +584,17 @@
       "title": "中国平煤神马集团己二腈一期投产，尼龙66产业链完善",
       "summary": "平煤神马集团20万吨/年己二腈一期项目正式投产，产品纯度达99.9%。作为国内唯一同时掌握己内酰胺法和丁二烯法两条己二腈路线的企业，其尼龙产业链一体化程度进一步提升。",
       "source": "中国化工报"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "07:10",
+      "category": "行业快讯",
+      "title": "向孟加拉国运送58,000吨煤炭标志着NADi启动",
+      "url": "https://www.100ppi.com/news/detail-20270102-6731330.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
     },
     {
       "date": "2026-12-31",
@@ -1196,17 +1207,6 @@
       "category": "行业快讯",
       "title": "生意社：12月25日神木富油能环己烷价格平稳运行",
       "url": "https://www.100ppi.com/news/detail-20261225-6698484.html",
-      "commodity": "环己烷",
-      "sourceTag": "企业报价",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-25",
-      "time": "14:55",
-      "category": "行业快讯",
-      "title": "生意社：12月25日华鲁恒升环己烷价格平稳运行",
-      "url": "https://www.100ppi.com/news/detail-20261225-6698483.html",
       "commodity": "环己烷",
       "sourceTag": "企业报价",
       "priority": false,

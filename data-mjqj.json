@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2027-01-01 13:43:50",
+  "lastUpdate": "2027-01-02 13:10:29",
   "products": [
     {
       "name": "石脑油",
@@ -41,8 +41,8 @@
       "formula": "Coal",
       "price": 1140.5,
       "unit": "元/吨",
-      "change": 2.5,
-      "changePct": 0.22,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": 3.54,
       "trend": "up",
       "tag": "raw"
@@ -65,8 +65,8 @@
       "formula": "(NH4)2SO4",
       "price": 1033.33,
       "unit": "元/吨",
-      "change": -29.99,
-      "changePct": -2.82,
+      "change": 0.0,
+      "changePct": 0.0,
       "weekPct": -1.53,
       "trend": "down",
       "tag": "mid"
@@ -155,6 +155,39 @@
     }
   ],
   "news": [
+    {
+      "date": "2027-01-02",
+      "time": "08:10",
+      "category": "行业快讯",
+      "title": "韩国元旦起取消汽油限价，柴油与煤油继续限价",
+      "url": "https://www.100ppi.com/news/detail-20270102-6731336.html",
+      "commodity": "柴油",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2027-01-02",
+      "time": "07:10",
+      "category": "行业快讯",
+      "title": "向孟加拉国运送58,000吨煤炭标志着NADi启动",
+      "url": "https://www.100ppi.com/news/detail-20270102-6731330.html",
+      "commodity": "",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:10",
+      "category": "行业快讯",
+      "title": "韩国自元旦起取消汽油价格上限，柴油和煤油限价继续保留",
+      "url": "https://www.100ppi.com/news/detail-20270101-6731229.html",
+      "commodity": "柴油",
+      "sourceTag": "国际动态",
+      "priority": false,
+      "autoFetched": true
+    },
     {
       "date": "2026-12-31",
       "time": "16:16",
@@ -647,17 +680,6 @@
       "url": "https://www.100ppi.com/news/detail-20261216-6643294.html",
       "commodity": "硫磺",
       "sourceTag": "国际动态",
-      "priority": false,
-      "autoFetched": true
-    },
-    {
-      "date": "2026-12-15",
-      "time": "14:21",
-      "category": "行业快讯",
-      "title": "生意社：12月15日华鲁恒升硫酸铵价格下调",
-      "url": "https://www.100ppi.com/news/detail-20261215-6643065.html",
-      "commodity": "硫酸铵",
-      "sourceTag": "大厂调价",
       "priority": false,
       "autoFetched": true
     },
